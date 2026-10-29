@@ -1,0 +1,20 @@
+{
+  "study": "latta_cifar10_v1",
+  "method": "TENT + LATTA (official TENT_LA_APX)",
+  "author_url": "https://github.com/thilinawee/latta",
+  "author_commit": "1dcd28e51f893cb5062fa24e295cdce10c8fc71d",
+  "dataset": "cifar10",
+  "architecture": "resnet20",
+  "seed": 101,
+  "severity": 5,
+  "batch_size": 64,
+  "regimes": ["shuffled", "class_sorted", "moderate"],
+  "corruptions": ["gaussian_noise", "shot_noise", "impulse_noise", "defocus_blur", "glass_blur", "motion_blur", "zoom_blur", "snow", "frost", "fog", "brightness", "contrast", "elastic_transform", "pixelate", "jpeg_compression"],
+  "hyperparameters": {"tau": 1.0, "alpha": 0.1, "epsilon": 1e-12, "warmup_steps": 0, "lr": 0.001, "optimizer": "Adam", "betas": [0.9, 0.999], "weight_decay": 0, "steps": 1},
+  "source": "Identical existing ResNet20 checkpoint and preprocessing to saved TENT/CCN; no source retraining.",
+  "readout": "Official forward returns prior-adjusted logits before the parameter update. Score these directly; no separate output EM.",
+  "reset": "New author adapter per corruption/order; retain its prior and learned BN affine parameters across batches, including class boundaries.",
+  "comparison": "Reuse exact severity5/seed101 saved CCN, TENT and BatchBN rows, matching stream identities; do not compare with all-severity averages.",
+  "qualification": "Transferred CIFAR100 author settings to CIFAR10/ResNet20/B64. Original LATTA focuses on partial class overlap and uses other backbones/batch sizes; this is our protocol, not a reproduction of their published scores.",
+  "scope": "45 corrupted plus 3 clean streams, one ordering seed; no tuning, no other datasets, no local GPU experiments, no automatic expansion."
+}

@@ -1,0 +1,19 @@
+{
+  "version": "audio_v1",
+  "source_seed": 1701,
+  "stream_seeds": [101, 202, 303],
+  "regimes": ["shuffled", "moderate", "class_sorted"],
+  "batch_size": 64,
+  "sample_rate": 32000,
+  "source": {"optimizer": "AdamW", "backbone_lr": 0.0001, "head_lr": 0.001, "weight_decay": 0.0001, "batch_size": 64, "workers": 8, "speech_epochs": 40, "urban_epochs": 40, "minimum_epochs": 12, "patience": 8, "selection": "minimum clean source-validation cross entropy", "amp": "bfloat16", "gradient_clip": 5.0},
+  "source_partitions": {"train": 0.70, "moments": 0.15, "temperature_fit": 0.075, "temperature_check": 0.075, "speech_validation": "official validation list", "urban_validation": "next official fold cyclically after held-out test fold", "urban_test_folds": [1,2,3,4,5,6,7,8,9,10], "grouping": "speaker for speech; original recording fsID for UrbanSound8K"},
+  "methods": ["ccn", "source", "batch_bn", "ttn", "hybrid_ttn", "balanced_bn", "unmix_tns", "tent", "eata", "tribe", "amaut_port"],
+  "ccn": {"alpha": 0.5, "internal_em_steps": 10, "internal_pseudocount": 1.0, "warmup": "BalancedBN predict before update", "internal_temperature": "fit on independent clean source calibration groups", "output_em": false, "source_prior": "empirical supervised source training frequencies"},
+  "adaptation": {"eta": 0.05, "gamma": 0.1, "tribe_h0": 0.2, "tribe_lambda": 0.5, "tribe_lr": 0.001, "tent_lr": 0.001, "eata_lr": 0.005, "eata_fisher_alpha": 1.0, "eata_entropy_fraction": 0.4, "eata_diversity": 0.4, "unmix_k": 16, "steps": 1, "reset": "new source checkpoint/state per corruption, severity, regime, stream seed and held-out fold", "parameter_selection": "Transferred CIFAR-100 defaults, frozen before audio target evaluation; not audio-tuned"},
+  "ttn": {"prior_examples_per_class": 4, "train_examples_per_class": 32, "epochs": 30, "lr": 0.001, "regularizer": 1.0},
+  "amaut_port": {"lr": 0.0001, "entropy_rate": 0.1, "generalized_entropy_rate": 0.1, "nucnm_rate": 1.0, "consistency_rate": 0.1, "gent_q": 1.6, "shift_fraction": 0.17, "protocol": "single online update per batch, pre-update prediction; pinned author losses; audio CNN14 port, not reproduction of multi-epoch disjoint adaptation/evaluation protocol"},
+  "corruptions": {"speech": ["WHN", "ENQ", "END1", "END2", "ENSC", "TST", "PSH"], "urban": ["WHN", "ENSC", "TST", "PSH"], "levels": [1,2], "definition": "Pinned DHAuDS transformations; generation manifest must be frozen and validated before benchmark dispatch"},
+  "extensions": ["output_em"],
+  "gates": {"source_validation_above_majority_by_pp": 10, "all_classes_in_every_source_role": true, "require_port_validation": true, "require_corruption_validation": true},
+  "notes": ["One independent source-training seed; stream seeds are not training seeds.", "Ten official UrbanSound8K test folds, with the next fold used for source model selection; this differs from DHAuDS folds 1-7/8-10.", "Source calibration groups are excluded from supervised training and official held-out validation/test groups.", "All methods use identical task source checkpoint and frontend. No target labels used by adaptation.", "Main CCN has no output EM. The shared output-EM readout is a separately labelled extension."]
+}

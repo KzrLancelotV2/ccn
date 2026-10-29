@@ -1,0 +1,13 @@
+{
+  "dataset": "cifar100",
+  "temperature": 1.244961310251021,
+  "config_sha256": "be05fee246b79b0b3802b8a918f5c726285410743e2705511cbea29f5932bf10",
+  "cache_sha256": "4bd22d3fa2bf8e796a0621cb5fd0758883732a90e7ad4818fff3180ccb6e9b1e",
+  "fit_nll_before": 1.4661545265407447,
+  "fit_nll_after": 1.424771449625245,
+  "validation_nll_before": 1.4110704388528041,
+  "validation_nll_after": 1.3782657317869191,
+  "source_calibration_metadata": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\calibration_cifar100_resnet20.json",
+  "source_calibration_sha256": "34943d98fcc9c7b2f06d122fd5cff2adb5f5d2a228bee61ec09960a818fdb9e0",
+  "fitted_utc": "2026-10-24T18:08:11.883050+00:00"
+}

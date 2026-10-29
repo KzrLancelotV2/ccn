@@ -1,0 +1,206 @@
+{
+  "version": "tiny_imagenet_confirmatory_v1",
+  "method_definition": "ccn_native_paper_v1",
+  "decision": "Freeze the existing method and transfer CIFAR-100 settings before any Tiny target accuracy is inspected. No target-based parameter selection or early stopping.",
+  "dataset": "tiny_imagenet",
+  "classes": 200,
+  "architecture": "nbdt_plain_resnet18_3x3_stem",
+  "checkpoint_sha256": "8db227dd087eb619676f8a21cde0e589258bfa4d7175bed31d6b5c705832d05a",
+  "clean_sha256": "6198c8ae015e2b3e007c7841da39ec069199b9aa3bfa943a462022fe5e43c821",
+  "corruption_sha256": "49023866e3ef55876c63f04b4851a0b3ce2cfb4a324d8a4f77aaf7627114a01c",
+  "preprocessing": {
+    "size": 64,
+    "resize": false,
+    "mean": [
+      0.4802,
+      0.4481,
+      0.3975
+    ],
+    "std": [
+      0.2302,
+      0.2265,
+      0.2262
+    ],
+    "class_order": "lexicographically sorted wnids"
+  },
+  "evaluation": {
+    "identities": "All 10000 original test filenames; labels from released Tiny-ImageNet-C class directories, audited across all 75 folders; clean uses matching test/images, not val/images.",
+    "batch_size": 64,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "regimes": [
+      "shuffled",
+      "class_sorted",
+      "moderate"
+    ],
+    "reset": "Every method/corruption/severity/regime/seed stream, not at class boundaries",
+    "moderate": "Existing vision_study.stream_indices: exponential rank imbalance 5, then shuffled",
+    "severities": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "clean_severity": 0
+  },
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "methods": [
+    "ccn",
+    "source",
+    "batch_bn",
+    "hybrid_ttn",
+    "balanced_bn",
+    "unmix_tns",
+    "tent",
+    "eata",
+    "tribe",
+    "ttn"
+  ],
+  "ccn": {
+    "warmup": "BalancedRobustBN2dV5 predict-before-update, own preliminary argmax updates memory after corrected prediction",
+    "eta": 0.05,
+    "gamma": 0.1,
+    "temperature": "source fit below, frozen before targets",
+    "em_steps": 10,
+    "total_uniform_pseudocount": 1,
+    "source_prior": "uniform",
+    "alpha": 0.5,
+    "readout": "native argmax",
+    "output_em": false,
+    "final_output_calibration": false,
+    "selector": false
+  },
+  "source": {
+    "partition": "original train only; these images may have been used for backbone pretraining",
+    "moments_per_class": 200,
+    "moments_seed": 1701,
+    "temperature_fit_per_class": 100,
+    "temperature_check_per_class": 50,
+    "split_seed": 241024,
+    "disjoint": [
+      "moments",
+      "temperature_fit",
+      "temperature_check"
+    ],
+    "temperature_bounds": [
+      0.25,
+      4.0
+    ],
+    "temperature_views": [
+      "clean",
+      "noise_0.05",
+      "blur_3"
+    ],
+    "temperature_regimes": [
+      "shuffled",
+      "class_sorted"
+    ],
+    "temperature_objective": "fit negative log likelihood only; checking split diagnostic only",
+    "fisher_examples": 2000,
+    "fisher_batch_size": 64,
+    "temperature_augmentation_pack_size": 512
+  },
+  "baseline_transfer": {
+    "reference": "frozen CIFAR-100 adapter settings, no search",
+    "balanced_bn": {
+      "eta": 0.05,
+      "gamma": 0.1
+    },
+    "unmix_tns": {
+      "K": 16,
+      "bs": 64,
+      "bs_max": 64
+    },
+    "tent": {
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "steps": 1
+    },
+    "eata": {
+      "optimizer": "SGD",
+      "lr": 0.005,
+      "momentum": 0.9,
+      "fisher_alpha": 1.0,
+      "e_margin": "0.4*ln(200)",
+      "d_margin": 0.4,
+      "steps": 1
+    },
+    "tribe": {
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "eta": 0.05,
+      "gamma": 0.1,
+      "H0": 0.2,
+      "lambda": 0.5,
+      "steps": 1,
+      "input_size": 64
+    },
+    "ttn": {
+      "implementation": "existing independent paper reproduction",
+      "prior_examples": 1024,
+      "epochs": 30,
+      "batch_size": 200,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "mse_weight": 1.0,
+      "scheduler": "cosine over 30 epochs",
+      "projection": [
+        0,
+        1
+      ],
+      "seed": 1701,
+      "training_images_per_epoch": 100000,
+      "augmentation": "existing TRIBE/CoTTA transform at 64px without GaussianNoise",
+      "epoch_seed": "1701+epoch (0-based); deterministic epoch restart"
+    }
+  },
+  "attribution": "Also save Hybrid normalization using exactly CCN's preliminary prior, without output EM; additional forward, shared warmup, no tuning",
+  "extensions": "Common unit-temperature output EM saved from each method's native logits; never feeds adaptation; not main CCN. No final-output-temperature fitting in this study.",
+  "reporting": {
+    "primary": "native top1, equal mean over 15 corruptions x 5 severities x 3 seeds for each regime",
+    "secondary": "class-balanced accuracy; clean separately; paired differences with bootstrap over corruption families",
+    "expected_per_method": 684,
+    "expected_total": 6840,
+    "training_seeds": 1,
+    "limitations": "One released checkpoint, three order seeds; different backbone and class count from CIFAR; no claim of equal source-preparation/tuning budgets. Dataset was not used to develop CCN, but this is not a public preregistration."
+  },
+  "execution": {
+    "gpu": 0,
+    "workers": 2,
+    "source_preparation_exclusive": true,
+    "main_priority": "CCN first, then native baselines; TTN source fitting after other methods so it cannot block the first CCN comparison",
+    "reuse": "Validate identity, fingerprint, raw-file hash and metrics before skipping a completed condition; stop on mismatch",
+    "scope": "Tiny only; audio paused, full ImageNet stopped; no local GPU"
+  },
+  "validation": {
+    "checkpoint_graph": "allclose 2e-4 and identical argmax against pinned original graph on source images",
+    "reference_ccn": "allclose 2e-4 and identical argmax against existing local AdaptiveBN on source inputs",
+    "full_and_tail_batches": [
+      64,
+      64,
+      16,
+      15
+    ],
+    "official_validation": "After freeze only: check released 64.13% accuracy within 0.1pp, no model/parameter selection; fail closed if mismatch"
+  }
+}

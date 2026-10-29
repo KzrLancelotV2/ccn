@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-23T19:06:57.415556+00:00",
+  "selection_rule": "Highest mean development accuracy across the 54 complete clean/corruption/batch/order conditions; oracle excluded.",
+  "selected_method": "ccn_hybrid_em_0.5_output_refined",
+  "strongest_development_baseline": "hybrid_logit_prior_em",
+  "development_selected_accuracy_percent": 85.07777777777777,
+  "development_best_baseline_accuracy_percent": 80.93518518518518,
+  "candidate_count": 40,
+  "config_sha256": {
+    "main_config.json": "d4139d25aaef7ea13cc142a6c9f5b4aff14538f80ee2e325275b374d80a3173c",
+    "sensitivity_config.json": "148c5601d73ec7d7100e18ddbc6b1342f35c6dcd6da56e70213e01938a3c30f3",
+    "sensitivity_c100_config.json": "ff911c6bdba12003488131479c0d4a594b733f2a929ffa8c921784b948124d97"
+  },
+  "implementation_sha256": {
+    "core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+    "evaluate.py": "77a0ea8dbdddb52cf698f1a49102286a1595d64f6b6c8a25d4250d0103160c43",
+    "vendor/resnet.py": "678fdcd20676db051de54d0840c6e12dbb6a197361de4a597b23fcea4ee9443b"
+  },
+  "primary_endpoint": "Mean accuracy difference, selected method minus hybrid_logit_prior_em, equally averaged over 15 corruption types, five severities, two ordering regimes and three order seeds on CIFAR-10 ResNet-20. Clean reported separately.",
+  "replications": "Transfer every setting unchanged to CIFAR-10 ResNet-56 and CIFAR-100 ResNet-20.",
+  "uncertainty": "Paired bootstrap over corruption-type clusters; supplementary two-way corruption/image-identity bootstrap. Seeds are batch-order repetitions, not independent training seeds.",
+  "secondary_endpoints": [
+    "per-regime accuracy",
+    "clean accuracy change",
+    "negative log likelihood",
+    "ECE15",
+    "worst corruption harm versus source",
+    "inference cost",
+    "batch-size sensitivity"
+  ],
+  "interpretation": "Report all baselines, null results and failed transfers. No test-driven retuning. No claim of state of the art or confirmed novelty."
+}

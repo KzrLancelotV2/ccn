@@ -1,0 +1,75 @@
+{
+  "name": "extra_baselines_frozen_v1",
+  "frozen_utc": "2026-10-23T21:56:52.640670+00:00",
+  "request": "Add Balanced BatchNorm and UnMix-TNS and compare with frozen CCN",
+  "original_config_sha256": "d4139d25aaef7ea13cc142a6c9f5b4aff14538f80ee2e325275b374d80a3173c",
+  "implementation_sha256": {
+    "outputs/research/core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+    "outputs/research/evaluate.py": "77a0ea8dbdddb52cf698f1a49102286a1595d64f6b6c8a25d4250d0103160c43",
+    "outputs/research/vendor/resnet.py": "678fdcd20676db051de54d0840c6e12dbb6a197361de4a597b23fcea4ee9443b",
+    "outputs/research/extra_baselines.py": "a1bff6b22fee9bd642e54641c1df94198c01208e7647c3543b941864b32781d1",
+    "outputs/research/packed_extra_baselines.py": "febdd83362cd9780173192a5634ce3ae604249b22530e56e9e418ee2cb80eb08",
+    "outputs/research/evaluate_extra_baselines.py": "78cd417618d6c7fe3d3fdd116d7605c6a1f34fa4bcd0527da1e15aa2fc4efc82",
+    "work/third_party/TRIBE/core/utils/balanced_bn_pyv.py": "aa1edcfb974e2fce88e65fdb2d07b8c66f3ce0692b350e9d9ac45fbad28ced71",
+    "work/third_party/TRIBE/core/utils/bn_layers.py": "22360187da4804ae21d550edfbd2e643b1c54c6ca96fa63e47c6ffda4494c145",
+    "work/third_party/unmixtns/tta_experiments/unmixtns.py": "f4d91225076d63690a795308a5f199ad8bf27d835d8e7ee1042eeb945c62836c"
+  },
+  "official_repositories": [
+    {
+      "url": "https://github.com/Gorilla-Lab-SCUT/TRIBE",
+      "commit": "3fbd52242d870553966d13ddadeec7a8316661c8"
+    },
+    {
+      "url": "https://github.com/devavratTomar/unmixtns",
+      "commit": "8245340e711835c1d5738d36656ec003c9bd5d65"
+    }
+  ],
+  "methods": [
+    "balanced_bn_pre",
+    "balanced_bn_pre_em",
+    "balanced_bn_post",
+    "balanced_bn_post_em",
+    "unmix_tns",
+    "unmix_tns_em"
+  ],
+  "scope": "All 1368 main conditions: three pretrained backbones, clean plus 15 corruptions at five severities, B=64, iid/class_sorted, three seeds; exact original held-out images and order.",
+  "balanced_bn": {
+    "implementation": "Official BalancedRobustBN2dV5 Python fallback, including sample variance over class means and observed-class averaging.",
+    "eta": {
+      "cifar10": 0.01,
+      "cifar100": 0.05
+    },
+    "gamma": {
+      "cifar10": 0.0,
+      "cifar100": 0.1
+    },
+    "defaults_source": "TRIBE configs/adapter/TRIBE.yaml; CIFAR-10 eta follows released code .01, not the paper shorthand .0005*K=.005.",
+    "scope": "Frozen-weight BalancedBN component, not full TRIBE tri-network gradient self-training.",
+    "pre": "Predict with current moments, obtain argmax pseudo-labels, update moments with a second unaugmented forward; report first output as in TRIBE.",
+    "post": "Same stream and updates; report the already-computed second output as an additional transductive current-batch readout."
+  },
+  "unmix_tns": {
+    "implementation": "Official Source + UnMix-TNS; no gradients",
+    "components": 16,
+    "temperature": 0.07,
+    "initialization_alpha": 0.5,
+    "momentum": "1-(1-original_BN_momentum)^(B/64), equals 0.1 for these backbones at B=64",
+    "seed": "Seed the component initialization immediately before official layer conversion, using the stream seed. Reset to the same seed-specific state each independent stream.",
+    "variance": "Preserve the official code: no commented-out within-component mixture variance term."
+  },
+  "stream_state": "Persistent within each corruption/severity/order/seed stream; reset from source initialization at every independent stream. No episodic reset per batch. Tail of 40 uses the configured B=64 momentum, as in official code.",
+  "packing": "Up to 30 independent streams processed together; separate moments, pseudo-labels, component assignments and output priors. Verified against official serial modules before freeze.",
+  "em_controls": "Each native output also receives the existing ten-iteration, one-pseudocount EM output correction. These are our controls, not claims about the published algorithms. EM-corrected labels do not change internal state updates.",
+  "comparison": "Reuse untouched CCN predictions. Report CCN+EM versus every new output; also report CCN without output correction against native normalization outputs. Mean corruption accuracy excludes clean; report iid and class_sorted separately.",
+  "uncertainty": "Paired 95% percentile bootstrap over 15 corruption types, 10000 draws, retaining severities/orders/seeds within each type. Conditional on observed predictions; no rerunning adaptation in bootstrap. No multiple-comparison adjustment; report all comparisons, not only favorable ones.",
+  "limitations": [
+    "Follow-up designed after observing original results; not part of original preregistered comparison set.",
+    "Same checkpoints/images/order, but different information budgets: CCN uses source class moments and current-batch transduction; native baselines carry target-stream history.",
+    "Seeds vary ordering and UnMix component initialization, not pretrained training replicates.",
+    "Standalone normalization module comparison; does not reproduce full paper benchmark systems or full TRIBE."
+  ],
+  "validation_sha256": {
+    "extra_baseline_checks.json": "4f35805ab01abba49e2f3c9836b2f3183e9ed9ec495c1d61a297deaeada25d5d",
+    "packed_extra_baseline_checks.json": "f1c7b76d7344810944a97c920aff94b0f97faf9ac635e249e5f285d37dc49d16"
+  }
+}

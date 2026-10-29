@@ -1,0 +1,40 @@
+{
+  "study": "dart_v1",
+  "method": "DART (BNAdapt + prediction refinement; independent implementation)",
+  "paper": "https://openreview.net/pdf?id=c7AAHdEYz5",
+  "paper_html": "https://arxiv.org/html/2411.15204v2",
+  "dependency_fingerprint": "2ee9f895c2af510110071c5d2bfd61dd5e061789b358b62509b7b57648279a3d",
+  "hidden": 1000,
+  "lr": 0.001,
+  "regularization": 0.1,
+  "batch_size": 64,
+  "source_seed": 101,
+  "profiles": {
+    "cifar10_resnet20": {
+      "epochs": 50,
+      "delta": 10.0,
+      "chunks": 250,
+      "test_logit_scale": 1.0
+    },
+    "cifar100_resnet20": {
+      "epochs": 100,
+      "delta": 0.1,
+      "chunks": 1000,
+      "test_logit_scale": 1.1
+    },
+    "tiny_resnet18": {
+      "epochs": 100,
+      "delta": 0.1,
+      "chunks": 1000,
+      "test_logit_scale": 1.1
+    },
+    "cifar10_vgg16_bn": {
+      "epochs": 50,
+      "delta": 10.0,
+      "chunks": 250,
+      "test_logit_scale": 1.0
+    }
+  },
+  "qualification": "Independent implementation of TMLR2025 DART equations1-4 and AppendixA.3/A.4, not official code or a headline-score reproduction. BNAdapt+DART variant; no TENT or output EM. Tiny transfers CIFAR100 settings; VGG transfers CIFAR10. Same frozen streams and source checkpoints as existing comparisons. One source-refiner seed, three stream-order seeds.",
+  "implementation_choices": "Default PyTorch Linear initialization, no residual identity parametrization. Each class is partitioned across N_dir chunks by a symmetric Dirichlet draw, chunks are shuffled internally and concatenated; resampled each epoch. All clean training samples used once per imbalanced epoch. IID paired batches use an independent full source permutation. Dropout disabled, BN current-batch statistics, no running updates. Source normalization is already inside backbone; no additional augmentation or crop at native size. CIFAR100/Tiny test scale applies to logits for both refiner features and affine readout. Full KxK refiner, no DART-split. All choices fixed before target inspection."
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "cifar10",
+  "architecture": "resnet20",
+  "config_sha256": "b81547218042b5507a12f530e171385c6b4ce2194bfee71016e6ac0a4f5d3d38",
+  "temperature": 1.5062674156994653,
+  "warmup_temperature": 1.5973722999866835,
+  "source_raw_sha256": {
+    "fit": "8676f7aa35abbd95f2135181ed15df361bc71eb001ff09be6fd7c9202b2e8f05",
+    "validation": "47e2431345ba09993b13880c2423266490778c143c28a9e66f4130149c4ffea6"
+  },
+  "split_sha256": "e8a1b652792ee833d5b82dbf1c1a918c6972ee9ead42906380b7f791f2059f41",
+  "fit_nll_before": 0.23726353830778416,
+  "fit_nll_after": 0.20777402762498817,
+  "validation_nll_before": 0.26735258718088484,
+  "validation_nll_after": 0.2326243207137341,
+  "backbone_unchanged": true,
+  "warmup_weights_unchanged": true,
+  "backbone_digest": "9d2d58ab1ef798e415f204d482ca1d0b9b2acf0b529c93a29ecb4bb5c5af7b30",
+  "unique_fit_images": 1000,
+  "unique_validation_images": 500,
+  "fitted_utc": "2026-10-24T19:26:33.007394+00:00"
+}

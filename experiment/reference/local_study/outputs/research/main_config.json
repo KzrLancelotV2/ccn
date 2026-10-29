@@ -1,0 +1,138 @@
+{
+  "name": "main_frozen_v1",
+  "split": "test",
+  "per_class": 0,
+  "models": [
+    {
+      "dataset": "cifar10",
+      "architecture": "resnet20"
+    },
+    {
+      "dataset": "cifar10",
+      "architecture": "resnet56"
+    },
+    {
+      "dataset": "cifar100",
+      "architecture": "resnet20"
+    }
+  ],
+  "corruptions": [
+    "clean",
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "severities": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "batch_sizes": [
+    64
+  ],
+  "regimes": [
+    "iid",
+    "class_sorted"
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "pack_size": 512,
+  "calibration_per_class": 200,
+  "methods": [
+    {
+      "name": "source",
+      "kind": "source"
+    },
+    {
+      "name": "batch_bn",
+      "kind": "batch"
+    },
+    {
+      "name": "mix_0.1",
+      "kind": "mix",
+      "alpha": 0.1
+    },
+    {
+      "name": "mix_0.25",
+      "kind": "mix",
+      "alpha": 0.25
+    },
+    {
+      "name": "early_bn",
+      "kind": "batch",
+      "depth_limit": 0.3333333333333333
+    },
+    {
+      "name": "early_logit_prior_em",
+      "kind": "prior_logits",
+      "base": "early",
+      "prior": "em"
+    },
+    {
+      "name": "hybrid_ttn",
+      "kind": "hybrid"
+    },
+    {
+      "name": "hybrid_logit_prior_em",
+      "kind": "prior_logits",
+      "base": "hybrid",
+      "prior": "em"
+    },
+    {
+      "name": "hybrid_uniform_logit_prior_em",
+      "kind": "prior_logits",
+      "base": "hybrid_uniform",
+      "prior": "em"
+    },
+    {
+      "name": "source_logit_prior_em",
+      "kind": "prior_logits",
+      "base": "source",
+      "prior": "em"
+    },
+    {
+      "name": "ccn_uniform_0.5",
+      "kind": "ccn",
+      "alpha": 0.5,
+      "prior": "uniform"
+    },
+    {
+      "name": "ccn_hybrid_em_0.5",
+      "kind": "ccn",
+      "alpha": 0.5,
+      "prior": "hybrid_em",
+      "first_pass": "hybrid"
+    },
+    {
+      "name": "ccn_hybrid_em_0.5_output_refined",
+      "kind": "ccn",
+      "alpha": 0.5,
+      "prior": "hybrid_em",
+      "first_pass": "hybrid",
+      "output_prior": "refined"
+    },
+    {
+      "name": "ccn_oracle_0.5",
+      "kind": "ccn",
+      "alpha": 0.5,
+      "prior": "oracle"
+    }
+  ]
+}

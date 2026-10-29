@@ -1,0 +1,9 @@
+{
+  "pid": 85999,
+  "owner": "A100 GPU0",
+  "local_completed": 798,
+  "remaining": 570,
+  "original_driver_sha256": "a5bf1f8dfd4d50cda10e7a12d2c272550e04cc4efa21ffdb4c903a647d2c43ac",
+  "execution_driver_sha256": "15374827a3de7bed028b1310203c756c23f3e62376c1ea9aff00153605d88c93",
+  "note": "Original code retained unchanged; audited scheduling diff only. Local raw outputs remain on PC; new raw outputs saved here."
+}

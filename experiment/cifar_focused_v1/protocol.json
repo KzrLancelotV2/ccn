@@ -1,0 +1,15 @@
+{
+  "study": "cifar_focused_v1",
+  "main_method": "ccn_native_paper_v1",
+  "datasets": ["cifar10", "cifar100"],
+  "architecture": "resnet20",
+  "corruptions": ["gaussian_noise", "shot_noise", "impulse_noise", "defocus_blur", "glass_blur", "motion_blur", "zoom_blur", "snow", "frost", "fog", "brightness", "contrast", "elastic_transform", "pixelate", "jpeg_compression"],
+  "core": {"seeds": [101, 202, 303], "regimes": ["shuffled", "class_sorted"], "severity": 5, "batch_size": 64, "include_clean": true, "variants": ["no_calibration", "mean_prior", "uniform_prior", "hybrid_warmup", "simple_mix"]},
+  "sensitivity": {"seed": 101, "corruptions": ["gaussian_noise", "defocus_blur", "fog", "jpeg_compression"], "severity": 5, "regimes": ["shuffled", "class_sorted"], "alpha": [0.25, 0.75, 1.0], "batch_sizes": [16, 128], "dirichlet_concentrations": [1.0, 0.1], "block_size": 256, "branches": ["ccn", "warmup_only", "matched_hybrid"]},
+  "timing": {"methods": ["ccn", "source", "batch_bn", "ttn", "hybrid_ttn", "balanced_bn", "unmix_tns", "tent", "eata", "tribe"], "batch_size": 64, "corruption": "gaussian_noise", "severity": 5, "regime": "shuffled", "seed": 101, "warmup_batches": 10, "repetitions": 3, "seconds_per_repetition": 20},
+  "execution": {"gpus": [0, 1], "workers_per_gpu": 1, "timing_gpu": 0},
+  "fixed": {"alpha": 0.5, "em_iterations": 10, "total_pseudocount": 1, "output_em": false, "warmup_update": "own preliminary argmax after prediction", "reset": "between streams", "backbone_training": false},
+  "limits": {"core_variant_rows": 960, "sensitivity_rows": 192, "new_accuracy_rows_before_reuse": 1152},
+  "reporting": {"bootstrap_seed": 20261025, "bootstrap_resamples": 10000, "unit": "corruption type", "main_method_selection": "fixed 0.5; no adoption from diagnostics"},
+  "holds": ["tiny_v1", "audio_v1", "full_imagenet", "local_gpu"]
+}

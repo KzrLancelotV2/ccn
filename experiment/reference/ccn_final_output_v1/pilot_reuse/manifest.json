@@ -1,0 +1,2242 @@
+[
+  {
+    "key": "cifar100__resnet20__brightness__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "brightness",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "ba57eafb0786e8f13faf66233b42c8bca483dec0a773f13ba2873ec81f06e37d",
+    "original_current_metadata_sha256": "23cb486036d12ba6befdccd892b35ed463a6e4dd72adba6a14d1c97195df6b90",
+    "original_current_raw_sha256": "c2d6a507fcd1f16a2cf5e4f0951075e733241f8dea572f04da68adc9082a7f63",
+    "original_base_raw_sha256": "64f24292d7aa77d2b258ddb67887c4a50be0e0377a29c44cbe4a195e3f70859b",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6583333333333333,
+        "balanced_accuracy": 0.6583333333333331,
+        "nll": 1.3617575364505299,
+        "ece15": 0.12038290024341516,
+        "brier": 0.4796198449950973
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8756666666666667,
+        "balanced_accuracy": 0.8756666666666669
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.897,
+        "balanced_accuracy": 0.897,
+        "nll": 0.3073774429968765,
+        "ece15": 0.04734136590556054,
+        "brier": 0.1540478244429155
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__brightness__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "brightness",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "1ec066faa3d38a2431f65d4ec1bd53a8273ad60c14b0dbf50766d6523ef450bb",
+    "original_current_metadata_sha256": "2b2a4a3128aaa8fb19875f1f618e38fc4fa76ea5109cbcba34c4abe6e69bea17",
+    "original_current_raw_sha256": "76454d0dcf757b5ecfe0baa716f8b0282bc55d29c0b415f3607aa82ab125c834",
+    "original_base_raw_sha256": "85f417de65bbb57e254719c1f4cbd691d47ff08095f3ab44ef3dfd0e39ccbbbd",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6312222222222222,
+        "balanced_accuracy": 0.6312222222222224,
+        "nll": 1.527053082249924,
+        "ece15": 0.1377303726528908,
+        "brier": 0.5291475779394471
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6116666666666667,
+        "balanced_accuracy": 0.6116666666666667
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6071111111111112,
+        "balanced_accuracy": 0.6071111111111112,
+        "nll": 2.3430363164630057,
+        "ece15": 0.24186201445917954,
+        "brier": 0.6284391828800547
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__clean__1__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "clean",
+    "severity": 1,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "f0d127170f37494efd2aa544beec2aa88ea394bb3402c8a7ae27c1fc2e09d35d",
+    "original_current_metadata_sha256": "4e88bf97b6cc694b713b195a682fc84e31cdff60409bbafea653025a9f5ebd85",
+    "original_current_raw_sha256": "d6fcf203baa7cabd4a24a367c2f607d86c63c78f279473de7d5a8643277ba479",
+    "original_base_raw_sha256": "f00e4a6462a1779367d6ce01c648abffa189847b0ce2fdcffc42d0b714733b38",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.703,
+        "balanced_accuracy": 0.703,
+        "nll": 1.160232785594666,
+        "ece15": 0.09459854650320362,
+        "brier": 0.42041936609304903
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9021111111111111,
+        "balanced_accuracy": 0.9021111111111112
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9207777777777778,
+        "balanced_accuracy": 0.9207777777777779,
+        "nll": 0.23179672218036554,
+        "ece15": 0.03421303578852166,
+        "brier": 0.11601062419288069
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__clean__1__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "clean",
+    "severity": 1,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "d785698c698e04c236144eb6d16488c92e7ca5a9ac799f9c6ae5ad789608ac15",
+    "original_current_metadata_sha256": "08547b6479d7a0fb5cabcdccbe1ea6614195b993edf6d6f75ab33bd54662dfa0",
+    "original_current_raw_sha256": "15e03e70793764fb9c54f29f9e0d06b0e2973a665787a34c00fc7b9f3984d41e",
+    "original_base_raw_sha256": "085527c033b215d7979244c6ea1ac75a5ca98f2287cc5a1d6aa614aad2f44120",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6826666666666666,
+        "balanced_accuracy": 0.6826666666666665,
+        "nll": 1.2450762457491076,
+        "ece15": 0.11485591925749616,
+        "brier": 0.4494246627662537
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6681111111111111,
+        "balanced_accuracy": 0.668111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6638888888888889,
+        "balanced_accuracy": 0.6638888888888889,
+        "nll": 1.9486956550497643,
+        "ece15": 0.20549004700392876,
+        "brier": 0.5387550961583559
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__contrast__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "contrast",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "8d257aca6b26249cd60a46a0a2deadce59ea01063e39c97290e3237f8523eb3f",
+    "original_current_metadata_sha256": "3add7908615f21ffcfcdd7b8fb553b8b924a1b42375ef13d7ad8dbc12ebc38fb",
+    "original_current_raw_sha256": "c1c95c09afac1e67a87f62ce4b92140a33b84dda6e2059a183287c8f0e6d80c5",
+    "original_base_raw_sha256": "de53251cff2b28f52a845db373a5dc9c23e4ad8262075eece38e2c8dbb6bd1c0",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5645555555555556,
+        "balanced_accuracy": 0.5645555555555556,
+        "nll": 1.9639165612632727,
+        "ece15": 0.16847083956040557,
+        "brier": 0.6091839421640743
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7891111111111111,
+        "balanced_accuracy": 0.7891111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8161111111111111,
+        "balanced_accuracy": 0.8161111111111112,
+        "nll": 0.6593760072423647,
+        "ece15": 0.09375430159039405,
+        "brier": 0.2780719207528278
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__contrast__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "contrast",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "a44f23e3d3948534812e2abe4191f5810fd331fc08eb3517c9f8ee1f57663685",
+    "original_current_metadata_sha256": "8c751af3d21eb7aa47bf16072075c434edd7bd6c67de65ed3fe16b05076e402a",
+    "original_current_raw_sha256": "ab2a3782aa3bceb13563fa4d64a1882a2c1fb645ba43d0419e11e83aa725e931",
+    "original_base_raw_sha256": "f5b397001daf3b6e5ad63c947bdb7114db499e1432ccc1d5c457e953377b5eac",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5398888888888889,
+        "balanced_accuracy": 0.5398888888888889,
+        "nll": 2.0393931942085803,
+        "ece15": 0.18793173419872877,
+        "brier": 0.641978177647877
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5215555555555556,
+        "balanced_accuracy": 0.5215555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5156666666666667,
+        "balanced_accuracy": 0.5156666666666666,
+        "nll": 3.1212442729030605,
+        "ece15": 0.3067163499315516,
+        "brier": 0.7672966040010043
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__defocus_blur__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "defocus_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "0a7f9f8c84b8578db6788e6517cceb8e98b27281bb0a7a18aec99fc8b1c5d88f",
+    "original_current_metadata_sha256": "3c2643c3c0249cc9fa836d1bb8aefd3886a87a0d6fdcce90d7e31c14da340014",
+    "original_current_raw_sha256": "6543db3b7c033dd9f1ea11e8cc7ed716fc34261998c9b63597dc76a247b229ae",
+    "original_base_raw_sha256": "c602e968d92da16cc1856e02c009fb1bba4597c8f4dd3ec3def01518ecb2b89b",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6273333333333333,
+        "balanced_accuracy": 0.6273333333333333,
+        "nll": 1.514115498515262,
+        "ece15": 0.1274307858314443,
+        "brier": 0.5187278664048071
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8505555555555555,
+        "balanced_accuracy": 0.8505555555555554
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8752222222222222,
+        "balanced_accuracy": 0.8752222222222222,
+        "nll": 0.38541276261402335,
+        "ece15": 0.05474164544886457,
+        "brier": 0.1858101203885121
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__defocus_blur__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "defocus_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "f22b3872c1f22472363c74a43805e4b5ecbba8747ad0d8152905afca6914331d",
+    "original_current_metadata_sha256": "de277beff570ad736cd3f92665a6ce1fb65355ac77bdf04ab67eeb78978e6e91",
+    "original_current_raw_sha256": "198c07e8922e684cfc63a03e77acfb599f0388907c4bf014534c38d79105a5ac",
+    "original_base_raw_sha256": "53878025cff02e237199bca3cba07fad86850487513d384b73fca5c137a7a143",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5626666666666666,
+        "balanced_accuracy": 0.5626666666666666,
+        "nll": 1.8478600424184752,
+        "ece15": 0.1618601318062775,
+        "brier": 0.6056725320876344
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5401111111111111,
+        "balanced_accuracy": 0.5401111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5343333333333333,
+        "balanced_accuracy": 0.5343333333333333,
+        "nll": 2.840435794557838,
+        "ece15": 0.2842918899862211,
+        "brier": 0.7272251350435294
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__elastic_transform__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "elastic_transform",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "453b83b8b1639899f9b702885dc141d6060621f382b48a35df58853275ac49e6",
+    "original_current_metadata_sha256": "d3e242b55b3d5e9b31c79a211779960571b633ea940572be97c590d0dd94cbb7",
+    "original_current_raw_sha256": "4d1bbddec26b430c0869f6b6f68fdd38d3887ced2fe968a5dfcc1fe9fcc6ae1b",
+    "original_base_raw_sha256": "6edba95c9a5240fbf92ecfcd79a73f0d143226f5964f700aa116a4c6f2bb472d",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5503333333333333,
+        "balanced_accuracy": 0.5503333333333333,
+        "nll": 1.9280593402019437,
+        "ece15": 0.16144107808682373,
+        "brier": 0.6248220000911721
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7872222222222223,
+        "balanced_accuracy": 0.7872222222222222
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8128888888888889,
+        "balanced_accuracy": 0.8128888888888889,
+        "nll": 0.6171056150824245,
+        "ece15": 0.0914692014356028,
+        "brier": 0.2799429144436216
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__elastic_transform__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "elastic_transform",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "b5620697230f78bce77a3c12d499ae940b83c0161e08dda60053c942fb01e0f7",
+    "original_current_metadata_sha256": "86c9d88432fa0b155030d3a64dcd3b6788137d169b50f60d9a9bca3380b15d2b",
+    "original_current_raw_sha256": "7741d744b84e0dd6af06cf0d0e1bc2a67418d72aadad8c27174a1603d9ad8249",
+    "original_base_raw_sha256": "f86cecab65bbb6688683e36f132bdce81c0a9581e12c672245dbbda6e4d99d84",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.4491111111111111,
+        "balanced_accuracy": 0.449111111111111,
+        "nll": 2.498314867206504,
+        "ece15": 0.21687246398628968,
+        "brier": 0.7541999663292813
+      },
+      "ccn_output_em": {
+        "accuracy": 0.42233333333333334,
+        "balanced_accuracy": 0.42233333333333334
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.4182222222222222,
+        "balanced_accuracy": 0.41822222222222216,
+        "nll": 3.835187782685675,
+        "ece15": 0.3569851382592428,
+        "brier": 0.905032426528944
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__fog__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "fog",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "76b12e3b46c205012c98ba1597ec77042515fa906aae77bd23840dec418100b1",
+    "original_current_metadata_sha256": "094cffc2d424139ce6802207a1debae6bdc5c37df351a7b559be06c70f4902ab",
+    "original_current_raw_sha256": "336311aa620cef2d0638005a42dcf331994b3efd4b276e4baf9d39435a155f55",
+    "original_base_raw_sha256": "e5f19c7f635fbcc335c49b05a4182d457d51f79de2afba2c647273e4a46be28e",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5735555555555556,
+        "balanced_accuracy": 0.5735555555555556,
+        "nll": 1.7870035469343126,
+        "ece15": 0.14368137095362388,
+        "brier": 0.5891111623655815
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8036666666666666,
+        "balanced_accuracy": 0.8036666666666669
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8318888888888889,
+        "balanced_accuracy": 0.831888888888889,
+        "nll": 0.5243362232678355,
+        "ece15": 0.07411462833585429,
+        "brier": 0.24829707151227315
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__fog__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "fog",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "fa46a56ee562038e0d209acb93652e3d0d7d75cb573b37f69b5b71a4df480c90",
+    "original_current_metadata_sha256": "602e1fc6a60f5618e1b14b2eeff09a76d7597ea22dd965793c1ab51d3d1dca13",
+    "original_current_raw_sha256": "887cd1ee90562f0e108e248f20b92988325bc5d527d79354029bb188b9b8e824",
+    "original_base_raw_sha256": "afba373ba12f1ed310258e5e46e8d8082470c547ade217e8738fd0245e608408",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.48933333333333334,
+        "balanced_accuracy": 0.4893333333333334,
+        "nll": 2.2575627118765254,
+        "ece15": 0.18664752748362382,
+        "brier": 0.6993891032328495
+      },
+      "ccn_output_em": {
+        "accuracy": 0.46,
+        "balanced_accuracy": 0.4600000000000001
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.45422222222222225,
+        "balanced_accuracy": 0.45422222222222225,
+        "nll": 3.449869157514177,
+        "ece15": 0.32622536502008537,
+        "brier": 0.8427136723917281
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__frost__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "frost",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "c307ffb2c974b96b6b5a6fed252dbb1b17c57f6686eec31357d8376478c86bee",
+    "original_current_metadata_sha256": "c3a54267d17b5c045a1e3b3bdc83ce1b27ce622087df4545bf65fd98cd14898a",
+    "original_current_raw_sha256": "ce308f92f3f646ecf6cb456dbfea21a5ea62ea1ea48901f01eed7ce105f49307",
+    "original_base_raw_sha256": "2a6a2b3d6528592733ef1488a6ef28ec42f990d29638b82e1e4091ca301f2840",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5138888888888888,
+        "balanced_accuracy": 0.5138888888888888,
+        "nll": 2.212739820411916,
+        "ece15": 0.1883544794280872,
+        "brier": 0.6777711634956052
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7454444444444445,
+        "balanced_accuracy": 0.7454444444444444
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7736666666666666,
+        "balanced_accuracy": 0.7736666666666666,
+        "nll": 0.7815278912601953,
+        "ece15": 0.11613077622853842,
+        "brier": 0.3386732020264231
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__frost__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "frost",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "a4b53a62ef538345facf6d04d9ccd13f6f96c9b2a0bbe27cd69eb89bcd017b67",
+    "original_current_metadata_sha256": "1a2193cb3fa18b1f7554063980c6325ae6d899dab72d0c89e27e4d3852cfcba2",
+    "original_current_raw_sha256": "8b38c75742dac8ab58fbc8663c2efec5dd42e5b6a278c963943b7b6ef8b44e54",
+    "original_base_raw_sha256": "d9d7d56d39f382f9dc5be0f3487c3e3de679f7b7db12fb9dd9d46c61f0e0ed3d",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.4518888888888889,
+        "balanced_accuracy": 0.4518888888888889,
+        "nll": 2.5680895019040957,
+        "ece15": 0.22401734870889728,
+        "brier": 0.7575747471550542
+      },
+      "ccn_output_em": {
+        "accuracy": 0.42633333333333334,
+        "balanced_accuracy": 0.42633333333333334
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.4182222222222222,
+        "balanced_accuracy": 0.4182222222222222,
+        "nll": 3.858221486773595,
+        "ece15": 0.3647105198522651,
+        "brier": 0.9045561023332483
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__gaussian_noise__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "gaussian_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "eb3446f8712a5181dadd5c610d81ee3385cf120667b979843863b46e720222cb",
+    "original_current_metadata_sha256": "1ab16abbaba9d568dd6f2d4f31024173c462f4879a1e2fca0435ffd2584a4ce0",
+    "original_current_raw_sha256": "8a4652548b4278907efd92aa51c8e199e0258363d077d001ecb1981628356709",
+    "original_base_raw_sha256": "a3925b4ccc7cf39a80af3bb09aa4bad1cd13f68975a23582cc981897a72558c5",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.37933333333333336,
+        "balanced_accuracy": 0.3793333333333333,
+        "nll": 3.171388014901131,
+        "ece15": 0.24803684672448045,
+        "brier": 0.8457831576161972
+      },
+      "ccn_output_em": {
+        "accuracy": 0.579,
+        "balanced_accuracy": 0.5790000000000002
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6061111111111112,
+        "balanced_accuracy": 0.6061111111111112,
+        "nll": 1.757591823542722,
+        "ece15": 0.21814034707293462,
+        "brier": 0.5880283522024881
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__gaussian_noise__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "gaussian_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "223e9c7c2b37bb31d276b1521131f936b2920a3aad4e251e447f167e0d59a8ac",
+    "original_current_metadata_sha256": "9a3806617e5eae223e845cebb4eefbb12a4d4133a353f7a5a405d18bf1b923d3",
+    "original_current_raw_sha256": "226ec176c4d8a9dbf57d2043b3663582e589c78677047f41e5788bc5254abe61",
+    "original_base_raw_sha256": "7e4377a44e1231d7cc8ab98619fd1482cb5a8db21dde2df81eaf76dc4975da88",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.2982222222222222,
+        "balanced_accuracy": 0.2982222222222222,
+        "nll": 3.6100382599033742,
+        "ece15": 0.2951187315149638,
+        "brier": 0.9468082843272221
+      },
+      "ccn_output_em": {
+        "accuracy": 0.2708888888888889,
+        "balanced_accuracy": 0.2708888888888889
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.26422222222222225,
+        "balanced_accuracy": 0.2642222222222222,
+        "nll": 5.525845665372589,
+        "ece15": 0.4602971468414554,
+        "brier": 1.1355177555112936
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__glass_blur__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "glass_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "3655d0d07383f3c944b064fbf0153ea92774489d33b88cef294736b45a773994",
+    "original_current_metadata_sha256": "52b0aace3da8707a48a97dc3d19912e27c3d9c67e899530ce1b3d0126e614656",
+    "original_current_raw_sha256": "261cac0b69351c56fc871c08abcd2a92ee6cd27469cd4487d7fc53fc6ef15ede",
+    "original_base_raw_sha256": "53f2a627956deb5487eb8d87e50c85194da5bcb6f7561852f3663fc19b91149f",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.41855555555555557,
+        "balanced_accuracy": 0.4185555555555556,
+        "nll": 2.78330977487682,
+        "ece15": 0.23723778846846788,
+        "brier": 0.7989645578113512
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6323333333333333,
+        "balanced_accuracy": 0.6323333333333332
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6602222222222223,
+        "balanced_accuracy": 0.6602222222222223,
+        "nll": 1.4331796174526883,
+        "ece15": 0.19217846405806102,
+        "brier": 0.515675598006259
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__glass_blur__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "glass_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "79e5bd2fa6a5d82e1631b6abe9c24f5f4f65569797a6d3ae7ac4ba431ac0d510",
+    "original_current_metadata_sha256": "a47e5b6c602ba8aa26a3828085d135cff02547ad99601944d0b2f634f2da1a4f",
+    "original_current_raw_sha256": "114ce23fcd4d810f01977092e24f1db7aaf682e51c9fd06f34ae910052768e4e",
+    "original_base_raw_sha256": "7dc959152a8c761c33af3ad24d4b4bf82e64109e1ec44c537331d747c50c7a4f",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.34244444444444444,
+        "balanced_accuracy": 0.3424444444444444,
+        "nll": 3.2620245877698837,
+        "ece15": 0.28023110366699916,
+        "brier": 0.897584614842196
+      },
+      "ccn_output_em": {
+        "accuracy": 0.31877777777777777,
+        "balanced_accuracy": 0.31877777777777777
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.31122222222222223,
+        "balanced_accuracy": 0.31122222222222223,
+        "nll": 4.9902069825843265,
+        "ece15": 0.43148118505005484,
+        "brier": 1.0675228086200972
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__impulse_noise__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "impulse_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "8f44507a0e491ad323ee99f91534bf35e625f3c3ec80866d2cd41daf5b2f7631",
+    "original_current_metadata_sha256": "32fa1b66c63ae7f96c76936abdfe0769162c34edb14f4dc5b4934508c409aba0",
+    "original_current_raw_sha256": "3c994f8ac0f8df659f3f426020f81d8d7b29487e91fe3c2c59af51fc360f9c40",
+    "original_base_raw_sha256": "722f6a9d57e8eedfdaf386039957201fc526525722fb7d93f936f2db1c2e1214",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.3442222222222222,
+        "balanced_accuracy": 0.3442222222222223,
+        "nll": 3.2851862800804104,
+        "ece15": 0.2568047763143006,
+        "brier": 0.8799052756039071
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5567777777777778,
+        "balanced_accuracy": 0.5567777777777778
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5822222222222222,
+        "balanced_accuracy": 0.5822222222222223,
+        "nll": 1.8048090653656224,
+        "ece15": 0.22302369624886761,
+        "brier": 0.616483384154569
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__impulse_noise__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "impulse_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "966d464a1f7ce494469e0b81d4dce58902cd033e59bef15139542ea2cd7fecef",
+    "original_current_metadata_sha256": "91963593a2494cf344d62f8ac0cf74cedd2da6907d5ef485d3bbdcac94acdda4",
+    "original_current_raw_sha256": "7fed39ff1f136ddc88edaa41bb4a93a336fa3f3acfdc9662f69f0045c9f41727",
+    "original_base_raw_sha256": "cddef429e5c1837d4ef3277ca22a8309de05e9bf02534e7ee3e17f3e5697f585",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.25666666666666665,
+        "balanced_accuracy": 0.25666666666666665,
+        "nll": 3.860921651114191,
+        "ece15": 0.3037909323130703,
+        "brier": 0.9955341492658176
+      },
+      "ccn_output_em": {
+        "accuracy": 0.21833333333333332,
+        "balanced_accuracy": 0.21833333333333335
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.20966666666666667,
+        "balanced_accuracy": 0.20966666666666664,
+        "nll": 5.912568567597938,
+        "ece15": 0.4893042107324219,
+        "brier": 1.1990024889802169
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__jpeg_compression__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "jpeg_compression",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "d3da7410cb2161b892150245fe839785eb40a942fc03772b287c74dbf2d8f850",
+    "original_current_metadata_sha256": "d2c4394c977c297f3f3923cbde69f14d54f2d989886417728b59e5b91999b384",
+    "original_current_raw_sha256": "863b388c81327f9ae999fe80325070fb70f164113c7e9ddc281423120a4b2ad9",
+    "original_base_raw_sha256": "9dee4fa0bda2e81d62565065f6285c0ca3d7f8ae2dd565ee3af7473cd090318e",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.47633333333333333,
+        "balanced_accuracy": 0.47633333333333333,
+        "nll": 2.3576892991491967,
+        "ece15": 0.20168609782510458,
+        "brier": 0.7121952003298477
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7164444444444444,
+        "balanced_accuracy": 0.7164444444444443
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.748,
+        "balanced_accuracy": 0.7480000000000001,
+        "nll": 0.8951970171242473,
+        "ece15": 0.12212766447256901,
+        "brier": 0.3742710338024836
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__jpeg_compression__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "jpeg_compression",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "6d199fc8dc845855ca254645d82c5369d3298bb120b5fdde5792ffbfff0dfd5d",
+    "original_current_metadata_sha256": "f5f77fae6ad9b7c8be1372b23756af2e3ccda0a6509a78e3203f8ad65212234e",
+    "original_current_raw_sha256": "2a7591426cc54ee78ad00d58cc7c3500ebcb60a6d12a3c43d0693a3b4eb4085a",
+    "original_base_raw_sha256": "5ee31df3f9e1d5d9a3f97c5d75dd3538e42da1e214e48c831bcb7e8ac54a5002",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.37533333333333335,
+        "balanced_accuracy": 0.3753333333333333,
+        "nll": 3.0020935559441644,
+        "ece15": 0.2634897075203487,
+        "brier": 0.8505441368849309
+      },
+      "ccn_output_em": {
+        "accuracy": 0.3542222222222222,
+        "balanced_accuracy": 0.3542222222222222
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.3462222222222222,
+        "balanced_accuracy": 0.3462222222222222,
+        "nll": 4.556312374213996,
+        "ece15": 0.4093663110103076,
+        "brier": 1.0131470886670293
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__motion_blur__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "motion_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "b6f3e75a6794026929d2de29defb6a62eececce9d9595096de8b232fc52a0b2b",
+    "original_current_metadata_sha256": "e047c5f03a5f5e7ffdf953b310c65d9fd6a18d37a530bdbc54ca758c8247c89b",
+    "original_current_raw_sha256": "dedb4e6162af5e00a1cab9c05ab94d6e816e2df1fa976eb5472258bb65975b6a",
+    "original_base_raw_sha256": "97b9681543cf45f4b4d90f82ae35bfca4a989b19017effa483418da0fc000aa8",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5976666666666667,
+        "balanced_accuracy": 0.5976666666666667,
+        "nll": 1.7404691967423769,
+        "ece15": 0.1447565379208119,
+        "brier": 0.5608260336133306
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8184444444444444,
+        "balanced_accuracy": 0.8184444444444445
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8445555555555555,
+        "balanced_accuracy": 0.8445555555555557,
+        "nll": 0.49172869671100883,
+        "ece15": 0.07832234842444638,
+        "brier": 0.23189588560334334
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__motion_blur__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "motion_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "f1e91f21bb4abf3157d5726137cf45563bd2abf00de3d69ef94a73de7f35522c",
+    "original_current_metadata_sha256": "3cf00a99e65619df5208b5d10a3022ed7d2cf8c9a4714bb4569916bbf9ee566f",
+    "original_current_raw_sha256": "758bde45c0423c2bf0a56dca2a005419c4e2f66b5a90065b5cab9e319276c292",
+    "original_base_raw_sha256": "5106b18c4f127c9d4c9e60ca07b7313d319d1bd1888e0aa71a851fad29d35a5e",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5327777777777778,
+        "balanced_accuracy": 0.5327777777777777,
+        "nll": 2.09416996563171,
+        "ece15": 0.18474044698702413,
+        "brier": 0.6476332753121203
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5145555555555555,
+        "balanced_accuracy": 0.5145555555555557
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5087777777777778,
+        "balanced_accuracy": 0.5087777777777778,
+        "nll": 3.1391044457423862,
+        "ece15": 0.3047640660692055,
+        "brier": 0.7732413540518133
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__pixelate__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "pixelate",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "226aa2f4af265c5e44f79655021de623b8e3c3a32dde06e2841137cd1ec96655",
+    "original_current_metadata_sha256": "7e6a2ead945586166f874c6844ad7a9110ddf6cc7f9ba07ff16ec48aac992ab1",
+    "original_current_raw_sha256": "5c131819d88bd2eb2922678860be6b566ee503e70ab9f71a41f7c4397b4a2aff",
+    "original_base_raw_sha256": "a12422530ffa44fd7f832a8616419b5bc9481e57957671c3ea061e2f53ae2f5c",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5433333333333333,
+        "balanced_accuracy": 0.5433333333333332,
+        "nll": 2.0126423935488207,
+        "ece15": 0.1687819667335691,
+        "brier": 0.632658800627937
+      },
+      "ccn_output_em": {
+        "accuracy": 0.771,
+        "balanced_accuracy": 0.7709999999999998
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7975555555555556,
+        "balanced_accuracy": 0.7975555555555556,
+        "nll": 0.7460408635724661,
+        "ece15": 0.10197778405896066,
+        "brier": 0.3037487232085004
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__pixelate__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "pixelate",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "da452984b150b4c918003d4dd98b5de6a3a26c8daee2dcaff0d24838d4962c44",
+    "original_current_metadata_sha256": "c58dfa24f48710957225278a413af30c4cf529b27de6eae32618fc88a90de2c5",
+    "original_current_raw_sha256": "3abd91656d029fea8da991fb3ca32e61cf76131d27bdd7567af0672eaf6525de",
+    "original_base_raw_sha256": "1e14b173938186aa9905adc4e8a2ae7dd8f2aa06a8b50d71cd528155ef1c2713",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.47444444444444445,
+        "balanced_accuracy": 0.47444444444444445,
+        "nll": 2.439265273420042,
+        "ece15": 0.20614415887365542,
+        "brier": 0.7260274960823446
+      },
+      "ccn_output_em": {
+        "accuracy": 0.4491111111111111,
+        "balanced_accuracy": 0.4491111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.44255555555555554,
+        "balanced_accuracy": 0.44255555555555554,
+        "nll": 3.724309583301141,
+        "ece15": 0.3404011365034634,
+        "brier": 0.8658854726539756
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__shot_noise__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "shot_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "644c7f378d8492eb0970b139406192c2a7791c2670538aff3bd8ea60b916b58a",
+    "original_current_metadata_sha256": "3a994cfb0a73d104f3943e927e95db0803234affe9450bf5e3112fe908fae9d9",
+    "original_current_raw_sha256": "4ec1768818bd975141b535a13c95d7a2eb874497ab3b7a415a015bbddfd08096",
+    "original_base_raw_sha256": "4526659af6068f68c2127b2b343c31cc5031f6beacac1eed14d02cfa388ea0ac",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.36977777777777776,
+        "balanced_accuracy": 0.36977777777777776,
+        "nll": 3.178582842339078,
+        "ece15": 0.2493992077011378,
+        "brier": 0.8516029170473132
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5836666666666667,
+        "balanced_accuracy": 0.5836666666666666
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6128888888888889,
+        "balanced_accuracy": 0.6128888888888888,
+        "nll": 1.735951270062411,
+        "ece15": 0.21007151537014185,
+        "brier": 0.5786030704927679
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__shot_noise__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "shot_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "2f062a648ef9072eed13786614728990064cc9545f39d7fb487082aaebec9245",
+    "original_current_metadata_sha256": "67634905723647c6744f850f4daa1c52c192ec5b9d95d7bc2b361b3a4fa2d9a4",
+    "original_current_raw_sha256": "669f7957377fa88c77148191179b480aa511ff90a94a6f32f10b2510782e9060",
+    "original_base_raw_sha256": "3390e28101e2a40e4c901ef2c368ae0c5ecb2865734f036acf733db62242a00b",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.3045555555555556,
+        "balanced_accuracy": 0.3045555555555556,
+        "nll": 3.581454096553162,
+        "ece15": 0.2872344362777749,
+        "brier": 0.9402637901750129
+      },
+      "ccn_output_em": {
+        "accuracy": 0.27044444444444443,
+        "balanced_accuracy": 0.27044444444444443
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.263,
+        "balanced_accuracy": 0.26299999999999996,
+        "nll": 5.501436665566338,
+        "ece15": 0.4616156100576257,
+        "brier": 1.1368853897631153
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__snow__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "snow",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "b3e9d97d52df191d054458a0779d26648792f1b08f6035221ffa8d580b4b2a7a",
+    "original_current_metadata_sha256": "b974763d67b1bde1fa94db940d422540f062fa19b48775836e4676961a9f9897",
+    "original_current_raw_sha256": "1a9f85450cf4a6aaf2160bf9e7be61030ff6210bb24042a800a211779f8d3d7f",
+    "original_base_raw_sha256": "8e17e2983d745f11930af147d5df8df6c7fe62b13e914de40a0ff1faf85c9e38",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5177777777777778,
+        "balanced_accuracy": 0.5177777777777778,
+        "nll": 2.245820977010702,
+        "ece15": 0.18868877036500936,
+        "brier": 0.6735691881491486
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7501111111111111,
+        "balanced_accuracy": 0.7501111111111112
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.778,
+        "balanced_accuracy": 0.7780000000000002,
+        "nll": 0.7816045335389206,
+        "ece15": 0.11597347820249615,
+        "brier": 0.33271267893055967
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__snow__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "snow",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "08cef6b8fd55d436c10d7998c854aa5e67e6164bf9446a28538c226f24201a4b",
+    "original_current_metadata_sha256": "750adefab7143d2860adb0b91645052b73f068cfff4cdef14670ee899970b08a",
+    "original_current_raw_sha256": "817c86099955f03c2d8a6242f8d14dc33eaeff0e4a97c91cd718c99bf9e48186",
+    "original_base_raw_sha256": "b9fc554e2d5231869ab10f7110b5c9bc27c2c1cffbd1ac2bb1156ced5a741147",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.454,
+        "balanced_accuracy": 0.45399999999999996,
+        "nll": 2.6506224368692095,
+        "ece15": 0.22795382578773582,
+        "brier": 0.7616549241377918
+      },
+      "ccn_output_em": {
+        "accuracy": 0.42633333333333334,
+        "balanced_accuracy": 0.4263333333333334
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.42033333333333334,
+        "balanced_accuracy": 0.4203333333333334,
+        "nll": 3.9473923083440816,
+        "ece15": 0.3693654357446176,
+        "brier": 0.9089216193141718
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar100__resnet20__zoom_blur__5__class_sorted__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "zoom_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "affa324e5f14530f9569061429df42e50d4e1e5e6c26c0877e0d679b6f6084ed",
+    "original_current_metadata_sha256": "7b275c386a46eede0c2ef869bdc14117dd81af04693fc2db957e199ee65d6d56",
+    "original_current_raw_sha256": "04d3fc149e7a9bd42da6f67820d24a1c4f7f91f89acea040d80e7c5fb5eb1482",
+    "original_base_raw_sha256": "5a828234192ad5565123191ebae50a3d99e68c464db74c20298d6c1dc6f2bb15",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6262222222222222,
+        "balanced_accuracy": 0.6262222222222222,
+        "nll": 1.5020764635937955,
+        "ece15": 0.12531065296499536,
+        "brier": 0.5182106378004234
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8537777777777777,
+        "balanced_accuracy": 0.8537777777777777
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8742222222222222,
+        "balanced_accuracy": 0.8742222222222223,
+        "nll": 0.3798516348069591,
+        "ece15": 0.05731457023110399,
+        "brier": 0.1852042415234524
+      }
+    },
+    "stream_sha256": "3390efb6551d753310f8930da17b4a7777d098a40517b54d6467e9c4fac7a952",
+    "labels_sha256": "0e083bb61834c77ee509b8487b77a6b89521ebeddb4d0787eb80bdf34fcaeae4"
+  },
+  {
+    "key": "cifar100__resnet20__zoom_blur__5__shuffled__101",
+    "dataset": "cifar100",
+    "architecture": "resnet20",
+    "corruption": "zoom_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "0d4aad265335e760ddff6e7d16b0841949c5457829e290539c150743b0b8134d",
+    "original_current_metadata_sha256": "823a4e5a44125ccfc173fd155a4a9e388f1d36e4ed02c44b8fc7c28192639bbd",
+    "original_current_raw_sha256": "c401b00a9281bda22e871d4f66038e3c381fa4773a9db1154d0dbf86af8a6770",
+    "original_base_raw_sha256": "c2a834e4a3924fbf98f7bd05c1e45d5cd2f51f18b2d12ae59063a8e7f616d810",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5703333333333334,
+        "balanced_accuracy": 0.5703333333333334,
+        "nll": 1.764455951918415,
+        "ece15": 0.15822896794158373,
+        "brier": 0.5924655349641176
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5506666666666666,
+        "balanced_accuracy": 0.5506666666666666
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5445555555555556,
+        "balanced_accuracy": 0.5445555555555557,
+        "nll": 2.759600679098602,
+        "ece15": 0.2768382612483965,
+        "brier": 0.711848440698175
+      }
+    },
+    "stream_sha256": "274e35c4dfb473be82dc18e679095d77dd4b12f1a80b37249f2eb66604fdc6b0",
+    "labels_sha256": "b48b1f4f35474644754435bf83a1c02d86939efda3d90788bc72035d8e68a150"
+  },
+  {
+    "key": "cifar10__resnet20__brightness__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "brightness",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "f4dca9ec79ecf16774446447d736441063472d2dbc3bb3cac2babf6a827be2c4",
+    "original_current_metadata_sha256": "d409c7158dc9d6ff299ee16fbbcaa697948c1d2581b40716cbe8b5754390e292",
+    "original_current_raw_sha256": "4f8896ccc4ee61a17f5b986d18bd91e4d568f10dc637ad253d767d83f8414941",
+    "original_base_raw_sha256": "39569a7a78e1e82b18820fbfb340ca3d45810064d0da40fe2b971da460592774",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8721111111111111,
+        "balanced_accuracy": 0.8721111111111112,
+        "nll": 0.547225926228348,
+        "ece15": 0.07549803615727876,
+        "brier": 0.20585231073313323
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9425555555555556,
+        "balanced_accuracy": 0.9425555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.966,
+        "balanced_accuracy": 0.966,
+        "nll": 0.09870079779354385,
+        "ece15": 0.015421932951758298,
+        "brier": 0.052135623537257626
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__brightness__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "brightness",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "242163fc7a701d531ddb3f132fa2daeec055feaf2b56015ea00b77953af18c5a",
+    "original_current_metadata_sha256": "e7c766328a9d5aa7ec2cd6da037945de7a419cab54bec154ee296849c20967a3",
+    "original_current_raw_sha256": "8c322f840c68c4bb16d8acccc04edb0d24b16d26d14e40ee1be2a8d4dbfa2c36",
+    "original_base_raw_sha256": "95bc11862fe180109e7299b79c1039047c468a2ab42db1bdf00e824f42cf8127",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8948888888888888,
+        "balanced_accuracy": 0.8948888888888888,
+        "nll": 0.4143629030067375,
+        "ece15": 0.05964649306248376,
+        "brier": 0.16607147053354643
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8931111111111111,
+        "balanced_accuracy": 0.8931111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8922222222222222,
+        "balanced_accuracy": 0.8922222222222222,
+        "nll": 0.35768205822285215,
+        "ece15": 0.03484801327880166,
+        "brier": 0.16235112767034499
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__clean__1__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "clean",
+    "severity": 1,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "0846f605c98751558ea2182783876c40cd105ce3cc0b37affd208d1a5585153e",
+    "original_current_metadata_sha256": "efd7c83a959c8c3f4264fe2797d644fe4065f7ca5e091a753069b41ad0e23e24",
+    "original_current_raw_sha256": "9700052430858c55614f7d48e2bb749bb2774cdec77603aa180500a3baa6e59a",
+    "original_base_raw_sha256": "29cd91de96163479286308192e55b76fc9891ff34a72be7a105eddc4ed5997d3",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.9012222222222223,
+        "balanced_accuracy": 0.9012222222222223,
+        "nll": 0.4152111233355469,
+        "ece15": 0.05854814488024965,
+        "brier": 0.1597020993764059
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9561111111111111,
+        "balanced_accuracy": 0.9561111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9747777777777777,
+        "balanced_accuracy": 0.9747777777777777,
+        "nll": 0.06730275999965958,
+        "ece15": 0.011001898974733224,
+        "brier": 0.03767062224364771
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__clean__1__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "clean",
+    "severity": 1,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "2a268895203998f2d00d6943433b1207fcdbf4bf0a1a54311c7a41aa29541317",
+    "original_current_metadata_sha256": "bbe64d9a002437536088436d75d2a6c3babd81217e1ee4ae69203ac534c54662",
+    "original_current_raw_sha256": "7c839258667365e6b11e25013be0ac15dc39859016deab90df538a0cdc587ff1",
+    "original_base_raw_sha256": "65f780760819054859d681f68c01fb02170099720305a299f3a2c765c94b3a59",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.9225555555555556,
+        "balanced_accuracy": 0.9225555555555556,
+        "nll": 0.29456924466182927,
+        "ece15": 0.04321668182387463,
+        "brier": 0.12297362660523845
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9211111111111111,
+        "balanced_accuracy": 0.921111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9214444444444444,
+        "balanced_accuracy": 0.9214444444444444,
+        "nll": 0.2556361548342903,
+        "ece15": 0.023998862262709236,
+        "brier": 0.12033385572708641
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__contrast__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "contrast",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "965e33549b64658472c1e015ee2e25753854959cf9440f50b69af72798524c03",
+    "original_current_metadata_sha256": "9933063acf3a7f2fea2d78c02aaff6e71f2e2393aecce7a483c9046c0703c653",
+    "original_current_raw_sha256": "78b693ab62929fdc82bcf4a27438bce6322ae20a0253fb98ec0b1c0a2a8319f6",
+    "original_base_raw_sha256": "9e8e1573cea2d85cc028679071fd86a2e5f2caf556c9180f2c1b5dc04c49bae0",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8343333333333334,
+        "balanced_accuracy": 0.8343333333333334,
+        "nll": 0.7644091722716041,
+        "ece15": 0.10267727373456087,
+        "brier": 0.26905877905756237
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9135555555555556,
+        "balanced_accuracy": 0.9135555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9424444444444444,
+        "balanced_accuracy": 0.9424444444444445,
+        "nll": 0.1966659398707286,
+        "ece15": 0.03202222318892983,
+        "brier": 0.09264918357331411
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__contrast__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "contrast",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "fe32c095836484a5cb8c58e2ab1df4a3628f4297b968eaa245931b477751a4c5",
+    "original_current_metadata_sha256": "27c5c7e73de651e7c664bd2ebda0f4f76c099dcd608af6e4afaf0216b514eff2",
+    "original_current_raw_sha256": "7924e6929d9700096b6bfb2c34371c17bc9faaa235fbab503784b01207971f68",
+    "original_base_raw_sha256": "d0154a6661a009513ff2bc1cd6aad7ab276a6ec600fe328d6115157807941c34",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8461111111111111,
+        "balanced_accuracy": 0.846111111111111,
+        "nll": 0.6545659679341028,
+        "ece15": 0.09138082827567212,
+        "brier": 0.24756211885143264
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8433333333333334,
+        "balanced_accuracy": 0.8433333333333334
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8381111111111111,
+        "balanced_accuracy": 0.838111111111111,
+        "nll": 0.5588039154682968,
+        "ece15": 0.06456281907524651,
+        "brier": 0.2444588404562226
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__defocus_blur__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "defocus_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "7f0c18dbd24ffc394d2815a499e5a28cecd0a4bb6464e35ba20da5ba56c8a3db",
+    "original_current_metadata_sha256": "8d5c797a9b44aba385f8a1646a3451273dd769e3f5c59717e6b8ee707ed7bb98",
+    "original_current_raw_sha256": "6eb6f0334ad053c0870e17797176729e37ef17e2f3caa26db66121bef9f7947b",
+    "original_base_raw_sha256": "e4308531de6283b4eba28318ecb9662aadaa5346cbdb8fc20d44ea9121f8a720",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8347777777777777,
+        "balanced_accuracy": 0.8347777777777778,
+        "nll": 0.7317216947065819,
+        "ece15": 0.1004909694259973,
+        "brier": 0.2657984559642601
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9153333333333333,
+        "balanced_accuracy": 0.9153333333333332
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9442222222222222,
+        "balanced_accuracy": 0.9442222222222222,
+        "nll": 0.16806802161072387,
+        "ece15": 0.027366965506339276,
+        "brier": 0.08758980667035356
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__defocus_blur__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "defocus_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "b88b02b2c869f52c1a04ab3e97871fc1e8b7240d22b1e3bfe2992776d3df33fa",
+    "original_current_metadata_sha256": "93c4601e1e82f038813de9c761d98098d3c539e05433657318ed5d7215b9215f",
+    "original_current_raw_sha256": "8223fb64b663ccd07311b774c0e291f64c903139a69c9959f2c1188d9f91db7a",
+    "original_base_raw_sha256": "092c164ba4dc36b4413418b972d2b0fcc0b6cd03a71ada8d27c9a008b225023b",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8484444444444444,
+        "balanced_accuracy": 0.8484444444444446,
+        "nll": 0.624379747916823,
+        "ece15": 0.08814104979843077,
+        "brier": 0.24272757142061133
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8418888888888889,
+        "balanced_accuracy": 0.8418888888888889
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8386666666666667,
+        "balanced_accuracy": 0.8386666666666667,
+        "nll": 0.5464231407396672,
+        "ece15": 0.06143188682307871,
+        "brier": 0.2415330906567023
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__elastic_transform__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "elastic_transform",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "32a181357a8fd8775e99a372184c657f294d21ba9da3f116c75293e9de9724ed",
+    "original_current_metadata_sha256": "0319f36147c42553476b358aa5f4a910a69d7ae671f4889c1bf2231673f4cc94",
+    "original_current_raw_sha256": "e90e6007c7ff00283207967677122e5140dbdda1f3ec9dae4ff06c9cb843a7d0",
+    "original_base_raw_sha256": "aa6f320b2bb7ddadca72e192fcc2c4ea5af15ac09abe92de7c6f59b71f01195a",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6971111111111111,
+        "balanced_accuracy": 0.6971111111111111,
+        "nll": 1.4702001539908338,
+        "ece15": 0.19683696163915573,
+        "brier": 0.49241948079913267
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8064444444444444,
+        "balanced_accuracy": 0.8064444444444445
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8518888888888889,
+        "balanced_accuracy": 0.851888888888889,
+        "nll": 0.4566281580773459,
+        "ece15": 0.07791806821090465,
+        "brier": 0.22272827892678804
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__elastic_transform__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "elastic_transform",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "e83a8cd39abcc8cb014d77bc0e631c243c7c23965b5eec58daf431752ff36a80",
+    "original_current_metadata_sha256": "3a8fe9a5227305f28ea81eb4a8cd3cc4e3af4a141016b242d3f7c6b94f74565b",
+    "original_current_raw_sha256": "956bc6c68e7d0f0107d667c9b3173f7f5a9be750f820db4a56f1c0cf832f065d",
+    "original_base_raw_sha256": "8f218f20e9af13d727f0b013940656cabebb58b7aae1b4ad0d1b34a392c8036a",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.739,
+        "balanced_accuracy": 0.739,
+        "nll": 1.1122190015165019,
+        "ece15": 0.16158442553461846,
+        "brier": 0.41412214285558174
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7331111111111112,
+        "balanced_accuracy": 0.733111111111111
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7277777777777777,
+        "balanced_accuracy": 0.7277777777777777,
+        "nll": 0.9833100795362635,
+        "ece15": 0.12158602846869138,
+        "brier": 0.41218849587454176
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__fog__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "fog",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "154b2e2870623f8e8eccd2634e5fede9ad4ef5f420b55a1385a6835bffdc121a",
+    "original_current_metadata_sha256": "c7cf7116471461dfb1b835224648ede1294fb6128df81bc938443630d7b51f77",
+    "original_current_raw_sha256": "e81e791744269b63dcf91560736d555b9866f6cdaf9af53e2816d10851325a4f",
+    "original_base_raw_sha256": "c6dc97067dd2de9e60793b9583754a81b29e410016929ac0dc185a571bf9f76a",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8011111111111111,
+        "balanced_accuracy": 0.8011111111111111,
+        "nll": 0.910631660991031,
+        "ece15": 0.1253614457277964,
+        "brier": 0.31964390463224013
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8878888888888888,
+        "balanced_accuracy": 0.887888888888889
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9208888888888889,
+        "balanced_accuracy": 0.920888888888889,
+        "nll": 0.24371055389067287,
+        "ece15": 0.04101473052311615,
+        "brier": 0.12201757165690964
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__fog__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "fog",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "d838a2d9467d3756ebc808297c9868dbf1199b6844bfdbee086fd4e113816dc1",
+    "original_current_metadata_sha256": "f9e21094c921d9b2ed4913f268c84a838441ec9734de4b7a14f5e81cae14feb5",
+    "original_current_raw_sha256": "4f3f25c01812b4e97d98a130ae6a214ff77847e878d88287458a99564fb37cee",
+    "original_base_raw_sha256": "398b1eb17c9430f8271e891284ff938667528be036ae96a141163ce5fa1ed81f",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8268888888888889,
+        "balanced_accuracy": 0.8268888888888888,
+        "nll": 0.7327149761044361,
+        "ece15": 0.10422579342421831,
+        "brier": 0.27841752179331625
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8215555555555556,
+        "balanced_accuracy": 0.8215555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.817,
+        "balanced_accuracy": 0.817,
+        "nll": 0.6373622132432414,
+        "ece15": 0.07434618540959786,
+        "brier": 0.2754892620920236
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__frost__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "frost",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "008a3101a361f1f4c81a9df2ef1ace8dbc79682a94ff730228963f48ab1d4d9d",
+    "original_current_metadata_sha256": "a419eb66393cef6f5c6748ab10fa2f53ffbf6db8883050fc0c9cae5e6e58fedd",
+    "original_current_raw_sha256": "2c9fe9900e3198fd28723f19411438705f2809e360cfbf0d053244f6c55100b3",
+    "original_base_raw_sha256": "7128dbe6492734291885cc3f4cbd38157b66477ac4456a880556463b659b9187",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7435555555555555,
+        "balanced_accuracy": 0.7435555555555556,
+        "nll": 1.2666066898213444,
+        "ece15": 0.16530044206402483,
+        "brier": 0.4149189462919953
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8413333333333334,
+        "balanced_accuracy": 0.8413333333333334
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.882,
+        "balanced_accuracy": 0.882,
+        "nll": 0.36823787940740155,
+        "ece15": 0.0638347194437257,
+        "brier": 0.17970218545002792
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__frost__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "frost",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "ab91fd9db045637aa1753325dbbed72b773c7181d5455669dae469e568082cb5",
+    "original_current_metadata_sha256": "c7522579395a98a4426b5bcb55f2e38575e426dcb5b6509bf34be262936fec5a",
+    "original_current_raw_sha256": "63e8fabcce099cceae0b98d58ee949c266b459403e288ef9dd1649f8f567f229",
+    "original_base_raw_sha256": "d0be275d9bf710ca4189de339aea8e9fc4e33933cd47d2315a3d7247e5fcfb46",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7742222222222223,
+        "balanced_accuracy": 0.7742222222222223,
+        "nll": 1.0057471647668472,
+        "ece15": 0.13997634246468482,
+        "brier": 0.3640690998274205
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7683333333333333,
+        "balanced_accuracy": 0.7683333333333333
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7616666666666667,
+        "balanced_accuracy": 0.7616666666666666,
+        "nll": 0.8582697223031591,
+        "ece15": 0.10694097875673178,
+        "brier": 0.35703658199800153
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__gaussian_noise__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "gaussian_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "6c10d3fc270d2524deacdc4bd673df884d070bf2973f660400300b0ee8fe148e",
+    "original_current_metadata_sha256": "2f7b99ed150830a55da6e539c5b13b626b65005f6532a6c719329faf91150756",
+    "original_current_raw_sha256": "aab89358f5a8465ece5a1578fc3d176bb74588b09fde6122068fa927f1f069f0",
+    "original_base_raw_sha256": "d72af5f790d37b9857a00841fdf6692c2f7cd52a946f87bdeb86b1a838212314",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5524444444444444,
+        "balanced_accuracy": 0.5524444444444445,
+        "nll": 2.460135016453777,
+        "ece15": 0.30562914441129907,
+        "brier": 0.7275519982692197
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6591111111111111,
+        "balanced_accuracy": 0.6591111111111112
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7051111111111111,
+        "balanced_accuracy": 0.705111111111111,
+        "nll": 1.1131446297768395,
+        "ece15": 0.17570097315275832,
+        "brier": 0.4542394889836749
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__gaussian_noise__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "gaussian_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "64e0e9c49f46449d984e6dfb6bcf79210caa7e5ffca1d31c7a9ef11ab9f1329f",
+    "original_current_metadata_sha256": "9610ff7ac47cf37e5f2016d7b6795cb0d74efed0635d1d7937220d4ea2349894",
+    "original_current_raw_sha256": "c599b18f8a84696a1a930b6265b6d8fa00fdbf2ce94e4a53e2d2f3d31874cd34",
+    "original_base_raw_sha256": "73cb0ebc51262e9d1e0436b6a05ebde90e0c87fa8ed0004a1dc1e513b88fd0dc",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6492222222222223,
+        "balanced_accuracy": 0.6492222222222223,
+        "nll": 1.6467788360918252,
+        "ece15": 0.23086716643386573,
+        "brier": 0.5689484264245334
+      },
+      "ccn_output_em": {
+        "accuracy": 0.638,
+        "balanced_accuracy": 0.638
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6261111111111111,
+        "balanced_accuracy": 0.6261111111111112,
+        "nll": 1.4832847062878036,
+        "ece15": 0.19992791308771118,
+        "brier": 0.5763560497640992
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__glass_blur__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "glass_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "7081ae4cd8e61884207eccb3863803e2f34ab6ff9ae2004c0cce86549ab84daa",
+    "original_current_metadata_sha256": "eee8e45b4c1352ff3576fd270f88a4f95dc19f2cfb7d662477a3e8de147fee2b",
+    "original_current_raw_sha256": "f3659f8dcd6d37885caf6b133f779ac16cbafc3628a694d9fae6ced955d9401c",
+    "original_base_raw_sha256": "ffb9dfa8499903b670791581f23852a3c7f31bb8597dbc26fea5076c5c7b2d12",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.48644444444444446,
+        "balanced_accuracy": 0.48644444444444446,
+        "nll": 2.793791143466735,
+        "ece15": 0.35896083205760443,
+        "brier": 0.8387834282354015
+      },
+      "ccn_output_em": {
+        "accuracy": 0.593,
+        "balanced_accuracy": 0.5929999999999999
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6495555555555556,
+        "balanced_accuracy": 0.6495555555555556,
+        "nll": 1.3048792895920103,
+        "ece15": 0.20840610925748093,
+        "brier": 0.545878802351125
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__glass_blur__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "glass_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "b8098076e7007af27939e0e5de053744af2392cf83ece4b4e2c27362a2bbf664",
+    "original_current_metadata_sha256": "fbd4b713b5635eb63c7fd977150b71222b935dbdb2fa75502d2e8c15e15d1637",
+    "original_current_raw_sha256": "1246854e9384533162ef3182e6b320c8974227056308ee9406ee2ab4f83e46c7",
+    "original_base_raw_sha256": "21657857d07aef82d9c1863c8997122bf8446d264a2bbe20367e1d24029ef7a2",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5818888888888889,
+        "balanced_accuracy": 0.5818888888888889,
+        "nll": 1.9367344943959373,
+        "ece15": 0.2793418281893272,
+        "brier": 0.6754428313022376
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5685555555555556,
+        "balanced_accuracy": 0.5685555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.556,
+        "balanced_accuracy": 0.5559999999999999,
+        "nll": 1.838676505089813,
+        "ece15": 0.25147991432057337,
+        "brier": 0.6871554982719447
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__impulse_noise__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "impulse_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "7611aa1070b80f3fd9706743036dfbff5a6a504152f543e3937933b3db4ddae4",
+    "original_current_metadata_sha256": "7addb71a389f72246a0dbcd8fc08e627de31c1f058ce71f93b2948b07684ef07",
+    "original_current_raw_sha256": "7fc2da061cb0bdee3a68503f0466d821c4feff361e45d5d0fd36d2dd2fe2194a",
+    "original_base_raw_sha256": "2bc640480def5cadc0df9c15729658f2e899e53fe40b033a9e0a7360b86f8427",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.4836666666666667,
+        "balanced_accuracy": 0.4836666666666667,
+        "nll": 2.8274463519137663,
+        "ece15": 0.35441819744869607,
+        "brier": 0.8362483256434805
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5864444444444444,
+        "balanced_accuracy": 0.5864444444444444
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6365555555555555,
+        "balanced_accuracy": 0.6365555555555555,
+        "nll": 1.3873642478444412,
+        "ece15": 0.2227314595880655,
+        "brier": 0.5658949725359856
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__impulse_noise__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "impulse_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "48d45f26934d4d0a4585800c304e9ddba0760af605ec937e5b58a5f00b919e74",
+    "original_current_metadata_sha256": "0e2036f7099a69a78bdfc4a33738f8c210a8a0e61ea662b53d055eb92185e133",
+    "original_current_raw_sha256": "90ac9e7d75d576f16711fb70fb1c2802c0146412f397a5ad99da45dbcf54601d",
+    "original_base_raw_sha256": "3828fb5a68469720eb7bb052e51876c7aa0eb4286318caa48b9ba703db15bfb2",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.567,
+        "balanced_accuracy": 0.5670000000000001,
+        "nll": 2.0468371565111454,
+        "ece15": 0.28581479362193896,
+        "brier": 0.6944122575867399
+      },
+      "ccn_output_em": {
+        "accuracy": 0.5536666666666666,
+        "balanced_accuracy": 0.5536666666666668
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.5362222222222223,
+        "balanced_accuracy": 0.5362222222222222,
+        "nll": 1.9128571951400486,
+        "ece15": 0.26276078099979505,
+        "brier": 0.7075746761412457
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__jpeg_compression__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "jpeg_compression",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "17974b72b35be284f985174c2d7737a95a843a03147bfddb224eea704abaf9a7",
+    "original_current_metadata_sha256": "8baa4257a6f2a1aa281ab7be51a4dd0c5b54274fd658d7e59abff21e8ac67d87",
+    "original_current_raw_sha256": "f7803e407d1eb16feab1f5e0334e2fe96b42d577d0bfa85204b81df201e0bad8",
+    "original_base_raw_sha256": "2153da919510384d034e3c4e3dd0e9d162be56dd9b75d1ea7ba38b563da8c53a",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.619,
+        "balanced_accuracy": 0.619,
+        "nll": 1.9842903444358146,
+        "ece15": 0.25678540119250715,
+        "brier": 0.618633570310307
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7273333333333334,
+        "balanced_accuracy": 0.7273333333333333
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7803333333333333,
+        "balanced_accuracy": 0.7803333333333333,
+        "nll": 0.7559139366935186,
+        "ece15": 0.12159242424564459,
+        "brier": 0.336192899736747
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__jpeg_compression__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "jpeg_compression",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "12e4ca55964aba100fd947e624cf61fac1a867623605ccd7187d3284505e5151",
+    "original_current_metadata_sha256": "f1db117ad9d461d776af3b8e7bbea912fa86de9e98dd1a46748d41aabf546197",
+    "original_current_raw_sha256": "10718be1cf8cc55273850e15c375a167d1691eba3a5c55b705a29035d1072462",
+    "original_base_raw_sha256": "bff0bc18ee46f5423479de798cbdf579f6020269155f736af3c13a5a19e8b3e9",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7046666666666667,
+        "balanced_accuracy": 0.7046666666666667,
+        "nll": 1.3307515634888436,
+        "ece15": 0.19110356370953588,
+        "brier": 0.4756365293603584
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6948888888888889,
+        "balanced_accuracy": 0.6948888888888889
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6886666666666666,
+        "balanced_accuracy": 0.6886666666666666,
+        "nll": 1.17475030519053,
+        "ece15": 0.15858627329990377,
+        "brier": 0.4755947835683083
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__motion_blur__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "motion_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "24ccee264ea0c8cb2961041456a64e52e50ac0c011587de4fbe58c38978e709c",
+    "original_current_metadata_sha256": "e1a6f9ae5e796999ab8f3ee95820a24749124bd401a0b5144ef2eed3a8b3efa0",
+    "original_current_raw_sha256": "46b5153d5a588a73c3595d9cebf58cd118bc75eb8c3e4fa0678fe26976edd18f",
+    "original_base_raw_sha256": "fc35705a92b6c36a9626866acc8b3c1a5ba139ee5b0bab4b8ff71e28a897f115",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7921111111111111,
+        "balanced_accuracy": 0.792111111111111,
+        "nll": 0.9511179406171545,
+        "ece15": 0.129564319645941,
+        "brier": 0.33348167142699514
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8902222222222222,
+        "balanced_accuracy": 0.8902222222222222
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9254444444444444,
+        "balanced_accuracy": 0.9254444444444445,
+        "nll": 0.2302984549735338,
+        "ece15": 0.03875637128724993,
+        "brier": 0.11683464971344726
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__motion_blur__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "motion_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "c61f31a214ff6cf440a39c82ac7ca9ed3215e0b30af6ef69ee21840daeb4f72c",
+    "original_current_metadata_sha256": "f82803d63a5b694ede885bc538ed04337ba3ed457d5a87f19675b639652d7ca2",
+    "original_current_raw_sha256": "86b628af72e85ddfe528bd109a67e5b1f9b06dec7bee1e6ae2cc900ea853eb2a",
+    "original_base_raw_sha256": "adeb50dcfd8590ec2abbf283fc662697a46712b89c31cdc4c1a4ef038371ea8d",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8217777777777778,
+        "balanced_accuracy": 0.8217777777777778,
+        "nll": 0.7539001534044628,
+        "ece15": 0.10579486170467177,
+        "brier": 0.2826662634010003
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8188888888888889,
+        "balanced_accuracy": 0.818888888888889
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.816,
+        "balanced_accuracy": 0.8160000000000001,
+        "nll": 0.6436048117183243,
+        "ece15": 0.07121325250381065,
+        "brier": 0.2769186420191708
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__pixelate__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "pixelate",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "1d47f235f9a6d8786ede4eb5b154a25d0648efc8424b6b7b6c6ef6ca97b18f58",
+    "original_current_metadata_sha256": "da8d7fabfa9c392cf41ea4f0b2ebc3818d0decf198fccac5551d31c4920696a0",
+    "original_current_raw_sha256": "44427bbc811c6f48a6277d2b6fb3132e9db82e8f172aa5da71009e80b51b71c4",
+    "original_base_raw_sha256": "706762102fa988d2361ac86afb4779cd329e470fd5bc1cd96bdba56834cd6757",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.6956666666666667,
+        "balanced_accuracy": 0.6956666666666667,
+        "nll": 1.5883371307437315,
+        "ece15": 0.2025454459790894,
+        "brier": 0.4974465959316471
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7905555555555556,
+        "balanced_accuracy": 0.7905555555555556
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8337777777777777,
+        "balanced_accuracy": 0.833777777777778,
+        "nll": 0.6158342766965453,
+        "ece15": 0.0959786365375028,
+        "brier": 0.2574906652630986
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__pixelate__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "pixelate",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "77ef7d83842c44e4e90a7ba795f15c459887b1363b52acf8cf19826de0070c61",
+    "original_current_metadata_sha256": "c8f889720d71cd72a63b1c120b6d87947bda1dd4a12b0fafcf5d26b4db7df1d6",
+    "original_current_raw_sha256": "35909f36160dac7cf55f1f17cc0c851f0fde6447fcb97cd4305d00f38a0b2104",
+    "original_base_raw_sha256": "f0769116e714002b834fc594b366645a51e66e1defb436bf147bf932a90ebad4",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7513333333333333,
+        "balanced_accuracy": 0.7513333333333334,
+        "nll": 1.0801497860839069,
+        "ece15": 0.1550937088740602,
+        "brier": 0.3939115534962087
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7456666666666667,
+        "balanced_accuracy": 0.7456666666666667
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7393333333333333,
+        "balanced_accuracy": 0.7393333333333333,
+        "nll": 0.9687573866657498,
+        "ece15": 0.1182780180420271,
+        "brier": 0.39467152579259906
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__shot_noise__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "shot_noise",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "8f39406432c745826187ebe6a0acbf3ce01f290b3abfde94838eca8f6ab3564a",
+    "original_current_metadata_sha256": "361587f2f66045bc75f0f4d61e146654e4652b73981ee57edd897087aa121b82",
+    "original_current_raw_sha256": "8cfbdbbc975790241be231e4abb2fddf5e569955d0eebe07d527bf3fbf26e247",
+    "original_base_raw_sha256": "cb1aee3d8285511a329d6c13afa687ba13e4988508bb34132a9476dac3f96478",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.5724444444444444,
+        "balanced_accuracy": 0.5724444444444445,
+        "nll": 2.363394843809532,
+        "ece15": 0.29531196729992126,
+        "brier": 0.6997619152478263
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6752222222222222,
+        "balanced_accuracy": 0.6752222222222223
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7242222222222222,
+        "balanced_accuracy": 0.7242222222222222,
+        "nll": 1.0564638620430349,
+        "ece15": 0.16414673701546031,
+        "brier": 0.4273743345198731
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__shot_noise__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "shot_noise",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "6fa9dd874a14bd38af354427ba5d746e3568cc2b4ea5cd61cadd180e37a6dff2",
+    "original_current_metadata_sha256": "de8bab266ba153f0a004eaf89f000d158c57ce78d39e0278054fc8ef6787899b",
+    "original_current_raw_sha256": "890dd326dc57f1fcac3dee498c233ce95f6f505be88d8427345789f3a05331de",
+    "original_base_raw_sha256": "a4648e6f37cfb29044a5cf306d25dad00693c0df6d42246febe9e144ab6c6947",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.68,
+        "balanced_accuracy": 0.6799999999999999,
+        "nll": 1.514831169892468,
+        "ece15": 0.2067633444144542,
+        "brier": 0.5215286152015106
+      },
+      "ccn_output_em": {
+        "accuracy": 0.6674444444444444,
+        "balanced_accuracy": 0.6674444444444444
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.6582222222222223,
+        "balanced_accuracy": 0.6582222222222223,
+        "nll": 1.356356310435018,
+        "ece15": 0.17662731795898418,
+        "brier": 0.5248358196797778
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__snow__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "snow",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "95bde51c8f008742bfe668d6519b6c9447ce5d152bba60d54619a80c135d51d5",
+    "original_current_metadata_sha256": "b36bcb4ca32ac8f17852a9dcbcc4f7da2eb182c407664adf7cbf49a68233cf60",
+    "original_current_raw_sha256": "9ea4c23acfdea8ad24e43d3467db44df7a267ee86742beece1c28e7b14a1be58",
+    "original_base_raw_sha256": "222b5a88a8c7ccef4817fba96658122a4b2a8963346608b1a172cfbeb1d9d6aa",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7173333333333334,
+        "balanced_accuracy": 0.7173333333333333,
+        "nll": 1.4003755741166515,
+        "ece15": 0.1881559544393827,
+        "brier": 0.45886430984402676
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8196666666666667,
+        "balanced_accuracy": 0.8196666666666668
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8713333333333333,
+        "balanced_accuracy": 0.8713333333333333,
+        "nll": 0.41262730808499654,
+        "ece15": 0.06849580436857244,
+        "brier": 0.20200073865761473
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__snow__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "snow",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "e38d77b159ae9dd5c6644b6009de3bbebcbd06a235e8d302939d2d0013046a41",
+    "original_current_metadata_sha256": "faefc87a20d86b28b2cfc97a4768b67a674677a9a3c593bc57de5f814263bf21",
+    "original_current_raw_sha256": "acf126c1af4386c1ea7eba4d200d80ea65b10096f2362100de7dbd68246513aa",
+    "original_base_raw_sha256": "f1e735c9f512e4e940dc63809fdce9f928e6171d7ee7e23383ba50c438e5a60f",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.7695555555555555,
+        "balanced_accuracy": 0.7695555555555555,
+        "nll": 1.0118495355533872,
+        "ece15": 0.14757923642628723,
+        "brier": 0.36664313810985416
+      },
+      "ccn_output_em": {
+        "accuracy": 0.7653333333333333,
+        "balanced_accuracy": 0.7653333333333333
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.7586666666666667,
+        "balanced_accuracy": 0.7586666666666668,
+        "nll": 0.8631558844277298,
+        "ece15": 0.11548044514495717,
+        "brier": 0.3609757425786603
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  },
+  {
+    "key": "cifar10__resnet20__zoom_blur__5__class_sorted__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "zoom_blur",
+    "severity": 5,
+    "regime": "class_sorted",
+    "seed": 101,
+    "raw_sha256": "9a2462e4fc8db897131ad53c968879c6c02e9c24f35bc702b9502cba942b550f",
+    "original_current_metadata_sha256": "e6c3d094a408245a47bfbbb8fd0a17b0d8c57f8f699bca9e61338652b909dd23",
+    "original_current_raw_sha256": "ed97877f1e47c8046f31462ef04db862b50b1f2793d936385b199ac156be1e6a",
+    "original_base_raw_sha256": "4144819ab8f24e7fb8c7375fbf535f063b7653a746298c5bfc01bdb811611a8e",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8154444444444444,
+        "balanced_accuracy": 0.8154444444444444,
+        "nll": 0.8200709218182564,
+        "ece15": 0.1108481265936671,
+        "brier": 0.2953825743630553
+      },
+      "ccn_output_em": {
+        "accuracy": 0.9037777777777778,
+        "balanced_accuracy": 0.9037777777777778
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.9354444444444444,
+        "balanced_accuracy": 0.9354444444444443,
+        "nll": 0.19809582418473776,
+        "ece15": 0.030430905578091347,
+        "brier": 0.0990502567263231
+      }
+    },
+    "stream_sha256": "c8a9f51bc7bc18e90f03619f307bc152e4fa0cb65f6680fdfe5ad3afa5aa680b",
+    "labels_sha256": "5ae7ddfc6e700770d9fe63cc2c9e608ede306965ee67be49f8ab9ea99fc1c23e"
+  },
+  {
+    "key": "cifar10__resnet20__zoom_blur__5__shuffled__101",
+    "dataset": "cifar10",
+    "architecture": "resnet20",
+    "corruption": "zoom_blur",
+    "severity": 5,
+    "regime": "shuffled",
+    "seed": 101,
+    "raw_sha256": "3ff97182ad6e233950733cdc1afaad3f46a0acfa3ae8a3f7f2365f0003d75f55",
+    "original_current_metadata_sha256": "05f95fe23777f46031603ee79e90d17647bbfda416c0ae721fb4c767f4ac90ad",
+    "original_current_raw_sha256": "2cdfbe68934232e6641df59221b22868289a6a93eac3b02094ee41f74c0f829a",
+    "original_base_raw_sha256": "5499eed314f0599c713023cb1cdc74c31f14ca3b41ab0b3bb07cda22b1fca988",
+    "metrics": {
+      "ccn_native": {
+        "accuracy": 0.8491111111111111,
+        "balanced_accuracy": 0.8491111111111109,
+        "nll": 0.6125305966299405,
+        "ece15": 0.08597872617424533,
+        "brier": 0.2398781215725788
+      },
+      "ccn_output_em": {
+        "accuracy": 0.8465555555555555,
+        "balanced_accuracy": 0.8465555555555555
+      },
+      "ccn_calibrated_output_em": {
+        "accuracy": 0.8424444444444444,
+        "balanced_accuracy": 0.8424444444444446,
+        "nll": 0.5497987733131025,
+        "ece15": 0.05580690342813835,
+        "brier": 0.23975937694194122
+      }
+    },
+    "stream_sha256": "95302f448b73f73616f909669607e76d10a2ebe6b4a784c45c186fe51541bd19",
+    "labels_sha256": "03d0e7659826b328d6530346100e3004257061e97ed77240f0288a5ae01ff7f0"
+  }
+]

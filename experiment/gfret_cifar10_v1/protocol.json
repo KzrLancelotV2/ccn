@@ -1,0 +1,52 @@
+{
+  "study": "gfret_cifar10_v1",
+  "method": "G-FRET (unmodified official GFRET)",
+  "author_url": "https://github.com/youlj109/fret",
+  "author_commit": "176fc01556f7212ea24ad19fcade1eb7606779ab",
+  "dataset": "cifar10",
+  "architecture": "resnet20",
+  "seed": 101,
+  "severity": 5,
+  "batch_size": 64,
+  "regimes": [
+    "shuffled",
+    "class_sorted",
+    "moderate"
+  ],
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "hyperparameters": {
+    "lr": 0.0001,
+    "optimizer": "Adam",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0,
+    "lambda": 100,
+    "filter_K": 100,
+    "GFRET_K": 0.95,
+    "label_consistance": true
+  },
+  "source": "Identical existing ResNet20 checkpoint and preprocessing to saved TENT/CCN; no source retraining.",
+  "readout": "Official forward returns original classifier logits before update; no output EM.",
+  "reset": "New author adapter per corruption/order. Keep support memory and BN affine weights across batches, including class boundaries.",
+  "comparison": "Reuse exact severity5/seed101 saved CCN, TENT and BatchBN rows, matching stream identities; do not compare with all-severity averages.",
+  "qualification": "Transfer official corruption-runner defaults to shared CIFAR10 ResNet20/32px/B64; published CIFAR experiment uses ResNet18/224px/B128 and continuous cross-corruption adaptation. Our independent stream resets match CCN. Not a reproduction of published scores.",
+  "scope": "45 corrupted plus 3 clean streams, one ordering seed; no tuning, no other datasets, no local GPU experiments, no automatic expansion."
+}

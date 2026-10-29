@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "authority": "User explicitly requested fix and relaunch after the cross-environment replay diagnosis.",
+  "reason": "Exact replay across Windows RTX3080/cuDNN9.7.1 and Linux A100/cuDNN9.5.1 failed despite exact original/current same-device TENT equivalence.",
+  "change": "Create 180 versioned reset references: TENT/EATA/TRIBE, 2 datasets, 2 regimes, 3 seeds, clean plus 4 corruptions. Both directions and reset references stay on the same assigned physical A100. Retain all original controls and completed sequences.",
+  "unchanged": "All scientific method settings, checkpoint/data identities, stream orders/seeds, native output timing, CCN definition, six-segment no-reset protocol, metrics, recovery thresholds.",
+  "validation": "Keep exact full-clean replay. Validate original/current gradient implementations over each full clean reset reference with exact logits, updated model state, optimizer and EATA history. No cross-device tolerance relaxation.",
+  "limits": "New A100 reset references replace only gradient-adapter diagnostic comparators; historical benchmark tables are unchanged. Earlier exploratory transition results existed before this operational amendment; no outcome-driven tuning.",
+  "candidate_gpus": [
+    0,
+    1,
+    3
+  ]
+}

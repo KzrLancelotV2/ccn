@@ -1,0 +1,1350 @@
+{
+  "records": {
+    "cifar100__resnet20__brightness__5__class_sorted__101": {
+      "file": "cifar100__resnet20__brightness__5__class_sorted__101.npz",
+      "sha256": "fb3be5af61a9957bbcbccd925f64f15cd8eb09579cfc8f2d7ab987fbfd6c8d8a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_brightness_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "64f24292d7aa77d2b258ddb67887c4a50be0e0377a29c44cbe4a195e3f70859b",
+          "metadata_sha256": "6cd7edaace42b043715db2b910a480fcc034f4e4bda4732607fa5b060a8904d4"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_brightness_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "8255c4621ba121425c2a557337b4f69bcf50557126947bb35d8279e19f4dc5d5",
+          "metadata_sha256": "6838856d64e51d1ff958d49574ee5c46526ecf01c5b35d2b16f3ecfcf7fa8a02"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_brightness_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "f231f97bf0fd583fb802ccb82476410765074659182cb47b072267f0512c900a",
+          "metadata_sha256": "d3553a29da2506a9f5a480d7a9d4424fcf1302add1b197ccc5a3910f1aca33dd",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__brightness__5__shuffled__101": {
+      "file": "cifar100__resnet20__brightness__5__shuffled__101.npz",
+      "sha256": "2812484755d6b0ff8799f022f323ad24bbbb19190825ec4d7749ba1b23f79bb0",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_brightness_s5_b64_iid_seed101.npz",
+          "raw_sha256": "85f417de65bbb57e254719c1f4cbd691d47ff08095f3ab44ef3dfd0e39ccbbbd",
+          "metadata_sha256": "debbf612140fa55a1f9d59c83698a0f9b11ba85d9688f0aee7ea6aef35e57fc8"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_brightness_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3c71bc1380855189db5d981a4b03ac876fb334651deca3e0f33fd47300bd0202",
+          "metadata_sha256": "53f55eaf23fa8ad051540559f6811c41a2c4c80a2bcbf2c043d3d580e2553273"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_brightness_s5_b64_iid_seed101.npz",
+          "raw_sha256": "4ea56e50db00358e56db5e95a013b899e6c04dc1dd501544a77934515120974f",
+          "metadata_sha256": "f5f4385b704124c60d117f173f7dd2195ea3260985239e76dff8f675de0faa7b",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__clean__0__class_sorted__101": {
+      "file": "cifar100__resnet20__clean__0__class_sorted__101.npz",
+      "sha256": "a3b94c3a017f047fd66959aa8d2815214d034b5c25b49157f34b37b436dec048",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+          "raw_sha256": "f00e4a6462a1779367d6ce01c648abffa189847b0ce2fdcffc42d0b714733b38",
+          "metadata_sha256": "ec67fefe0179213c92949048a9422c3d001ff10939be55cbcb3235e245d2729e"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+          "raw_sha256": "722c10df5937c4759212387a6ab30f2e40800d4f248686fe7c427896a7b6b194",
+          "metadata_sha256": "76c089c0dfb3c82601ff17865a7fe5c4c4baac7a3fbef4918d6bd46edf271de7"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+          "raw_sha256": "4ae260e1f554558ac9ad5c18a535390f81d92e11e853855c123a93cc2f143983",
+          "metadata_sha256": "cab424e22f491284ab0877b707aaec45bafc9f79992a911375af67275c7779e0",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__clean__0__shuffled__101": {
+      "file": "cifar100__resnet20__clean__0__shuffled__101.npz",
+      "sha256": "64587a3f6567c55e0c477ebbf80ba1ae50ccd3da55dce50c92033e6c350f800c",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_clean_s0_b64_iid_seed101.npz",
+          "raw_sha256": "085527c033b215d7979244c6ea1ac75a5ca98f2287cc5a1d6aa614aad2f44120",
+          "metadata_sha256": "7727a07194312ebec3590b075bbae9f8787da8481ee2252ac04ac2cf05e3bffb"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_clean_s0_b64_iid_seed101.npz",
+          "raw_sha256": "053a83ad3013a0e3256ed13241d6621d3b75cddd8a134bc9974ac784175efd14",
+          "metadata_sha256": "64176ab91d8913caa801a3fdfedae10c2b32c1c437a279bdd90008478d6e5d3f"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_clean_s0_b64_iid_seed101.npz",
+          "raw_sha256": "67f8e04787483fd820ad7afa3d76c475baec99fcfc84097434c302484a30b227",
+          "metadata_sha256": "32eb92a53f4b25ab413f44e14cf3c17930bdd4de4afe2753cef8792705a0c5f0",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__contrast__5__class_sorted__101": {
+      "file": "cifar100__resnet20__contrast__5__class_sorted__101.npz",
+      "sha256": "3e544697f41f114440ef00a13015ac5e3644588a8f18f3973a8a97170a93dc75",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_contrast_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "de53251cff2b28f52a845db373a5dc9c23e4ad8262075eece38e2c8dbb6bd1c0",
+          "metadata_sha256": "39d7df716f7d68e215dfd2ce53ae84f24b1c06abc8b86eff7e8cdf5d44187cee"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_contrast_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "c281ef730f0b1e85f93a8bbfaf2b0ec1a9e7227fa3fe7a83f50c14242ca0c1ac",
+          "metadata_sha256": "2aef0104f79b222604096ae2f2306f46e972cabc2d0792325688d8de9204b35b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_contrast_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "2bb956b80399ca5fd13f846d4038da6da347c6409c58cacacc526c94ebb845c6",
+          "metadata_sha256": "9a41b6f14fe32b2e8210035866242b6113f84a7e50f8cdff19ef793982b92488",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__contrast__5__shuffled__101": {
+      "file": "cifar100__resnet20__contrast__5__shuffled__101.npz",
+      "sha256": "2f65e931f1053e88b151750c4407c3dc3c85ceb9edab408bd47012a7f7e17ed2",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_contrast_s5_b64_iid_seed101.npz",
+          "raw_sha256": "f5b397001daf3b6e5ad63c947bdb7114db499e1432ccc1d5c457e953377b5eac",
+          "metadata_sha256": "80e5dca93c345863c34549dea4bfccf7ed94f31cbd09ebcd762db0309bb9ed8d"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_contrast_s5_b64_iid_seed101.npz",
+          "raw_sha256": "8d362ea7d499dc9921ea36f1d3acb180e5d02204e60b2badc182b63817e01c8b",
+          "metadata_sha256": "9acbe1d78f87646b637d3b86c8c5dafa2eafe4d7183c8e9b139cf91fba4ef78e"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_contrast_s5_b64_iid_seed101.npz",
+          "raw_sha256": "8315bdf78f46ac888266bb1003427ac178b397802b7df029d52f55818ce8d434",
+          "metadata_sha256": "5d9d0086e7e2ee969be06702ca1978af9a01a92a6844e15a8c031155f0e3b30d",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__defocus_blur__5__class_sorted__101": {
+      "file": "cifar100__resnet20__defocus_blur__5__class_sorted__101.npz",
+      "sha256": "102941d92f713b8d12c56385974fa80f67289c69251a34edcfde621ff8f082e3",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "c602e968d92da16cc1856e02c009fb1bba4597c8f4dd3ec3def01518ecb2b89b",
+          "metadata_sha256": "0410eceeea46571dee646622824767a53047ba811631bd5ec1a84b60bf2d5bff"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "ad4f7bf506fc4c53a388a574e42530318a44de31f167c92206bbbded077127aa",
+          "metadata_sha256": "0e015ac0bb38cdfdac733b407df7578c428ef8b6b26ee67f79301198ddf44b73"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "41555597551d06f8f894a83c4eeb1e67c882801ee841b1be833e79bc4dc5f594",
+          "metadata_sha256": "3899e16291e35a957d3451d317171c6b7dd9297da5279130e40b79cb78ca2fe6",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__defocus_blur__5__shuffled__101": {
+      "file": "cifar100__resnet20__defocus_blur__5__shuffled__101.npz",
+      "sha256": "ddf8aa706a11519ca4841d48f067224b64eb58b78076272652957a67346b0e9e",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "53878025cff02e237199bca3cba07fad86850487513d384b73fca5c137a7a143",
+          "metadata_sha256": "dcf83ab9d4cc950fddf4fe7a8f264c449d7525f9ae00d7102062271c3e099938"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "eef619058c46c1e6f64cdcc50aa467d227f113dcf405629f3a26f4d697559287",
+          "metadata_sha256": "7c0c19e494c2bf7b2535602c4393db413e7da2b3a90b576398b6d2b57bcad12a"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "b51276eec03d0194d78daacfecc9b6378b9a17b1871298bf5df52776f0c8b7ba",
+          "metadata_sha256": "787da4be77e087df734a69340d6cfb08c3845c9cf0a1a2d7bdad3c53893e62c0",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__elastic_transform__5__class_sorted__101": {
+      "file": "cifar100__resnet20__elastic_transform__5__class_sorted__101.npz",
+      "sha256": "29e402f9a9e0652a12cfc64862aff364fb8ab8a2508856a9349324e41ec27678",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_elastic_transform_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "6edba95c9a5240fbf92ecfcd79a73f0d143226f5964f700aa116a4c6f2bb472d",
+          "metadata_sha256": "6acbf83a4557826e79772ae1cba9f2b545f074f508f57563f1eeadc5458be62a"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_elastic_transform_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "45fd85ef129d2171965b29695065e42751566be1346ee874e2af78cd7d4274ad",
+          "metadata_sha256": "002bef4c411f35d006f227b77ee2e76829a152dc6bfce4bf3c91efae5433fc96"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_elastic_transform_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "1e0b3de4ec9235e64f2a5eddc7baba0582e270265aeb62f7b3f8217d5b5315bf",
+          "metadata_sha256": "a2d7ae11ee0d77d97fe2e77c378e36caccf29b3085ba18931bf73e1615d55493",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__elastic_transform__5__shuffled__101": {
+      "file": "cifar100__resnet20__elastic_transform__5__shuffled__101.npz",
+      "sha256": "472d81aec338504c9b5557ff5d1130b54bb874714779b04f3d7cc7798f2f8dd7",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_elastic_transform_s5_b64_iid_seed101.npz",
+          "raw_sha256": "f86cecab65bbb6688683e36f132bdce81c0a9581e12c672245dbbda6e4d99d84",
+          "metadata_sha256": "1358269e7628a9073225a3bc5630fd759374931186c8cc57ecbb3afa9327230c"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_elastic_transform_s5_b64_iid_seed101.npz",
+          "raw_sha256": "b6e2d2a46eba9ce639b398c7aa3e3ff4aa422419417340cb84ecde07aee3a64c",
+          "metadata_sha256": "86912898b93a9ccde9aa4e1c9e18004c1b4445db2084a5ce3428b6082ac00db3"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_elastic_transform_s5_b64_iid_seed101.npz",
+          "raw_sha256": "82dc59798899dc76e462a592499b079832fc02f78d1d332d17f707d4f362b0b3",
+          "metadata_sha256": "3904fd15b9a0283eea53859f5a01f64de4438c650caf25e4bc7f846d0c4b3ecd",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__fog__5__class_sorted__101": {
+      "file": "cifar100__resnet20__fog__5__class_sorted__101.npz",
+      "sha256": "2bf09c0af92b2a7e8fef5b90dc28f61e944e20b351524dbf8626af9c19553ca8",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "e5f19c7f635fbcc335c49b05a4182d457d51f79de2afba2c647273e4a46be28e",
+          "metadata_sha256": "42ebe7ae8ef2ce35bae02fe7ed461330f5b6be73f95b33ce0a391f50d6db3365"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "f15f87cbfdad4ad1ad4f83183f1dbb3308556a1cbd143bc394bf62580cf47ebd",
+          "metadata_sha256": "6b5b77d155abe6edc3725148e5b51ae79e4656c0071423ed659f484f6cd89dd2"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "897c5084d28993d03b5e4296e890b7224bb707caa5b222dbf64255bd4785d91a",
+          "metadata_sha256": "2275230c42be3cdddc90a2f4ebd5033734272cd86fa055ae7bf034026ddb735a",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__fog__5__shuffled__101": {
+      "file": "cifar100__resnet20__fog__5__shuffled__101.npz",
+      "sha256": "b1ac77998b63c607f0aa93e85d5ca13f731a4c366e2128906d6369b9f757e34a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_fog_s5_b64_iid_seed101.npz",
+          "raw_sha256": "afba373ba12f1ed310258e5e46e8d8082470c547ade217e8738fd0245e608408",
+          "metadata_sha256": "2b41ae7b905b79d9486ab3cc2953137b3dc90f912834eb79af2b10601c226ea4"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_fog_s5_b64_iid_seed101.npz",
+          "raw_sha256": "5205bc183be906d23cf00d581caa44f6cd621123e933360bad463f3f16b66f5f",
+          "metadata_sha256": "c70ef82f1bd406fca42ac864f0f4778f2e0dc50d77d1038fba51f5ba59249d08"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_fog_s5_b64_iid_seed101.npz",
+          "raw_sha256": "9ca683924a654e98a2e4f2f94823a1347fa086e24bc4e4d8610a452c55539310",
+          "metadata_sha256": "913d4681b9a9386b82de2b550a2cb0e83df726265e8df194ec1606a5eb4b0bfe",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__frost__5__class_sorted__101": {
+      "file": "cifar100__resnet20__frost__5__class_sorted__101.npz",
+      "sha256": "11c48e345393ffc6e0eec6b714469350f3d9a1d2a6c6dacdd385a5179b99fe65",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_frost_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "2a6a2b3d6528592733ef1488a6ef28ec42f990d29638b82e1e4091ca301f2840",
+          "metadata_sha256": "c13c2e3e1cf440b3419ab577ae7504480846b03ad6701028db4f666e0aef3ad6"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_frost_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "8f9571568d310e127e8bba7b316b035ada0b9452227ba7bc712cda1270068512",
+          "metadata_sha256": "5631b761c7acf9e965363bc931815a77508b519ee728318077b39aeaf803ae7b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_frost_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "cfea64cc8a62e723f5f100ee716153369e3b1c8c189a909a344d84087a34f85e",
+          "metadata_sha256": "c90c9338ccde47f8f86cf5fd919585b4aa53a8789f665b61a481a6941ea6ded2",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__frost__5__shuffled__101": {
+      "file": "cifar100__resnet20__frost__5__shuffled__101.npz",
+      "sha256": "a7c83c863b33646d6caf9182edbe30037561bc43e93c12b9a816c4baeebab9d4",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_frost_s5_b64_iid_seed101.npz",
+          "raw_sha256": "d9d7d56d39f382f9dc5be0f3487c3e3de679f7b7db12fb9dd9d46c61f0e0ed3d",
+          "metadata_sha256": "cf5ceeadb512b56360e7842e570f4dfb03469cfa0d7f081889a23561bfef83d0"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_frost_s5_b64_iid_seed101.npz",
+          "raw_sha256": "304ae35be954e1eba007001be147b9299c76ac8543bd1a086202b8095a0fb6ed",
+          "metadata_sha256": "cfaf2d16b2f60ed15e165f7ba23e40375f1a2a704444b1b027596e58490732fc"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_frost_s5_b64_iid_seed101.npz",
+          "raw_sha256": "24dfd8b9cf5a1c6246e013999f28cd47385073e86c553362ed824e58f87ca4b6",
+          "metadata_sha256": "f65b622ea7fa6ab1db13b0b456e65bfd0aabac0ba64a7e411ecc43a28f957524",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__gaussian_noise__5__class_sorted__101": {
+      "file": "cifar100__resnet20__gaussian_noise__5__class_sorted__101.npz",
+      "sha256": "19372bf7f12475a07ef6f300b91d8d178763d945d58870603aad1cd99f75187a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "a3925b4ccc7cf39a80af3bb09aa4bad1cd13f68975a23582cc981897a72558c5",
+          "metadata_sha256": "66d584ec8eb9f902aeb0eeb9b0bff5fef25e699e2f81b8bb0105be85eb7f983b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "81ede81a842d948249442e8ac86c1f358155904242155695b29de8012dd83afe",
+          "metadata_sha256": "ef61826e8cba2dd835bbd7f47dbb4dc6adbc7523e416f3442835b64a8f03294b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "488609c0d3e87ed39c716fb7fcb00548e840494d6f374625b4bb77720ecdf5d9",
+          "metadata_sha256": "1e8776a251845238f585bbdd4750f3976ed6f597cb336c8d2df08e200824df6d",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__gaussian_noise__5__shuffled__101": {
+      "file": "cifar100__resnet20__gaussian_noise__5__shuffled__101.npz",
+      "sha256": "5011c30f9e17136fce1384c1c6d4379e93f560eceda3c6ffa7109b96aaddc51e",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "7e4377a44e1231d7cc8ab98619fd1482cb5a8db21dde2df81eaf76dc4975da88",
+          "metadata_sha256": "12bb2436391b982146a71e08fdeade0d7dbee7bd20b8fa2c9526becb5c81edca"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "881cc0acc5ea65bad839880007cef37e1bad086fc91a13ecb7c17cbc2ff2e414",
+          "metadata_sha256": "e081189fdd6a1ac3eabf5103b3f0e4a08da2c12f7e76c0170164ada4bd753ed7"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "e8281e5b7458aaa5338c1403d731a0c52daf6c26376cb1710094fc8cca90672f",
+          "metadata_sha256": "7f2cfcabec9947dc252e90eb26753f53c7596cd054dc87e23d9645a8ef7f2890",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__glass_blur__5__class_sorted__101": {
+      "file": "cifar100__resnet20__glass_blur__5__class_sorted__101.npz",
+      "sha256": "25779b28d8821d68b3a827b05d61d00021c527e9ec3940d21ddd3b0c77e8c678",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_glass_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "53f2a627956deb5487eb8d87e50c85194da5bcb6f7561852f3663fc19b91149f",
+          "metadata_sha256": "bcc03e8ad6c8ef3d6b0d706c56137520550a7a9116ef04526ba7b9510bdaf9d2"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_glass_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "769f9e738869a793bf8b78bc4dc88d39d893e28ed65a80e0b7018e3272dbc3b2",
+          "metadata_sha256": "415ba9097c0bd1bc2aa9a2c15e189a29f11878a90df8e10efb15e4edaa0c2d55"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_glass_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "35890056f07890efc4bff8eeb7117a06b86c0742326272c0471a67db90a28781",
+          "metadata_sha256": "d96b06d8b5eb7ce77c8db8b88516bdc4767eec76c779ff89437febea7a7fface",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__glass_blur__5__shuffled__101": {
+      "file": "cifar100__resnet20__glass_blur__5__shuffled__101.npz",
+      "sha256": "319d6ecad292855c4f0dfa74b9253ea662eb086aed06b908904ba4b7eeba9c51",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_glass_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "7dc959152a8c761c33af3ad24d4b4bf82e64109e1ec44c537331d747c50c7a4f",
+          "metadata_sha256": "d8b2abada2be3395f67ccb9049b9460805f94f69f228bce855abeb9164014cb3"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_glass_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "95a0f819346552857081a4564be63e75181cc6509a7f319592dd4ceff40fd8ef",
+          "metadata_sha256": "0f0be6f2625642904febd5cdc04dba49b46f94b930f4859b087a7ff55984c3c6"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_glass_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "9c1b3f8919583ce1201cf697973da2fb6795d32865b69a48e834ada7ce666b4e",
+          "metadata_sha256": "1a391f6baec657a03789d661743e9fd58ddc6e811145ce4934e06f117b1e8ff0",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__impulse_noise__5__class_sorted__101": {
+      "file": "cifar100__resnet20__impulse_noise__5__class_sorted__101.npz",
+      "sha256": "55156c7ac61114296264f518720b7bd9e636839077169bdc83862e80cede9cfe",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_impulse_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "722f6a9d57e8eedfdaf386039957201fc526525722fb7d93f936f2db1c2e1214",
+          "metadata_sha256": "48bda738e7895c03e7a5fc08a3ce71dc00cd752edc15824c8351d74db692e57d"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_impulse_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "fb01ea9bb4fbee3f80bbb8e07c91fe4f87b863c5312abec8a724e61543311d62",
+          "metadata_sha256": "1c076edec44d58d0862a915971d3c794a6f7b4731d31d6e23c043d1c6da1e7e6"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_impulse_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "5a812e61fd3a51823f71fa4c9992896fea522162960487e1834bf2cf341ffcf7",
+          "metadata_sha256": "2a768a4f4372c0d5b65b3a508f8122ea10a7aafa4aa831f71281031a673e4d5e",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__impulse_noise__5__shuffled__101": {
+      "file": "cifar100__resnet20__impulse_noise__5__shuffled__101.npz",
+      "sha256": "0f7a73abe56825b05b3b0537c730e7c04ed7baae000a7c25767f19bc33b3e080",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_impulse_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "cddef429e5c1837d4ef3277ca22a8309de05e9bf02534e7ee3e17f3e5697f585",
+          "metadata_sha256": "c4b2dcd9a4fa8116653a5d3bb79ff9937156d8718a62f28be7ef73c2589b4592"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_impulse_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "77cf93b47c20b777a8a59e1e01d82df071f0a3bfb2fad7e1cf8f9e12527bdec6",
+          "metadata_sha256": "123cbc604b8dcbbaf5eba44d8a054d1dab54c45c1d1a8a11c6d5ea991bfd19c2"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_impulse_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3dd4b7d04cd3e1b272dd92e012d33b3ea5ce01fc5658dbdf12ba2fc92676ec85",
+          "metadata_sha256": "ec395c2423c225637387d803d2ee2e521290e5f4a1b22209cd7296e3a4d37e2f",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__jpeg_compression__5__class_sorted__101": {
+      "file": "cifar100__resnet20__jpeg_compression__5__class_sorted__101.npz",
+      "sha256": "5ae3d6504688415f658fb18bec18b8b8184c42010367ba261c5262bc468ff888",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "9dee4fa0bda2e81d62565065f6285c0ca3d7f8ae2dd565ee3af7473cd090318e",
+          "metadata_sha256": "e4dd2a7e7714f2b0806edc82279a8e02e6a5e5ae1def15269f6610ccc0c2088e"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "f783fe4af0e4c8f4a92492ca2068a4f77d875a9d6681e163e9c3215d387d45de",
+          "metadata_sha256": "d69a32d68bac9bf94e1285322d1d41f2276de5ea08a9a3e68523288ecc97b0a0"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "7cb340ffa213b77203fae335bb0137b108bd335ac99af1df78abfcccec4993e1",
+          "metadata_sha256": "69b5e2bf6c50ada5ea7c7896431f16e6aa9282051a62a7fad089fc7dc921cd7f",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__jpeg_compression__5__shuffled__101": {
+      "file": "cifar100__resnet20__jpeg_compression__5__shuffled__101.npz",
+      "sha256": "a313565bb8b7ee7bf2906be3f32de2c2072cff15390d4a27b0ea2e2c70e29ff2",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+          "raw_sha256": "5ee31df3f9e1d5d9a3f97c5d75dd3538e42da1e214e48c831bcb7e8ac54a5002",
+          "metadata_sha256": "08769558ff9ad884e3c2e113f285dbc19b5db938b0124c886ffd4ce88aa1dd03"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+          "raw_sha256": "8c6ba14997537993a4074a85741c0c9082db0dc8678c0df54e82c01f9ab00e45",
+          "metadata_sha256": "29166eba2dc3efbdf458b0a81d5f4f5d4da0bddc76d9b32e82236d72a298a7fb"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+          "raw_sha256": "70d327cae58793920e951c0105f11fda3d78916e387f4033bed1a70f59fa38e7",
+          "metadata_sha256": "f1830d8c08c79be1b9b7e24b856bfe644be93dbdfcdb4101d30bb74a7de98c48",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__motion_blur__5__class_sorted__101": {
+      "file": "cifar100__resnet20__motion_blur__5__class_sorted__101.npz",
+      "sha256": "7f0cc41fc2310ea09cadfe3ce05f80f0a9b684bc71be4c11e0689db0e434ff47",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_motion_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "97b9681543cf45f4b4d90f82ae35bfca4a989b19017effa483418da0fc000aa8",
+          "metadata_sha256": "8ee0825fbc708bcd9cf79924d8ce40e5885b33d6b5d23a7e95938fd8680bd084"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_motion_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "c8291c98610279770c899dbd7928de0732cb7d81ec9fdfc7d230c2296e57096d",
+          "metadata_sha256": "a902fb4263143cf96531a66e4f2a1739f8580ff10f7391fa3969445ad9ff88ae"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_motion_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "d527f83aad381005dafebc7630955edd64fe1c8bbf0453f186e18afb5cdd0964",
+          "metadata_sha256": "83dfda46828fa95e92f62120d6f75687852b9f633a57a8b2e9974a7f800277e5",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__motion_blur__5__shuffled__101": {
+      "file": "cifar100__resnet20__motion_blur__5__shuffled__101.npz",
+      "sha256": "8ce7c105450b1cc89a2f75cdafaca8c3f1487764b83aaa451558fc6da7113969",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_motion_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "5106b18c4f127c9d4c9e60ca07b7313d319d1bd1888e0aa71a851fad29d35a5e",
+          "metadata_sha256": "02edd487bf7ca763c76ed9a06eabd6f371cdff74839be23a27483e94e1490cb7"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_motion_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "097dbc5ce3c5824d73ea3088b4cd7120fe59d026d2fa85de655e24b95128ec4e",
+          "metadata_sha256": "968e30820a983661d171cc2e632f80acfbeff4d16c312b3956247bfbac5903e9"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_motion_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "55a016528392e4d99311df17cd04f304ac29f9d6f1978cdf62849be6023c009f",
+          "metadata_sha256": "f53e7cad7b420d6d8f6786d557a4a14c533df27a72ea7640d9b2266e20ab7a88",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__pixelate__5__class_sorted__101": {
+      "file": "cifar100__resnet20__pixelate__5__class_sorted__101.npz",
+      "sha256": "c7c93a1d5aa9584e340b38ec2261c8b8b5e6f432107e1b39ff9bc7cbf315a88f",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_pixelate_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "a12422530ffa44fd7f832a8616419b5bc9481e57957671c3ea061e2f53ae2f5c",
+          "metadata_sha256": "4f2a52a2b874ebbb4d994c17c6dc3e8322ae4250a6b52ccd53ebad0090457099"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_pixelate_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "44d9c47c1c89342b8e15417c6f279c8edf0bac2d8c41d7cbfc398cc1d7e8d5e7",
+          "metadata_sha256": "41a6524c04718444762c13af3ae11b87e70b483575716b65b18bb2418eabefc1"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_pixelate_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "06e90b62b35e2e41985379e324d046973379efaf8303d2486702d3190120d717",
+          "metadata_sha256": "e6cf3b390263faa93b18ee0999f131de6d1d9541229a5fbeecf8c4430e4eec1c",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__pixelate__5__shuffled__101": {
+      "file": "cifar100__resnet20__pixelate__5__shuffled__101.npz",
+      "sha256": "b77fe81d21e2f525175cf044d97846804d46ca66fe8014cddab589fbd1ae36e1",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_pixelate_s5_b64_iid_seed101.npz",
+          "raw_sha256": "1e14b173938186aa9905adc4e8a2ae7dd8f2aa06a8b50d71cd528155ef1c2713",
+          "metadata_sha256": "98dffef9f3dc85acde059db8982f295b8cd5abff30e768e6b3a6986435ab8539"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_pixelate_s5_b64_iid_seed101.npz",
+          "raw_sha256": "f630fae87d3b81a98d57021baa3b3b11652de3495c912f7e42fcd799f4d6a35c",
+          "metadata_sha256": "71324171242eb7687c517ab20d6bf367e1676fcd108726852b591f7a55415304"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_pixelate_s5_b64_iid_seed101.npz",
+          "raw_sha256": "da89e906ab820a7b2bb2afbcbccfa69a7edd97ab332aba1c03f3c2c3e7cecb9c",
+          "metadata_sha256": "2566b6280ed83a04ab5f341101669fba25e435319ce3c5de899476bdb8881ca2",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__shot_noise__5__class_sorted__101": {
+      "file": "cifar100__resnet20__shot_noise__5__class_sorted__101.npz",
+      "sha256": "92b03796b33477adf4182634aea9a94c787a46cfb9b0a01ceb32accfd818d8d3",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_shot_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "4526659af6068f68c2127b2b343c31cc5031f6beacac1eed14d02cfa388ea0ac",
+          "metadata_sha256": "5aa68ace91982a72692f5be2e0c6324197ca610a7653a6c7ce8dc2b12ff190f5"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_shot_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "7ad6bb22261d273cf36987f4e624e1479b2bc08eb40982bdfc5ef24d527dea7c",
+          "metadata_sha256": "589a1670ff807f6d5732280953a1d14afc0187c92bfb4ea91659f51ec3cec6b9"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_shot_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "39d3a84752d76c86dd66bf004935e56d06e094cc778ddefc7372a3c284936d7f",
+          "metadata_sha256": "2b5d1bf75c9227b189a1dfdbffd5205e738a4b2a2903773e763e9f45250f863f",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__shot_noise__5__shuffled__101": {
+      "file": "cifar100__resnet20__shot_noise__5__shuffled__101.npz",
+      "sha256": "8dbc9f7782235c5a71b62e18dbbb2590de56ae121c1bbca3502f8f8b8e4b3db6",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_shot_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3390e28101e2a40e4c901ef2c368ae0c5ecb2865734f036acf733db62242a00b",
+          "metadata_sha256": "b09c2c229df863ad00905a9c24bf936f91332d68606dcb535c23da1394e8a2eb"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_shot_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3860e92284fad1903999b6b0f6e9358b2b37d97e27a6a7f15c1a60e07031dc8b",
+          "metadata_sha256": "4b525377806bd92c520f903c729db0ded42a180dcb1759e4332b863d475f66b5"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_shot_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "0350f1ed927a756685bf7d074715b0abca60f00ac914d0832d2d807f77da7ebc",
+          "metadata_sha256": "8f4ae1690c9861bfd9611aa77857e3e1e0b93f11f45e4eda6615b524ce626727",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__snow__5__class_sorted__101": {
+      "file": "cifar100__resnet20__snow__5__class_sorted__101.npz",
+      "sha256": "1fc78ae7220c14dfbf92b37c1be674cd16af5082b6532b4635f0c8379076d21d",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_snow_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "8e17e2983d745f11930af147d5df8df6c7fe62b13e914de40a0ff1faf85c9e38",
+          "metadata_sha256": "668cfc806d89c88204e6ed0869a13384148cc104a4d99b2be89246c0b66249b2"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_snow_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "b4573e55d830f1cfd203c66ccc3a03ff497ad060b283f87463ab5518fd402c93",
+          "metadata_sha256": "d4c573e391e0d5ec9e8c6a5d0cc7116514c9732d74cf412258d99df25996ead3"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_snow_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "d17853735988f391623f88892fae78c18a2fe99d47f1537db6c188d9b2f012bd",
+          "metadata_sha256": "4f5822a780cb2cf92c8cf3382e2872dfea78cfe881028e904cfddf2f44837617",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__snow__5__shuffled__101": {
+      "file": "cifar100__resnet20__snow__5__shuffled__101.npz",
+      "sha256": "dc21479f477054482d5192c82a82f72d06ceff7234cd0a9c84f36f61c4ece438",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_snow_s5_b64_iid_seed101.npz",
+          "raw_sha256": "b9fc554e2d5231869ab10f7110b5c9bc27c2c1cffbd1ac2bb1156ced5a741147",
+          "metadata_sha256": "89fab287810e457f7ef3e22c3f7203e730751b76f4958a0c26d258fc838366f7"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_snow_s5_b64_iid_seed101.npz",
+          "raw_sha256": "e5513fb26fa4b31196a92aa5e509bb9327c3b8ac5c9a0b8f8bfbd295cb172438",
+          "metadata_sha256": "cb101209a629c5eff4bce43833f9b98064529c590ddde5b31e8ecdf4c822af25"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_snow_s5_b64_iid_seed101.npz",
+          "raw_sha256": "09e788186d99bc993fde7cac5e5987d9cf899b7360837d9a919f7aab4fd8ec9d",
+          "metadata_sha256": "76da83ffa8fd08d948c36cd2cbe33030f5adf296ce47058ea0125dfe614d368a",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__zoom_blur__5__class_sorted__101": {
+      "file": "cifar100__resnet20__zoom_blur__5__class_sorted__101.npz",
+      "sha256": "743693e37ebf1fd49d1e53bd4a6f1e59f9e1760c6d968596c936c9a179128326",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_zoom_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "5a828234192ad5565123191ebae50a3d99e68c464db74c20298d6c1dc6f2bb15",
+          "metadata_sha256": "6616c2e94d2844bef13c285c7fa13762b3e4da3dd9af23a0da416ebacf24b939"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_zoom_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "542ee04d9c1f28ce9fa99eed248d9fb73cdd563bce333265ea8341c82167c1b0",
+          "metadata_sha256": "f975d785e3e7020d0c974e7dc02b0b8a3c5f655977792b6084cb95ac7891ab13"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_zoom_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "4db8f6f3d924be5975dcf13ed655a2748be9eea14f100620d492fbda03ba7a96",
+          "metadata_sha256": "b6f72f60bf73723a275f527568c75f1ddb32f5f17793a9a47cd97a537939c64c",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar100__resnet20__zoom_blur__5__shuffled__101": {
+      "file": "cifar100__resnet20__zoom_blur__5__shuffled__101.npz",
+      "sha256": "2e20f2941fb8eb3bffa4d26cd6286ebbc95ace650a0c889b1af25f7970c54b82",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar100_resnet20_zoom_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "c2a834e4a3924fbf98f7bd05c1e45d5cd2f51f18b2d12ae59063a8e7f616d810",
+          "metadata_sha256": "80d0bfd2867861b24d0a8841f89acab754f854db4063a27874e873f6b9024248"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar100_resnet20_zoom_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "459dff7f390274889750b2bddde2dc47834f820d0d05616023c00b9bb1b150c5",
+          "metadata_sha256": "3fe23b80dc837fef639fee6abd44aca13560edb8c764ede7e3458d09d1d3de56"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\learned_layer_alpha_v1\\cifar100_resnet20_zoom_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "03add5e0bb72c044675d5cfe8a0d0df3923f10e68d50915fc7c5a0302950fe87",
+          "metadata_sha256": "22c6f8baf9bfa3cba0992fcd139b2f406d7d8abd800b9bce55182eea23b0eaac",
+          "selection_sha256": "714082ff2dee7aa49acaf7aed2b5dcab50b06fe2a2cf98f061c1581b5c53d4d0"
+        }
+      ],
+      "source_temperature": 1.244961310251021,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__brightness__5__class_sorted__101": {
+      "file": "cifar10__resnet20__brightness__5__class_sorted__101.npz",
+      "sha256": "44d02f2cb2e253bb2ba3042f179103574ed25be0907bb9fa55c791a6b5ce298f",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_brightness_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "39569a7a78e1e82b18820fbfb340ca3d45810064d0da40fe2b971da460592774",
+          "metadata_sha256": "f9fb7a875c47d54dfc768ee0f7d1f22361451f75fc4516351a3b31486147c7ef"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_brightness_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "27783bb6961feb944e71e46ebf08abb599f856daf01ed366bdfceb8babf3dd14",
+          "metadata_sha256": "acbe8d3b6135cc760c858b91606fab0af61b9e3194e87718eb3ca2a738bc7181"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__brightness__5__shuffled__101": {
+      "file": "cifar10__resnet20__brightness__5__shuffled__101.npz",
+      "sha256": "f4a7653152dfb82b6c0e9164882c83931528e474e6da8986277fc148eae3da2a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_brightness_s5_b64_iid_seed101.npz",
+          "raw_sha256": "95bc11862fe180109e7299b79c1039047c468a2ab42db1bdf00e824f42cf8127",
+          "metadata_sha256": "9e3a5e5705d439d5791472da4bc0ccf507c61c7369854cd2ca8a55474f71547c"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_brightness_s5_b64_iid_seed101.npz",
+          "raw_sha256": "5ab8a1f0879bbbbd5ea73ddac11cc6ea336034e96113de3f36f9564e5604e761",
+          "metadata_sha256": "ecb89f3c4bc3e4d9ed5ede9b2fc6c48443124307fa1294d6337ce51c444ad6b1"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__clean__0__class_sorted__101": {
+      "file": "cifar10__resnet20__clean__0__class_sorted__101.npz",
+      "sha256": "6e7bf2a85092b2b798e71d3806b9128f8f7ab74cd0b5cb2cb1bfd9cbac8a68dc",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+          "raw_sha256": "29cd91de96163479286308192e55b76fc9891ff34a72be7a105eddc4ed5997d3",
+          "metadata_sha256": "64eaa2cb5ba8ccd97adca2e91324ba6fc6bcabc817537da105ade4fbdc942125"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+          "raw_sha256": "09ba822b4dac984bc2444ed576e38288189352491a631c4fc9de968244c31ebb",
+          "metadata_sha256": "58a86be8f41da365cfef85d80bd8bd302b71be33f76fb46629da46f609568b41"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__clean__0__shuffled__101": {
+      "file": "cifar10__resnet20__clean__0__shuffled__101.npz",
+      "sha256": "71a474f9eb412fcd4235030b9a042297acdbcc1a9feb0d394abe129ed20ae781",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_clean_s0_b64_iid_seed101.npz",
+          "raw_sha256": "65f780760819054859d681f68c01fb02170099720305a299f3a2c765c94b3a59",
+          "metadata_sha256": "54bb2882f6fca6de2f2153f1896dab7e190cda849043de20ef7c4083cd2f592b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_clean_s0_b64_iid_seed101.npz",
+          "raw_sha256": "c28fb95821948db877ec0c400dd7555cfae903e6b3f955f731e40a88bf6eaf7e",
+          "metadata_sha256": "0b8c8a98a1328dd4edb05c6c39bade71c6188ed2cfc695b0f22c55818e7510e1"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__contrast__5__class_sorted__101": {
+      "file": "cifar10__resnet20__contrast__5__class_sorted__101.npz",
+      "sha256": "b68373bfaecfcc1d659b434b3aba552eef5b99b7b127025fabe905c9b34a0f05",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_contrast_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "9e8e1573cea2d85cc028679071fd86a2e5f2caf556c9180f2c1b5dc04c49bae0",
+          "metadata_sha256": "85340396c1551c02914aabc58b50c4ddd1825eda3a935d8a205dcf0dd41b5f81"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_contrast_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "901bbcddfb3257f0b97d307b4358b5d5b015618cc7772358d8459df0ff66758a",
+          "metadata_sha256": "cd651cd982f84bf057ddd264e18de7f30762696e20a738dc67c09d7e6ad9d314"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__contrast__5__shuffled__101": {
+      "file": "cifar10__resnet20__contrast__5__shuffled__101.npz",
+      "sha256": "d33609d1025010f4e4bdf270946f82f43adddd28a57bd394a7fcf1a962b67aca",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_contrast_s5_b64_iid_seed101.npz",
+          "raw_sha256": "d0154a6661a009513ff2bc1cd6aad7ab276a6ec600fe328d6115157807941c34",
+          "metadata_sha256": "1d5b78ff0dc6074f86bc10d827489d597aafdb487e49664244763014ef116c24"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_contrast_s5_b64_iid_seed101.npz",
+          "raw_sha256": "1850f7e8ef6dc49c8b9da8f9a39e531470bd00f0f7e9a2911ee04f3ce1657e9e",
+          "metadata_sha256": "f3064e1e798b68517a91f569c12ddd7e4d14b99395ec086a49b44d7be02f6791"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__defocus_blur__5__class_sorted__101": {
+      "file": "cifar10__resnet20__defocus_blur__5__class_sorted__101.npz",
+      "sha256": "a083f84e033b99236523a9408714aa15ea888edda96ee010e215a3d823052e0e",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "e4308531de6283b4eba28318ecb9662aadaa5346cbdb8fc20d44ea9121f8a720",
+          "metadata_sha256": "0affc476d4f3b4bc1852700c3d124adc7de5f7db717ad0b8ef038c19cfef2796"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "b064dc1889aa3fa284bd8853e62ac40f2e2e6ba78d04f51e5708c73f6b4ab9e0",
+          "metadata_sha256": "fb57b86b9ee9024870824745e03cc1350142334823c84761c38096ad4c9b3793"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__defocus_blur__5__shuffled__101": {
+      "file": "cifar10__resnet20__defocus_blur__5__shuffled__101.npz",
+      "sha256": "1908506e235b1a9262ee5495a2b8b0ab2c9b7ffe386418fe1b46aeb8132fa734",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "092c164ba4dc36b4413418b972d2b0fcc0b6cd03a71ada8d27c9a008b225023b",
+          "metadata_sha256": "995ee8b504ac356d819d876e1b48d84039839ba8bfc628b11b0857142c0bb67b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "74b7679e7237ddc65c5bbc8157781746efe39fca57c092e8895b44b46987b836",
+          "metadata_sha256": "a70097b60c1a989d719b28231ee134f7778acc7b3fecc9dc157e837c47f6e291"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__elastic_transform__5__class_sorted__101": {
+      "file": "cifar10__resnet20__elastic_transform__5__class_sorted__101.npz",
+      "sha256": "69980f945da177aa317a4e734f44470404344d080524898eb38d73aba19de41d",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_elastic_transform_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "aa6f320b2bb7ddadca72e192fcc2c4ea5af15ac09abe92de7c6f59b71f01195a",
+          "metadata_sha256": "7fd47ac39609ae12cc049d0c48657dc7264a73d5921c967fdd14e85b26eae0b0"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_elastic_transform_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "4d9c59ddddee97db87c708efa4c18042e5f1dc43da7ebbcf03feaeb469b3a869",
+          "metadata_sha256": "b6fa4e264f011c22881db6195298353c68dcc80e03d9675d520a24421f8a654a"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__elastic_transform__5__shuffled__101": {
+      "file": "cifar10__resnet20__elastic_transform__5__shuffled__101.npz",
+      "sha256": "7a3dd7486968aa33055f6867565bf347f6102812dfafd19e635b8f1e41b54a9e",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_elastic_transform_s5_b64_iid_seed101.npz",
+          "raw_sha256": "8f218f20e9af13d727f0b013940656cabebb58b7aae1b4ad0d1b34a392c8036a",
+          "metadata_sha256": "268060ac29441dc33f49766846e93dc9623d3cabada8522241a01a4cd2d22274"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_elastic_transform_s5_b64_iid_seed101.npz",
+          "raw_sha256": "aee670505739056b5c9ac4f8ca45b173b186500641a8c9d67b826b278c05a458",
+          "metadata_sha256": "88c2fa497c6d9ed3804d664074b7f023470e2bd0aa21234053586ff339bb69cd"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__fog__5__class_sorted__101": {
+      "file": "cifar10__resnet20__fog__5__class_sorted__101.npz",
+      "sha256": "6de653efb66f1309c1354ff10a71a90755e78e0a5f4ce5a8db0949b05423d857",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "c6dc97067dd2de9e60793b9583754a81b29e410016929ac0dc185a571bf9f76a",
+          "metadata_sha256": "784154694812e8608dba9bedd0c26f1806b0b5473f2925b5ef28f0e6d56b90a9"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "3dd63e7f68c3010deaebb00ec72cf4edfdffca14db32530dbaad894ecbaeb8a8",
+          "metadata_sha256": "1be156d25a317f624b2573165ca4706f36318f33112006c23cc27fa03736e4a0"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__fog__5__shuffled__101": {
+      "file": "cifar10__resnet20__fog__5__shuffled__101.npz",
+      "sha256": "b074223a70a54b58860746177f914d3b29e40cc38905338544b3268630f32bd7",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_fog_s5_b64_iid_seed101.npz",
+          "raw_sha256": "398b1eb17c9430f8271e891284ff938667528be036ae96a141163ce5fa1ed81f",
+          "metadata_sha256": "b636e26018755c2cc9d709cac6ace699603ea1612ad3d29386a6101b4841ad01"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_fog_s5_b64_iid_seed101.npz",
+          "raw_sha256": "a446c5864229ebeb51c8b9175e1fda2581e5573d8e6314ade00d8f49596dbb22",
+          "metadata_sha256": "e44465c2b1d21d2c035402f00352d5b200af8fef42660ab856081bbf2779d6bb"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__frost__5__class_sorted__101": {
+      "file": "cifar10__resnet20__frost__5__class_sorted__101.npz",
+      "sha256": "c2d10f88b779affd0ab70e86d2dd25ae1f7d1742e29d75977a06aa949c1e52ba",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_frost_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "7128dbe6492734291885cc3f4cbd38157b66477ac4456a880556463b659b9187",
+          "metadata_sha256": "86ddea9066a25b65fca5d873c0745b850577527d9cd50cac82dd0b816bea02ed"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_frost_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "1a8082cc26af29ade92570e0fdbf35a406a52b3f8f2ce1f863769cecd1f5e68f",
+          "metadata_sha256": "c60ce444260f62fde61c02f230f994c1ff4e0870eb0a708e6edc2360ebb6d46c"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__frost__5__shuffled__101": {
+      "file": "cifar10__resnet20__frost__5__shuffled__101.npz",
+      "sha256": "2f6d32a56155364aba126414a1fae25a3263aadfb4003c26599dfdb9675a6d2d",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_frost_s5_b64_iid_seed101.npz",
+          "raw_sha256": "d0be275d9bf710ca4189de339aea8e9fc4e33933cd47d2315a3d7247e5fcfb46",
+          "metadata_sha256": "7af727978b80375a6dbad90f53d4f31954e81832cfafb04db357ba2a5977cbce"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_frost_s5_b64_iid_seed101.npz",
+          "raw_sha256": "1d0efb253229a78721ca4088eee2b68f71e5f00ab3662d663f3a0473b567df8e",
+          "metadata_sha256": "857dfb14e7ef6a283f527953969ddc115e4ab65d574974603ace76981ee7ba45"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__gaussian_noise__5__class_sorted__101": {
+      "file": "cifar10__resnet20__gaussian_noise__5__class_sorted__101.npz",
+      "sha256": "8b2ca0bd750fdc903cac618271e872279cec3d140eccc92c4136a82919bb9163",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "d72af5f790d37b9857a00841fdf6692c2f7cd52a946f87bdeb86b1a838212314",
+          "metadata_sha256": "08316cb3e51ec753e2c8329ee04cd9296bd8b838e7b68427b795c5661fe36155"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "f0a74b15ca3f78369bf7ba1b715ea9b28363b078e06ad96611a7965778c13cf1",
+          "metadata_sha256": "abf89065585db8f139e7e1110392e1e3f3bd8a991fad9fa854c92a593095a5ab"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__gaussian_noise__5__shuffled__101": {
+      "file": "cifar10__resnet20__gaussian_noise__5__shuffled__101.npz",
+      "sha256": "886db33ebefc3b839fd9677453fa64fa0d4c5ac08b55d80aaf4b51f8e8b917fb",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "73cb0ebc51262e9d1e0436b6a05ebde90e0c87fa8ed0004a1dc1e513b88fd0dc",
+          "metadata_sha256": "be439dd53d1982f64d445cac75c25af9a60d1dfc67d2202130f26ddf8cf90df2"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "c6844c827b4b080629758aaf1de0b27ede2b5ae1a0f8faa0a669faa794879233",
+          "metadata_sha256": "4974b1dbf1104ca9f6096a3d9f9b97472689e15f8428e0e7ac2060a26975f194"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__glass_blur__5__class_sorted__101": {
+      "file": "cifar10__resnet20__glass_blur__5__class_sorted__101.npz",
+      "sha256": "aee5105b8d691e93765f46b754bac7c6b71fc94afb919cf21dda93f90b4f84fd",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_glass_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "ffb9dfa8499903b670791581f23852a3c7f31bb8597dbc26fea5076c5c7b2d12",
+          "metadata_sha256": "ed3f4099a7cabd9d11771a8d1da329f84524e9966f55a5fcf668b17112829b8a"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_glass_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "0c28da60f0521f50466bd5a4557ead44009aa33f9a271788401bccd8a51f4fbb",
+          "metadata_sha256": "e3e0a7934377526b9f3c125d7e50c3b55bc74057067536c5692c580be426e201"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__glass_blur__5__shuffled__101": {
+      "file": "cifar10__resnet20__glass_blur__5__shuffled__101.npz",
+      "sha256": "805d19077179c4fd712962c6d105ba9e0ba50a7b98deef3e57d9e8580258b71a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_glass_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "21657857d07aef82d9c1863c8997122bf8446d264a2bbe20367e1d24029ef7a2",
+          "metadata_sha256": "abd1f541b25819441e06ce67261a538df1bfc190f815ffa926e7399c097d6a95"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_glass_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3a314ed0190cc7c44a6fad9098a125a139cce8c5e0f4a8b1b03ee769575d10e4",
+          "metadata_sha256": "ec43012404f02de7fc495dca44a949a7fce71cee32912b94d494d864f4c3417a"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__impulse_noise__5__class_sorted__101": {
+      "file": "cifar10__resnet20__impulse_noise__5__class_sorted__101.npz",
+      "sha256": "84f02b3383f9f837d874f261e909ba20b1e3e81716903f7640b81aba39f2971e",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_impulse_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "2bc640480def5cadc0df9c15729658f2e899e53fe40b033a9e0a7360b86f8427",
+          "metadata_sha256": "02210fb28d121db07598b94ab4eb02a7e1a4306d41693d0491d429949f8f799b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_impulse_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "46df6fb77aeee3ab6a0f116f570d7a2e33b3c61c9de16bfca32d94117b87666e",
+          "metadata_sha256": "27f6cc520ee10e7fbccd7879b6519d5e2d1e9b07cf4b07c41cac64cea18ebbcb"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__impulse_noise__5__shuffled__101": {
+      "file": "cifar10__resnet20__impulse_noise__5__shuffled__101.npz",
+      "sha256": "52d9dc9f9622e49fec73d0a847737e51bc74a5594399226115bf0a8b537ff7f7",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_impulse_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3828fb5a68469720eb7bb052e51876c7aa0eb4286318caa48b9ba703db15bfb2",
+          "metadata_sha256": "43f24e4007bfa07766692c0347abc1fd4dd991b2878c2e4f9acdc28e6769e3e9"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_impulse_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "ba937b39027c29934fe565852948914b23fccea0310739557038c70071ffa383",
+          "metadata_sha256": "39581085aace43eaa5f6f8abe7e16d8f681f48c271d9823b94e5682bf16d134a"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__jpeg_compression__5__class_sorted__101": {
+      "file": "cifar10__resnet20__jpeg_compression__5__class_sorted__101.npz",
+      "sha256": "9cae68e6bf4d4751ece4fcfa39b36b428d8293f3c479d19fb29c5d58dd19817d",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "2153da919510384d034e3c4e3dd0e9d162be56dd9b75d1ea7ba38b563da8c53a",
+          "metadata_sha256": "3b487ced2e120f412a954c7a22e57f8291b55ca5817cad3151d538b2738613fb"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "d3dcba628accf034d2997698e8816367f8c86537847f2088976adb67d4301afe",
+          "metadata_sha256": "26e19ee1bffa2c8a1a0262e77f12be20b15582cc58692fe8091f95e7cb65c778"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__jpeg_compression__5__shuffled__101": {
+      "file": "cifar10__resnet20__jpeg_compression__5__shuffled__101.npz",
+      "sha256": "c7d8aa423c5a4f4fcb0f44ccc795799716b1093d067aff9d5c41d9ef0ea05369",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+          "raw_sha256": "bff0bc18ee46f5423479de798cbdf579f6020269155f736af3c13a5a19e8b3e9",
+          "metadata_sha256": "097d7b30fcdf5c73f0bcc001b0786aab1645e5329d3f3ba48b901641799943e0"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+          "raw_sha256": "cc6d40e58054f3420f2f06ac8baf5b8c59f48236ed739bc71ada770263cdb100",
+          "metadata_sha256": "45bf5a35f1c2aa7cac4cd579563972e9928f3741cd107a5d865ffb0a0e8322e6"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__motion_blur__5__class_sorted__101": {
+      "file": "cifar10__resnet20__motion_blur__5__class_sorted__101.npz",
+      "sha256": "d4f929087983e2da1fcff7913a78591e197f72736087347162ed8f10106be91d",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_motion_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "fc35705a92b6c36a9626866acc8b3c1a5ba139ee5b0bab4b8ff71e28a897f115",
+          "metadata_sha256": "bc32368f39c1b92f2ce4d8546d7c0234053559df2f57d9914f4b99402bc17309"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_motion_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "82461c6441363a353bccade45df0c861195ab5a62c254c78e1c2dd4c68485c1f",
+          "metadata_sha256": "6bf9ff4e6a1f93d0ad1d9cd8d5973eddfdd2d89996dd2a29b1fd42e04c3a6198"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__motion_blur__5__shuffled__101": {
+      "file": "cifar10__resnet20__motion_blur__5__shuffled__101.npz",
+      "sha256": "170ace991317faecbdd08a8683a042cae241344043249cc6ac98baff3bc70be6",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_motion_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "adeb50dcfd8590ec2abbf283fc662697a46712b89c31cdc4c1a4ef038371ea8d",
+          "metadata_sha256": "5bd21fcf56461648f3b229744a790755f26681bf9cdc3e167ca01215c6b314fa"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_motion_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "e192d5f7c9389247ea8f11bdafb92f52b4844a74f4e18666ef69ef4cde691eab",
+          "metadata_sha256": "7a57bd98f0ed8607e451126e5450f32db79e3ca372a7558e6cb0d6efcfd7b524"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__pixelate__5__class_sorted__101": {
+      "file": "cifar10__resnet20__pixelate__5__class_sorted__101.npz",
+      "sha256": "7bd02dab523f0d8407ffd394113e4755c6160c74907292022569c35135929a30",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_pixelate_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "706762102fa988d2361ac86afb4779cd329e470fd5bc1cd96bdba56834cd6757",
+          "metadata_sha256": "0b1b782afc4f4e6cf21d2e27cd50f4e36bb88f855f6c0096c15175fd571cfeb4"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_pixelate_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "ed486b925c3bb81540bdd1cc8c18750f329d7c844ceadbff3c38d4b2411c858d",
+          "metadata_sha256": "233acae46bc834d85e00ee8ef24e7bcfc0218f15390d88144c218b820defc9d8"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__pixelate__5__shuffled__101": {
+      "file": "cifar10__resnet20__pixelate__5__shuffled__101.npz",
+      "sha256": "22edbe6b34c001ddc55c8553b78e48c665b1f38fd251ef9ff94724e36267c1b5",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_pixelate_s5_b64_iid_seed101.npz",
+          "raw_sha256": "f0769116e714002b834fc594b366645a51e66e1defb436bf147bf932a90ebad4",
+          "metadata_sha256": "07c4cfff83834fdd9a6a88d5a3ee92b1ab6a3ca1af9efacded2836211bf165aa"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_pixelate_s5_b64_iid_seed101.npz",
+          "raw_sha256": "4e17501b586203f27f5a9b6d6ea50e262a71f9a8112fec137f5606d0f5f0891c",
+          "metadata_sha256": "8d0ef52df5255336ec431e31ba974a0d1bf68fda3f37bb86c9d334f68bafbb07"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__shot_noise__5__class_sorted__101": {
+      "file": "cifar10__resnet20__shot_noise__5__class_sorted__101.npz",
+      "sha256": "38d0af67bbf909d564d2fc757dbc3c5fb22a5ce7d55ed09f9bce3f884327d518",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_shot_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "cb1aee3d8285511a329d6c13afa687ba13e4988508bb34132a9476dac3f96478",
+          "metadata_sha256": "d2345c1e07b64cb18488ff035b9bc5520901e7779e20cf87ad5ad94d1cabe6af"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_shot_noise_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "8bf71392137e8f57c864be01574f1076e5cb79f6af3731d40b18732818c76184",
+          "metadata_sha256": "10e68fe682d49c3a9eb052f90bd5e6c9d66902f08b869502cbfe7e7bc59b8155"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__shot_noise__5__shuffled__101": {
+      "file": "cifar10__resnet20__shot_noise__5__shuffled__101.npz",
+      "sha256": "93e5314bda6fec296e605936dc034152ea1dd427907976cb32dd63b9c0579d3a",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_shot_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "a4648e6f37cfb29044a5cf306d25dad00693c0df6d42246febe9e144ab6c6947",
+          "metadata_sha256": "5c0dfedff41b15510932aa71ecfc3b866ac6c5d8384b42d2c5556e496505f96c"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_shot_noise_s5_b64_iid_seed101.npz",
+          "raw_sha256": "3db0b850cfcb6e291e6f45a0b430e572c49492aabfdd1b79b94885a38f6ff1fe",
+          "metadata_sha256": "1829f17cdfe58797e5413cdd4ad87815649ac6751f190dd5f9b8f064b2d92fca"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__snow__5__class_sorted__101": {
+      "file": "cifar10__resnet20__snow__5__class_sorted__101.npz",
+      "sha256": "687e80745d80afe06a5cea4ec4b0af1544cc3db32b052373a59c3801c46412a7",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_snow_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "222b5a88a8c7ccef4817fba96658122a4b2a8963346608b1a172cfbeb1d9d6aa",
+          "metadata_sha256": "3bd89bc9ecf412e350bed4dea6948f800875557204440878319cd7a51a96e5cf"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_snow_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "fff0cb998bb8d3e3f6661be6a4b60c806d44af4b3206b8de703a06de1edd6972",
+          "metadata_sha256": "a8af916898e3bddc7dea25ea04c4447b39f98ea1f058776293589bcc41c5ce65"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__snow__5__shuffled__101": {
+      "file": "cifar10__resnet20__snow__5__shuffled__101.npz",
+      "sha256": "e206561b46a885e660c7b3b5c17a3ac8c2d153d4173c872a494251f476eeae22",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_snow_s5_b64_iid_seed101.npz",
+          "raw_sha256": "f1e735c9f512e4e940dc63809fdce9f928e6171d7ee7e23383ba50c438e5a60f",
+          "metadata_sha256": "2c2bd12cc630ddc27970c7b61ab13e5e8a531ec521a7c3e27c02fca073d61242"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_snow_s5_b64_iid_seed101.npz",
+          "raw_sha256": "c01684269a3074702600597c910b59541cb36ebf8a700cf5c07dc259d721bbc3",
+          "metadata_sha256": "ff20929de6bd855a559e842438af6d35d3827156187a17387365fad033b31885"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__zoom_blur__5__class_sorted__101": {
+      "file": "cifar10__resnet20__zoom_blur__5__class_sorted__101.npz",
+      "sha256": "cbcc310103437c05e87bd8eeb9f07fbc913734fa0e5b544116019ca983e5a2d2",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_zoom_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "4144819ab8f24e7fb8c7375fbf535f063b7653a746298c5bfc01bdb811611a8e",
+          "metadata_sha256": "d646042c927abd2694e1af25333a75f40771a25ef9f28827383374e765c8169b"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_zoom_blur_s5_b64_class_sorted_seed101.npz",
+          "raw_sha256": "d96123e648da358efef883dc66867eabaa92412b3947db2453a6711a562030e3",
+          "metadata_sha256": "c6b86ad4516df885fb4d1c2f4035b1b15b78e8ad72d3e8a383f77d8fe19ec176"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    },
+    "cifar10__resnet20__zoom_blur__5__shuffled__101": {
+      "file": "cifar10__resnet20__zoom_blur__5__shuffled__101.npz",
+      "sha256": "570111497177bb2261e56e2336d5021b1b1f4f5205764ac08aaa3093ac4005be",
+      "source_history": [
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\balanced_warmup_v1\\cifar10_resnet20_zoom_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "5499eed314f0599c713023cb1cdc74c31f14ca3b41ab0b3bb07cda22b1fca988",
+          "metadata_sha256": "daa7e61d524c87648c55cb9f8404483650d24fc220dec2d1a62f25163ef7eeb3"
+        },
+        {
+          "path": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\calibrated_em_v1\\cifar10_resnet20_zoom_blur_s5_b64_iid_seed101.npz",
+          "raw_sha256": "ae631c1ed67395f459a29a4b5a6e36b0c48f9e44b27d599ef8736cb1275a4303",
+          "metadata_sha256": "344926a433b9df0e07f651390ebbcfab4f823291446b27a06914afe94a01a343"
+        }
+      ],
+      "source_temperature": 1.5973722999866835,
+      "mean_prior_recipe": "mean calibrated probabilities, one total uniform pseudo-observation; CPU float32"
+    }
+  },
+  "records_count": 64,
+  "note": "Compact derived arrays; original local raw outputs preserved."
+}

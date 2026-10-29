@@ -1,0 +1,10 @@
+{
+  "scripts_sha256": {
+    "scripts/setup_ccn_adopted.py": "5fecd85b23bb8b719656283e89889ecb24a152d8d7d58a845b73fa4660035047",
+    "scripts/run_ccn_adopted.py": "3976b6dd2734baf0a3a68ccc26f05ca4f96faaf968bec6699de0bb4aa0d86b0f",
+    "scripts/ccn_adopted_queue.py": "467a493b14b3983cb40c9b2094387adb135ce412af452bd7d7f504990d1f3bf9",
+    "scripts/report_ccn_adopted.py": "4403a7cc07e64de3c9dd18029f711c6d9167fafb358ad89177efc4420d83c9d8",
+    "scripts/launch_ccn_adopted_when_ready.py": "f4ce8479bdadc7d523f1be70b25e56671cac3f4e8aa7d62ab22625985e9a9489"
+  },
+  "attribution_zip_sha256": "3e6b62c51eae3a4890f546a2d5c1baf764812af99ecccf4d09624ae86132be22"
+}

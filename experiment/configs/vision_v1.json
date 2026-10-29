@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "study": "vision_v1",
+  "frozen_utc": "2026-10-24",
+  "scope": "Images first; audio deferred",
+  "datasets": [
+    {
+      "dataset": "cifar10",
+      "architecture": "resnet20"
+    },
+    {
+      "dataset": "cifar100",
+      "architecture": "resnet20"
+    },
+    {
+      "dataset": "imagenet",
+      "architecture": "resnet50"
+    }
+  ],
+  "methods": [
+    "source",
+    "batch_bn",
+    "ttn",
+    "hybrid_ttn",
+    "balanced_bn",
+    "unmix_tns",
+    "tent",
+    "eata",
+    "tribe",
+    "ccn"
+  ],
+  "attribution": "attribution",
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "severities": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "regimes": [
+    "shuffled",
+    "moderate",
+    "class_sorted"
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "batch_size": 64,
+  "stream_protocol": {
+    "shuffled": "Original held-out identities permuted by stream seed.",
+    "class_sorted": "Exact historical ordering: seeded permutation of class IDs, then seeded within-class permutations concatenated in that order. Global class proportions unchanged.",
+    "moderate": "No replacement. Random class rank per seed; class count=floor(min held-out class size*5^(-rank/(K-1))). Shuffle selected identities globally. Global imbalance up to 5:1; all classes retained.",
+    "cifar": "Original 1000 development/9000 held-out partition, seed 20261023; no development identities evaluated.",
+    "imagenet": "All 50000 validation identities for shuffled and sorted. Moderate is an explicitly reported class-imbalanced subset. Identity filenames and labels must match clean validation."
+  },
+  "adaptation": {
+    "reset": "Fresh checkpoint, optimizer, memory and statistics per corruption/severity/regime/seed.",
+    "labels": "Used only for stream construction and scoring; never passed into predictor.",
+    "source_information": "CCN/Hybrid CIFAR: reuse exact original 200/class moment tensors. EATA CIFAR: reuse exact original stratified 2000-image Fisher tensors. ImageNet moments: 200/class; Fisher: 2000 source images. TTN: 1024 source prior images, full CIFAR source train or 64000 ImageNet source examples/epoch. Unequal source budgets disclosed.",
+    "outputs": "Native and common 10-step EM on each method's own outputs. Added output correction never feeds back into adaptation. CCN native includes internal EM.",
+    "attribution": "One common uniform-Hybrid warmup; shared 10-step EM internal prior, same prior reused for fixed-output pair."
+  },
+  "hyperparameters": {
+    "ccn": {
+      "alpha": 0.5,
+      "em_steps": 10,
+      "pseudocount_total": 1
+    },
+    "cifar10": {
+      "tent": "Adam lr=.001, 1step",
+      "eata": "SGD lr=.005 momentum=.9 fisher_alpha=1 E0=.4ln10 d=.4",
+      "tribe": "Adam lr=.001 eta=.01 gamma=0 H0=.05 lambda=.5",
+      "balanced_bn": "eta=.01 gamma=0 pre-update"
+    },
+    "cifar100": {
+      "tent": "Adam lr=.001, 1step",
+      "eata": "SGD lr=.005 momentum=.9 fisher_alpha=1 E0=.4ln100 d=.4",
+      "tribe": "Adam lr=.001 eta=.05 gamma=.1 H0=.2 lambda=.5",
+      "balanced_bn": "eta=.05 gamma=.1 pre-update"
+    },
+    "imagenet": {
+      "tent": "SGD lr=.00025 momentum=.9, 1step (EATA author ImageNet runner)",
+      "eata": "SGD lr=.00025 momentum=.9 fisher_alpha=2000 E0=.4ln1000 d=.05",
+      "tribe": "Adam lr=.0005 eta=.5 gamma=.5 H0=.4 lambda=.5",
+      "balanced_bn": "eta=.5 gamma=.5 pre-update",
+      "preprocess": "ResNet50 IMAGENET1K_V2, resize232 center224, ImageNet mean/std"
+    },
+    "unmix": "Pinned author code K16 temperature.07 alpha_init.5 momentum inherited from original BN (.1), bs64.",
+    "ttn": {
+      "implementation": "Independent paper reproduction, not author code.",
+      "prior_samples": 1024,
+      "prior_seed": 1701,
+      "prior_gradients": "Per-example scalar cosine gamma/beta, global minmax then squared distance; zero eps1e-8",
+      "epochs": 30,
+      "cifar_batch": 200,
+      "cifar_lr": 0.001,
+      "imagenet_batch": 64,
+      "imagenet_lr": 0.00025,
+      "optimizer": "Adam, cosine LR, lambda1 global-channel mean MSE, projected alpha[0,1]",
+      "prior_augmentation": "ColorJitter(.4,.4,.4,.1), RandomInvert(.5), RandomGrayscale(.2). Types from paper; strengths explicitly chosen because not fully specified.",
+      "train_augmentation": "CIFAR: pinned CoTTA-derived TRIBE transform without GaussianNoise, independently per image. ImageNet: same as prior.",
+      "source": "https://arxiv.org/html/2302.05155v2"
+    }
+  },
+  "reporting": {
+    "main": "Equal-weight mean over all 15 corruptions x5 severities x3 stream seeds per dataset/regime; clean separate. Only complete method means; partial means clearly marked.",
+    "uncertainty": "Paired bootstrap over 15 corruption types, average severities/seeds within type; conditional on one checkpoint. Stream seeds are not model-training seeds.",
+    "include_losses": true,
+    "metrics": [
+      "accuracy",
+      "balanced_accuracy",
+      "isolated pipeline latency",
+      "peak memory"
+    ],
+    "supplementary": "Existing ResNet56 and historic variants retained separately, no new full expansion."
+  },
+  "reuse_policy": "Reuse audited matching historical cells. Reserve pending local native-v2 TENT/EATA/TRIBE shuffled/sorted cells for the existing local queue; server runs only new or missing work. BatchBN output EM is a missing added readout, so retain old native result while computing EM."
+}

@@ -1,0 +1,1805 @@
+{
+  "records": {
+    "cifar10__clean__shuffled__101": [
+      {
+        "file": "cifar10__clean__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "641c61d2e38cdd14c5a62e1a0893292299ebe0d52390f08c7a6654c0c295c609",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed101.npz",
+        "original_raw_sha256": "4256dbe3f0493fe7e28af810f6534c74dfa6171834a260b46bc0e8cf88a6b25c",
+        "original_metadata_sha256": "8c5a9fe64b4036eda030553d28fce5b9d211bd6c4b988ead97f239edb396e51e"
+      },
+      {
+        "file": "cifar10__clean__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "7f863e7097c58f4505de90c256bfcc8064b9455dea082b78b1a00ff13a1e1029",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed101.npz",
+        "original_raw_sha256": "0e9b9807836ebc5f8cb7214b07ad52b8306baaf31b6f3d91cf15bf2d9350a669",
+        "original_metadata_sha256": "26ce797f886881396d1fc3f650ea89d6bf35fcf5b07faf45129f707768b8511c"
+      },
+      {
+        "file": "cifar10__clean__shuffled__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "e2ef86a9cfeb7ee0883dd47307a3c2a094182904caad6db0425787236b1122d6",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_iid_seed101.npz",
+        "original_raw_sha256": "ee9ba7de4525b8fe9944b9342da14a1da891f849f9553a3b9fdb8cc2fdd82414",
+        "original_metadata_sha256": "fadc22902d04da8cd7e16612856476a504930010c0f93775d4cb667c8d11e79b"
+      }
+    ],
+    "cifar10__clean__shuffled__202": [
+      {
+        "file": "cifar10__clean__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "d7f79dabcd7c3571dbf907e6ae427297a0c45724bd2607c259f098742078f449",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed202.npz",
+        "original_raw_sha256": "4fce35c231584f2be8534c544d56b4971536579fe27e9c5a9ec48be694e8e48e",
+        "original_metadata_sha256": "27016398b9fe51ba1dab72f95f3bad84ded035fcc274733bce2e5bda5eda03bd"
+      },
+      {
+        "file": "cifar10__clean__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "fcef7cc20c2ceceb99b153e240bcddc77eeea705afee6f200684f4cbdfacaab5",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed202.npz",
+        "original_raw_sha256": "0e6da340067aa2aac5d0afb5ab5ff2b43e2328052c9acdd1b37130f856f025b0",
+        "original_metadata_sha256": "817c693cac72c2dc1e579bcf6e5c38a4f514545cacb33b01403529b98e1ef6b4"
+      },
+      {
+        "file": "cifar10__clean__shuffled__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "dd41a95115f1510ff80ea760c0090bf76ac920ca69236efd64cfcffbee5fb8a6",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_iid_seed202.npz",
+        "original_raw_sha256": "4b1b2c475c4d09fc6c1252a32cf0ab084e2b05275f3b87d91f9ef974dc25c4dc",
+        "original_metadata_sha256": "7c685036c811ada243b9bed3c086c612ddc0971b7f29ccb9acb492ee883d82d7"
+      }
+    ],
+    "cifar10__clean__shuffled__303": [
+      {
+        "file": "cifar10__clean__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "489110980bd8bf3d71e2aab98d7ac68d0af5ce956c0d1efc254336e63abdb9bf",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed303.npz",
+        "original_raw_sha256": "650778a5f41186ed272c20ac1fc0e6b79a7f3b61949906dd2bd3a8201bb6e588",
+        "original_metadata_sha256": "a7022307a2a01a5ad6004eebfd5bb137da83a28477af6bb486d315957b448f9b"
+      },
+      {
+        "file": "cifar10__clean__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "33ae15b34297781717309caaf364ac03bdae0a56490a2e32ddff3a4fb86ca8de",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_iid_seed303.npz",
+        "original_raw_sha256": "d5f04c954aa5d5bd89d854d95dbc5351411c3e671dbbe3d05881ae7a08b3f594",
+        "original_metadata_sha256": "90bfc108fed52a76c7c8eff7ebeace0c41fafcdaf17ebe73a82dc0ca6bf2eb57"
+      },
+      {
+        "file": "cifar10__clean__shuffled__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "cd9b7bac028b8edbf6d6b906398a3ec6edfd46967eb307247514030e8e523805",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_iid_seed303.npz",
+        "original_raw_sha256": "90f320bb9c59aee7ac7b51af5f0175797ca97379c7d25ba23a405ef2d68cc97d",
+        "original_metadata_sha256": "d55f42f07e7ee4a7c0e57bda32175f8421d702d70cd42f1bb0159c65ba0cb255"
+      }
+    ],
+    "cifar10__clean__class_sorted__101": [
+      {
+        "file": "cifar10__clean__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "eca912a6e7080039c1db693e6c7de661ed2ca2d067015642bfdb75d2ac6adee3",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "d873bcdf3bb70ebb5254ecb790db67a67daaa58ce6adeb24589d31ba8f1e5e95",
+        "original_metadata_sha256": "7726dd6e8031f7946d76fdf76c3c49ec2cf5e583623481507a408dd30fe94abf"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "d34ee132ff0936d57e5606dd17e2a91a08d68e0fbbe0ee1bd4e291b0e554dc3e",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "9c5d779c08d9007db6fde0bcdbda0409460abb40c05ce4b346a9158562a3565e",
+        "original_metadata_sha256": "76bccdf0a406c51f262be13d38859cd00b780b7e81e9bad6989eb820db77719e"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "b0e0d75cdcc648bb89a414ffe5be6e4d46d2844fbf9ff8c8299ad958ba53c41b",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "4ee8deb8be1eca8cc349bd062e0ba1983d60e8e4dda93b22cc32ca1b736e9d29",
+        "original_metadata_sha256": "75b7d903401d9d67c504e4cf037771ca1c280245b72d997520eb549631aab121"
+      }
+    ],
+    "cifar10__clean__class_sorted__202": [
+      {
+        "file": "cifar10__clean__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "46ccf8d27ac6a53c92ecd9e2af3d1cc9716d33a2023b025979707c9d5bc7fe08",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "915940450827c85d91e547f0f37154c86184de1890030bdd35661e0ea6e6fd79",
+        "original_metadata_sha256": "aad027ea5767544246c7f1ea2a33cbdbdafe64f425638042983dd22ed810dfa5"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "9f4cc8708bcd703d5655ad6eceac48716ba134a923fe9b8671fa35dbb6d20fc8",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "b30a72e6098a7b5320f371b94e0c69bbe606bb73f44bdfe52637e6a2094c969c",
+        "original_metadata_sha256": "7dee82988f2e4ac91c4ceb8c3e751abd4f0795a69f72488bf6609e3b5ba02871"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "0d7a586f20ce645056a33709605861b392e48aba3f4f8d52c284ea5be994a46e",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "17999842ff434bda80bd479c756f9831a0c59bd8533d3b817135defa3f123336",
+        "original_metadata_sha256": "980425f8dc52b0c0166d95323f58e485f740522e203f89d403741344d5f05373"
+      }
+    ],
+    "cifar10__clean__class_sorted__303": [
+      {
+        "file": "cifar10__clean__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "39ff3c7b8a6eddec5e3acb97b8778378473580c46f5b561e1d0fe28887cd9b98",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "e87e096f80407e1c26cc3ee135cc3103c062a0115e6a49c9b93b9e3503f5b497",
+        "original_metadata_sha256": "f371375efb18d41518aba063c09aef34ba73be84e8a5d70a67c7859f0f8e9883"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "9f7b70b75bb1018b8af2ad4da0f004cb37e5dd36bb6836d4c979fe26135b245c",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_clean_s0_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "3272fa1f22dd24708d921a23a1db90ea4a2e32318dc471206d2dff023ee7ce9c",
+        "original_metadata_sha256": "031b42c403a9d731db03f93852833cab83bd6defe78106a112cc458f63c24905"
+      },
+      {
+        "file": "cifar10__clean__class_sorted__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "4ef6dd4c97c8ef0fe50c38acf65d5d057b50b000c26af877ed0458dfee999992",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_clean_s0_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "d7d3a8f16c05ddd1bced88483b15b55fa5678722ad0e55a22fa6095794caa4bd",
+        "original_metadata_sha256": "2eb64595aba1c7aef66bcf84c08782759f937c37b0a42a4e7bb88334d3bc936c"
+      }
+    ],
+    "cifar10__gaussian_noise__shuffled__101": [
+      {
+        "file": "cifar10__gaussian_noise__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "e6ef9e7620ea73fcb23e2f5d0e52d706a6f323ecc6a68e260876e41ca2357258",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "ed7c33f0df9f36872137a63fe1c4e3a23dde600dbf7a530145a515921469f13d",
+        "original_metadata_sha256": "9c78dbb1220f0405448004c34465157135106007269ec9675ec0fdb7ad8f2956"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "f1a3b7b388539df767f8844fb51247e7f1373a50e8d2ee7a6fedb488a5956592",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "26eb51eaf746c75cdaed9d4fe21f836e73d4b5e43ec7ea79ed5b0db1f274ac2a",
+        "original_metadata_sha256": "8b46f90c64c0b9075ef6caaa4ee44ed4cf5a3bb85b9c28c540fcdd4ba311dff3"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "9252b90a292457c194c4cb9e801f26010f50f8cf396da3b5ac643c81eb30a679",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "ac7227411fc620207c318aee4673f36212d13de35ae574dfdc941f5ebff43995",
+        "original_metadata_sha256": "dadfa839f99ed2cae8f73b2e41c2c49a544125744593f86be00142d0938cdbac"
+      }
+    ],
+    "cifar10__gaussian_noise__shuffled__202": [
+      {
+        "file": "cifar10__gaussian_noise__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "68b58bea04d8cf05999799ea59568aec846d912e47245bb089ab93231d33bd82",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "9a7ba12963e66eb158d09f82dbb948a2936a74bd78af2e1dc728f9ffb021e897",
+        "original_metadata_sha256": "c38ef8b644b25fddebbc6ef0de122a0bb64cedd48e0dab517182b04d551e8a74"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "f39833f7b0c378fa8d50530c3dfdcd9556c574f1c7e032a12b18a7aab14f30a6",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "7b63fbd21b1709cdf4dc3cab0250b76c81f5d87a85d8bbb558af1c603f19c839",
+        "original_metadata_sha256": "3aec8a6a47d88b1b48da8e322b9edb330eaa26d63b8d98b3cab410ba716a8b2e"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "f0d8ce7e3cc6c81f0d49e1d1956483a9bef7abb09d5c97e71deea024eaf4a9d2",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "abb1511fec3cf7d4c39d99c49c62b04c3364f7b958a79975933327a1ee0194a1",
+        "original_metadata_sha256": "df80a5f8429e87b96b731f4b1e68034a98b043e838c5623abf210826189427cb"
+      }
+    ],
+    "cifar10__gaussian_noise__shuffled__303": [
+      {
+        "file": "cifar10__gaussian_noise__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "0940bac2b9009f297c535533a5cced3c83d53274a559dfaa0b8f331d826992fd",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "b86e7d40a994e222204538d5c3eb7b55625528d9969ced4859fa9237694be338",
+        "original_metadata_sha256": "b794a44df1cc27b783ad93f8a4fda1adc60b22280ecfd66db9516d9a075c3eae"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "56527ca85296d9c385e94cb1433111e61b509c368cb5e9778b8b1d43d03eabaf",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "59e9bfec6fc1e091f884246da40832b0b49d181e5bc751b10c2b96774a36213d",
+        "original_metadata_sha256": "e00e8e8bfd4b8171d3529fbcbf37cfd4011113f6651c6a2c2a514d592ba0850a"
+      },
+      {
+        "file": "cifar10__gaussian_noise__shuffled__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "993e508a74ce441469089386acbc0c025a37140e178a554b193befec848283f5",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "b610035758801a6f34195819e05bce96392018de4923425a82d55d9669c0dea9",
+        "original_metadata_sha256": "07b379b0585c6e979148e4893b171d682a7bae9d7619e8cd7d22c7d085ccb976"
+      }
+    ],
+    "cifar10__gaussian_noise__class_sorted__101": [
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "7fd67cbfb21527e46e86d217cee2cf24841dc98fc09d477b8ef71300a11e5992",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "4099692937962ac9051b5b08bfdc2c9938983da3e639ca7c0f860156e4061433",
+        "original_metadata_sha256": "43a31636a476c8b67db61992714fba58587fc9438d52ce54d22e22429b84df57"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "4d2b37231a09c49e3d386f1367e444a5d28e0086fef033644deea71c0e82a57b",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "57ca8bb262f9c7e7573403ed62491b3bf83fe41f1964c224a94abdd143f4dec2",
+        "original_metadata_sha256": "b3c12f50cb2311461f5d4e96fc75069cfdfe40924ddc6f5ed17c7ad9c42b058b"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "e0f2a3a6c039f0339c4bdefe67289279337d3c6e1c6e4175c2cb5faa6804d7e9",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "96a281b6d6d85b7fe6f749a076e7256a35915eca03bdde51732503832c7ddde3",
+        "original_metadata_sha256": "4b3afc9afeb9c55723ccc82f2bc5391b18b115240c9a477408ce5cf04f03323f"
+      }
+    ],
+    "cifar10__gaussian_noise__class_sorted__202": [
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "ecbae18e6283a5bfdb42f3f4f055d04fb783eb5013f33dd51c0dac6d7ef76ebe",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "07caae912d51c3ba7ed83b4d8960237f4db44790eee153cf44a5d361dfba1a1b",
+        "original_metadata_sha256": "c65569731e95f27c340419aa7b796f38201983d174eec1a47ea269c751713396"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "fee8fa237cd369796b3b2bbf17f8e84c2b95c880fac9fc9b5ca1c9ad30f1f26d",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "d08f6373b65a8d9c9240062f2be6a3ce7cdc620e1b1d0dd77b200f9e9b90a0ca",
+        "original_metadata_sha256": "8b684c4ca8e5bf2575975741dbd919c84233d53f544371e1cf6cc5614f00d3e5"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "a93239d0a66d061e65f1080cace60e7cf78dd14737418c27151816754e5f1187",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "67c9717e636121c5a135187cf9618c95a37ee4822413b4e6cfdf3d8ce2246648",
+        "original_metadata_sha256": "096b110c82a3e6814b53d12d0553c400afffce88eca72ee4cbb0382d5c92d65c"
+      }
+    ],
+    "cifar10__gaussian_noise__class_sorted__303": [
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "36c3fa62e9f5de74eadaeb28eebb9336f5e16e002c4df9cffdbcf3923113b279",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "72310a8fc28fd002b4b8248aea47ad65ef41b79506027498ba093cc0ea564974",
+        "original_metadata_sha256": "636c2abe31b4733d3a79cd52049c695842aed0005f371b33d5d4d8f59cb526c0"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3de76c1318722113311a4e1bf3d47e4e0756b9a2767f5319f9d420da24b718a9",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "4eaf98c377935bb403baf330612229205be63f678cc89b9e2395179a244143ac",
+        "original_metadata_sha256": "57d6e3319c84bcb6d9bed555bee1c5ea3342831c36d1c92e6154f02999372ca1"
+      },
+      {
+        "file": "cifar10__gaussian_noise__class_sorted__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "868baadfb898e6d98ee29a3591386f71a5169a1fc673ecc51c2147b206f240ad",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_gaussian_noise_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "4f9ce74105abd8f664f336f2a858170ee23158652e4a4a49e448555f34703555",
+        "original_metadata_sha256": "f281f33e48784acb837e360bf9fba54245069f62cffc1ec634e1d1e7389f9454"
+      }
+    ],
+    "cifar10__defocus_blur__shuffled__101": [
+      {
+        "file": "cifar10__defocus_blur__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "89bfd453bb68ea63abbfb773cf1ead261733447a5e16bc9ba4a580e3e5c7bdfb",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "dedd3383d3b4277bc01ffb3fa64219764b8fd8ed20e876f02e7120ddba3ac49e",
+        "original_metadata_sha256": "0935e623015f96dc16f6648e70d2af2d2ed68afca954c933366268b3fa541b2a"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "4dc8cd2be76869c1334f7673c0227f86a669e2c9e886f9e3847d71a2a939dee3",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "fca1d6aa0b8adb30e1b0d838c6c50137fa995a071febe5ea5f15ad700b8fd7fd",
+        "original_metadata_sha256": "8281755a55d589163a74793b25d21178e0ba01af18322ee0c8a76b46c3604faa"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "650b31ffac8fa88137d1e608d85ec08c3e5d470f8ce3076023cbedab7d8068ca",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "e9cd7ce40c8cc71e9ae73aea4adbc78fc4dac654b5b6edd65aa71417d159baa7",
+        "original_metadata_sha256": "d620a34aea1cc57886e54961033fddcff5efe93ffcd74f3291e301bad58c352a"
+      }
+    ],
+    "cifar10__defocus_blur__shuffled__202": [
+      {
+        "file": "cifar10__defocus_blur__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "7db497f27002ba1dbdb2591b86dffff4498f5bc47bb41797d029f92a12f59280",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "f6a2c8edc93a0aebf6ba9d41c1a907bc7f6573777774d0c9e64ae91ddef8c292",
+        "original_metadata_sha256": "f1b58844cd06db89413d9ce86ff6909e7911ab45a5d4faad1c473d3e5ce9031d"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "ebb8c7cc495a3006c736d07f6cae253fb5e59d20658567658be95b76af68e7e3",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "a90214b564a8e3011e0087c3dec33efbf7422f0f474a0cd8625c9b325ef321a7",
+        "original_metadata_sha256": "c3175746d4a51b02501ea7949621ac32a1d68064a888f19c71433867047aeb76"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "f97b07de454c667df482d6a72f15b6116de49f77d438c40ea6f19ffef9631603",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "59e3de085833ef8c7a4fd70943b6611210e110a5b8560ee4f628ece5d38be7da",
+        "original_metadata_sha256": "7b696f2c3fd6071117a26143ffb53169371a17859602d732367a5fde16417272"
+      }
+    ],
+    "cifar10__defocus_blur__shuffled__303": [
+      {
+        "file": "cifar10__defocus_blur__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "0241350b6a3959a5103d3de2ace4bd1f94ac9d49d44d4d1469acb5c63d498074",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "35cb9c3ec4dbacb902c9473ce92841c21f0c627c63ee6bfc3259030b2edf5933",
+        "original_metadata_sha256": "35bf970773c49161a6807f4d16f4c9d87df875fecf9b752fc61f5e118dde54eb"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "26edf679a80b850b9a9d24150b77caca9bd750e12f0178531c11c46ad1d5c409",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "016d0cbb0891bb8cdf60443c0684284bf3583cba8fff8f50856656bcd65b510a",
+        "original_metadata_sha256": "929ddbf710cdc218eddf2e7ef37c3503de8d8d465e1f3c38c9679efa50bcae4b"
+      },
+      {
+        "file": "cifar10__defocus_blur__shuffled__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "a28e59adca71babd03a8e2a22e2cacc549bfff5cc13f588547faec5ba1d371ac",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "cc8e9f1da09fce4f961def4f4f4db279e2218869a4fc4b3b82021057ce9bf36d",
+        "original_metadata_sha256": "d91b6c3bf016dbe5ba477c2176b6a7d82d19b69cf35cd91214f91acee3f3adca"
+      }
+    ],
+    "cifar10__defocus_blur__class_sorted__101": [
+      {
+        "file": "cifar10__defocus_blur__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "f722254d4d19badcb0cc9e05a59a95c4e3aa48a95d4d6e122ea288f63ce156cf",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "b1487e67b2142efcb499e78130e364a03f9305d569cfdefd1bdd0844a0831fe7",
+        "original_metadata_sha256": "1a8360828bf23f00295e043faadf0cc57e3eb8f911a5d0a70209123d53a2b53b"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "fdc232212c5310b16977ad4e0a974a5420822a6604aefbed999fac505092b516",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "4f304f352ad2ab15f28b26f98f82dbd74fd20205603adc395ed808a1cc14cba2",
+        "original_metadata_sha256": "8b7d62feedd520b02f80477bf4a5c58f174a2dccee6364680603cc2fda9bd5a0"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "4558189b41b11236a57ac69eaeed59b692cff93b33968bde8f8177dfe385c678",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "765e51ca33f40bb75e202de49ecaedd19a942edb2e5940c1bd20115a5feb34c9",
+        "original_metadata_sha256": "aff93e33581ec7c5f885429d40143b4fcac4480fde5a966245d08dec6bda3c41"
+      }
+    ],
+    "cifar10__defocus_blur__class_sorted__202": [
+      {
+        "file": "cifar10__defocus_blur__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "524a0372ed5e8f187bafe4630def908fc7805509763a476f0bf2d4e9f32bd3c1",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "d07aad5372e654350f463a88005b91d8eb3ed6071a1584687c23cb3716542b3f",
+        "original_metadata_sha256": "71d27df91659d23edd6e1db18e71b10b1e1eeb43586713145ec6fd55b7f240f2"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "842ce06d6a3802d90657ad3f6839e8984aa8ec6be5aee3667f8c2e3b9cf79af0",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "44b267049fc0ca2579dd4ff710e64b96d56b8a79dd361ea5daece8670f770b57",
+        "original_metadata_sha256": "6d28b0cf5a5c7ad553a0415489428bd8e07bbbd08da2f13d715d77c5c4612de7"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "c21f4e1aee0888859d3f7fdc24511850fb1bcf8f6326b2a87506f0b37438ec2c",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "aa28260d904741c7a43bf48c569b045ff561a001ce39309d01fe2c728fcfa870",
+        "original_metadata_sha256": "fbb8adfa510d2499be112869cbeb965a16a59ef9dec2cb80f5f86bdd83dee975"
+      }
+    ],
+    "cifar10__defocus_blur__class_sorted__303": [
+      {
+        "file": "cifar10__defocus_blur__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "0fe7d7fab3aad8b6a58601c033b1b2878da6bf25b6ec97bf42699bb57bc6c888",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "9546f383fb1d0bba79e84d8a4661666e51ecae8c9b17dd128a77eb9261897b91",
+        "original_metadata_sha256": "69d3a933627e29c48276084cbd33589321a3407ac7f94a8dc2ef7625b12c62fa"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "7bf9324f0ee87eaeb677e9c54d613a0ad46918a23159e60004dacea87f6ae5b8",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "cd18035f5311b60b030679533244f7d89967303e381111a7c83327538ca42126",
+        "original_metadata_sha256": "e1f7b607d396277fc40474cc754333f5b1d4f9200e85ddb700ae66f1196d300f"
+      },
+      {
+        "file": "cifar10__defocus_blur__class_sorted__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "c45bb14d64299960e9ea981e8fc1a129f34c4f6f167838c21b24bc9eb456ef89",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_defocus_blur_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "b191600063e092d0cb0304b3c589227ed16bcd74b37cdee417a5fc66ae1a4d6b",
+        "original_metadata_sha256": "1f15b4ee83efb0213be59188111d0c721257fe9305459c856df1235a3bd35855"
+      }
+    ],
+    "cifar10__fog__shuffled__101": [
+      {
+        "file": "cifar10__fog__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "e6ab17b94a0f9576c53d01789038838a0bad701c495f8e5b7b91d16950727f23",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "6d2a44af105191cb4ccad24b7f055ecc4ba3321aad467ebab5ca72668f7cd969",
+        "original_metadata_sha256": "e092e14cc0f36becc81f457895a5bf8eac39e455478bcc678f8734ee27b42448"
+      },
+      {
+        "file": "cifar10__fog__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "accaa5ff3931027eb8e600493e56ec13fef9968293ddcf81474a4433a0fa8293",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "15211745027683794a17567dad5f70fa3fd45a2d60fb206697864f8b41ff1a75",
+        "original_metadata_sha256": "1669b59715a4e36203a57d6aa53d4e66d076dafd390773266c894c354390cb46"
+      },
+      {
+        "file": "cifar10__fog__shuffled__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "05c22e36e9d3d0b9b42166909c04dcdd751ee1c6d71cf5bda2b2e45066ad5855",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "7d4659bd7e89bc4d0da229eecd831955fc5673832788daf73f12d4224f6a38c8",
+        "original_metadata_sha256": "9be7c2a8ce59615c04f7badeb1cbcf9793d75195438965d08b2bcb7278e52725"
+      }
+    ],
+    "cifar10__fog__shuffled__202": [
+      {
+        "file": "cifar10__fog__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "b2661bfab1444d090156fea79267a899cb6a66d066725337b8343d1abb2cd428",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "3bd18eb7a2f80dcafc627c687bfa3e5516e9ee848433054da93cdf0d914d347b",
+        "original_metadata_sha256": "cb0d92e53e8a39ab03a551c64208c6068f34d38c8d32cefdd5d0bd547655864f"
+      },
+      {
+        "file": "cifar10__fog__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "cde8c9b2793a934aee33bcae9f321471898a21f19c331167b0d37dd6e552b1a4",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "911f48bdaec2ba051a284f9c1151c8de93e1899e5f8714e6877c56bc1f9303f1",
+        "original_metadata_sha256": "f5572f9d2e6849806c9adc7f51153a76f4ac0f6131b175a544c761dab8ba0012"
+      },
+      {
+        "file": "cifar10__fog__shuffled__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "697fc1257b06bfbec64dfb64b0a3056cf9caccb41d4cbca4591e65b3de6b349e",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "5e54f7ea6266e41629d0415e0209490a757afbd79b4bb510944642d68ba66b42",
+        "original_metadata_sha256": "c67f98156efc61fbbccd3be87bf3febce79780ba16b8ce3c26f643f61cc9b634"
+      }
+    ],
+    "cifar10__fog__shuffled__303": [
+      {
+        "file": "cifar10__fog__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "4c6c0cccc6eb27723c8dbc264131743674a7fda0f00ce7f3bb3c9ae47f7a37a5",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "1584b92a8f90057d2f84589e2e115aa6c086ccc008da3ec2258c08e1c6d6a96f",
+        "original_metadata_sha256": "daf84d06153f1ffc0a4d9fa50edca2c8df460e3d293077f34b22964e53f2c35e"
+      },
+      {
+        "file": "cifar10__fog__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "cdcadb5da4e0b83ff638f01a10f86c13849587ec038c3f902ba4d0b62458e5fb",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "9b52545cd97f9e0a58d2d9c8e659ac5719fb1ec2ced507c63124084258ccba9e",
+        "original_metadata_sha256": "292d9374de93d5d145b3745021b034ea868243bd3d5ab2ffa6e133b1b0a4dfac"
+      },
+      {
+        "file": "cifar10__fog__shuffled__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "65e677be32279ce79ff70db006eb23cc23abf59b18e089c461cf6fb53f01e8bb",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "0d9597daa976ac56c41d9e70f60b2b019ff7a8594188c4e1ac94a699643f8239",
+        "original_metadata_sha256": "dea9dfe4d1970d8019f6234342db28548a205c903948cdab7dbfa054338680c4"
+      }
+    ],
+    "cifar10__fog__class_sorted__101": [
+      {
+        "file": "cifar10__fog__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "0b0e40c72e264113e4d3816934e2fb6d87a333d863923ab609bf9da5ff4c50e9",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "9308d906a8d6285bd4b870e16a7ef471ad17314d37d76c66b63c08be49bbeb05",
+        "original_metadata_sha256": "94aacd9de691417d708de59494863612f12b6d6835343ae6ae7f0bb0c12b7fdf"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "8a468c69937beaf9ddc659d3e7b2ec448883648800c17d82413ceef575b9cd76",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "af3eca40e12bbd6b0e93fa4c6817f305492732f2d7e176f63a42fdf8d54d95cf",
+        "original_metadata_sha256": "87c095f38224b9cd18f6b7a9cd15b7410e0bc7d910df0e44482a45352cca7e15"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "ac98bb0232d293a6d9b8c6190a7f20b2f337f356874bc8f0b8068b4b5680613a",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "3a7e591d92bb252b686b4239e7efdd0e2b22ae87253360eb93232aa6210dcb9c",
+        "original_metadata_sha256": "fe3e584de4c034c5cc54556ee4c930d7eaa38ca1ba4d68bb96a629b95766c908"
+      }
+    ],
+    "cifar10__fog__class_sorted__202": [
+      {
+        "file": "cifar10__fog__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "176b2ab0da5f8e640d216f0132e1de7582a9323007ef06a72bdfb26272c3416c",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "e52c537787244a3b0fe4421c13e6a5daf44789a65f5ebf34badc3d374356a035",
+        "original_metadata_sha256": "94405ec5489de0af312c2238a67ff3fe9e5edfa3444a105e59e1d1e7cfd6d072"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "2bed91d1e487fc4cf5d5fbf1c70732fd2d5990038380d8c9da6816a533e32d1d",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "a0713835fb8f39de52f90a0b9e91eff0cc1517280d91a5922dae7f4108d5681c",
+        "original_metadata_sha256": "a78b417e55283332b2f10626753c16dd0345b059614fa79e341fd6dea1225f0d"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "91eff2488cbfa8d976267ef4dfeac3eabbd9ad1e7ae1b216dae56d85b1cd672a",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "ab66b4c9d0941fa266c261078b3711c884839a0110bd67cc041b01e41fc5c1bd",
+        "original_metadata_sha256": "8146427630cb9e8b66f5d14828f66873e4ed37ae08eb5a16b871b1073b0e7785"
+      }
+    ],
+    "cifar10__fog__class_sorted__303": [
+      {
+        "file": "cifar10__fog__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "1fafc643a5c0a39959e4a92fe43054bcaff43d94211f2af57d9bd659952cf625",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "df922d79028f672e062092e4fbe14d4df84493286b14ea6f4bfd04d5b506e93b",
+        "original_metadata_sha256": "2df924c8480f410c591eef1323c736cdf943eb7626699469e8e91bee2ab31d69"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "82c140a71f63d3cfad80a50b96a48a466a501b55d0e8bbd1274dbc7c80a3f76a",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_fog_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "933fa5d03a004906fcbb91da5788a4b0efd659a5f0ea94e09f633ce0f23ac6cd",
+        "original_metadata_sha256": "67c622275f11d81ab1b752237b5eb24ee927e68ecabc36a7f4bcd723ab41b160"
+      },
+      {
+        "file": "cifar10__fog__class_sorted__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "049d9644d7b37f9c765d5131bbe133633afdc025613866a091ae600602f8b673",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_fog_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "d1a546223ddb8bb0a295b20d406ee5348fd7449456d6774bf6b1d738242a379c",
+        "original_metadata_sha256": "04b565b6ba91627dc09492b2c8d61e4dbfbad568c785239bab4ad1a55e7a2607"
+      }
+    ],
+    "cifar10__jpeg_compression__shuffled__101": [
+      {
+        "file": "cifar10__jpeg_compression__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "aeb3cf79418027697b060aa25d1bf41c4f0612bf941628cd448880a7f8ea11ca",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "b3dc137e06f31d8e88ae373efe4e6ee731970881acf06e187951e149b69117c2",
+        "original_metadata_sha256": "85b31926666d74201d99270b6cebd49e5bd6a422438ac6f57f946f6f9c7b7744"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "356be7aa4aff25bb63356aa7deef51242d572b77b5e082edd64c4e7ed0e0aab8",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "e3e7e7c79b39c8186d9749dff7cff1b108d48a1313b186f878c0d9537464ac6c",
+        "original_metadata_sha256": "c4c57c737ee253801535cdd92435228fa8a6cda278514f3c94343cc54702dd5d"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "a82e50b6cf682dd9481be04dcc0085a6442c8d47139358ef8ca722009069cd18",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "a333ab22ab6dbca687c3a28a2ad26b6c8e493a8053b672c983b07c68c3a8b6cb",
+        "original_metadata_sha256": "2469a184e7b942a613b372c4f36b162e55d9d79a6fb1a6283b26d7dedf5caaae"
+      }
+    ],
+    "cifar10__jpeg_compression__shuffled__202": [
+      {
+        "file": "cifar10__jpeg_compression__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "5b58a7a3ae26e818f92ac8b062560413e7c9309985af80e4c4484f303aaa3818",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "8aeb574ad5abd432fbeb3c0eb69cee783bcb34ac601955d409504029b73711aa",
+        "original_metadata_sha256": "5d3616cc566b083ca27cfd0350c940d47918e9adac930ac550ecd61fa8e4b915"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "9a62a0ce4aa1ddfe2b323c983e85fdd414e0d04e0d3cb8bba06f2dec059e9646",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "ab1e89a9f5b7ad244cbb1ecc2bbf0988cf3935383679a3fe4d26b14865a2c302",
+        "original_metadata_sha256": "27d39a58f4fb51fe2408e3065d57bafc3296e8e20addc4cdde170a9a90b30ccf"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "4bd704d02ddf365e04a98e406b07c305ba62535e9f801fef48960eb67f763583",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "f3dcc5958f0e0d2ed7177892a55983ffa6dddc243ed592e09e23c83ab6870f85",
+        "original_metadata_sha256": "29b7b1e28a51c4515e40d397589acdccfbbfa297e6483c8fbcd2577e273876e7"
+      }
+    ],
+    "cifar10__jpeg_compression__shuffled__303": [
+      {
+        "file": "cifar10__jpeg_compression__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "c9e330ed5f7188468411cfb6360e0da1b2a5df9da8bef7d6afb7b5d0cb67da0b",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "3a6031a3e405b16e8ac3a3672e2c34d70f0296e0c5fd5830c33450c3c316e8da",
+        "original_metadata_sha256": "abcaf40d31d3bd5a352b8fc07a72c77106fc6f70d34fd3b10b36d4c5336ec6b6"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "d53297a36c014e914ad0fe74f5688db64db1f551dc7a492385152f00e6522ece",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "ea77fb0d6e01f7c2dd6a182a0b93fb532c1e0e6d7aa6fe0769ca6cda978272bd",
+        "original_metadata_sha256": "c80962eb5eae3580edbbd76ac19461c727a608e2b228a1cda494547389eab2b2"
+      },
+      {
+        "file": "cifar10__jpeg_compression__shuffled__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "f4e0c00f125366887f77a59708d017e71094671dc337b0e5e194d3069990e077",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "876f9b2e0fdfe7dff71eeb3e9be13e53eb6bb9618cd113c215698283e16b3329",
+        "original_metadata_sha256": "bf3d20e3fe5ba01b6148d6c41c21ea7e97120017bd8e10a83b394c8c694a4819"
+      }
+    ],
+    "cifar10__jpeg_compression__class_sorted__101": [
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "cf6c2413aa000f7683cab958946216860506f2660b4854b5ce897f945ae226c7",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "475cf59e1db4b3ea3543342bb2349632dda8e60ae1871c0d44ef3f51a877d22a",
+        "original_metadata_sha256": "d511bcf7686228622b380f0ef31162de82abaa258c290585ae96c071cb94029b"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "c073a069c4758cd54820697c6e9a1d6150b612e0b1e5fb77cb4b0b29c9edc2dc",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "d1e0e1988f6fa7ed81c627f7644769e991670d3425564727bb9813595b117d20",
+        "original_metadata_sha256": "b36ba352cf01273ef1194ff2581556b432159e0cd94df33653f09cdeb3f391d5"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__101__gradient_baselines_native_v2.npz",
+        "compact_sha256": "60e66b13e47a070b76fb61c763c1ebea3a5b973959c52a3d29da8f2fff03a266",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "779e39615500d285186f8d8b3be0ef2c1ae43769ef9603af09d45a16f745dbd4",
+        "original_metadata_sha256": "671d2e039108311aabf21fe49e1441d3ac19216d0179b1c38103906d2a8b2b02"
+      }
+    ],
+    "cifar10__jpeg_compression__class_sorted__202": [
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "42d60883d5e5895df982ee6263cc7d3ca2e596ee864cbc894870466c87903075",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "fa3ba3b42c6296f3d5ca73f2d9a349012906d2541f6db1c1424a62bac6f951ea",
+        "original_metadata_sha256": "d6f1ac50c068c0b243d8b434e344a7b9c4a0180b77e2b8ea758dcbab62fec692"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "c5361526d50d81cc22d9ff1511d730acacd7dfbb3cf5e5d4fe783df5e4fb1a55",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "7f26366122f9c0269045eb059dabf2515a3485a3905b01ae5dbc62e3073f06c4",
+        "original_metadata_sha256": "d94954ccdb6a9b447b89801a46c69ff5cd6ff517b122d702af32f5d56eb024ce"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__202__gradient_baselines_native_v2.npz",
+        "compact_sha256": "63fffad3ed72d7ca7f43bd68e36c1b50225a5fe5464fe9057e78d8c9e64ec073",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "46b423180a1687699222ff34770f570826d891a690e495e5b93e838874ca87a8",
+        "original_metadata_sha256": "7121a29fbd5f8118e669e2d79de9be04d1f2f3cf2b2794441a96a561cae00a65"
+      }
+    ],
+    "cifar10__jpeg_compression__class_sorted__303": [
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "244dbae5bdf07281695071f2332228465869c74b3ae34560287d62bf6ecf7464",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "3cc74d536427db1b7ef928b271ce4a164284222ac08f65811e6c9f2c66bb732c",
+        "original_metadata_sha256": "3f265deca246c646a21ecc9ddf0e8541b89fcefc91ed92a635a281ce93a951cf"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "2926322323c7acc232c1c87382084dfab6de332585e6b9194e0e53c5b4e474ec",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "0b0968e8b309c703b50e74511c04d131fc688ef4db536d20ab61d75c7b556f14",
+        "original_metadata_sha256": "0ed53496c2b64f405b8ce164634556ae400663a5b62c1a9b60d8ee6ed0a78125"
+      },
+      {
+        "file": "cifar10__jpeg_compression__class_sorted__303__gradient_baselines_native_v2.npz",
+        "compact_sha256": "6fca7f80788157fcb0dc6d7b5d4aa099ff447d4386c42f63822a22bcac6f2abc",
+        "methods": [
+          "tent",
+          "eata",
+          "tribe"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\gradient_baselines_native_v2\\cifar10_resnet20_jpeg_compression_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "be14e49fc82d93aaf9f35ddc6692ab55e5750e257d343a912b1991a8ae1e1856",
+        "original_metadata_sha256": "fb2e6d91ecfa068c21efd0bdb04cbc7fd45d01e86abc981cd435872328854588"
+      }
+    ],
+    "cifar100__clean__shuffled__101": [
+      {
+        "file": "cifar100__clean__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "04a9b7d2c0e1a413e55280cbf14b35e89c3ee7142fc88ed48107713e4e2b6169",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed101.npz",
+        "original_raw_sha256": "ab7a3eef958b2eb98195e40076c6d7be35d2e5cf4e840fc624b7fb8676f91221",
+        "original_metadata_sha256": "75830ecaeba7feb9c8601ba6979b3cac9361b208c5235f87630a68e695635415"
+      },
+      {
+        "file": "cifar100__clean__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "19822582f9d5272c0ee7d26cc45e37801ca48593ce3c5bcf202ad877fb14c649",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed101.npz",
+        "original_raw_sha256": "ba079518911c4e1985ce59ac74be12ab50088b4d642cad0bc961e89a0a24cae1",
+        "original_metadata_sha256": "0149c61cafcbe1a97ed913b36b0a92fa8f5c3edd20873d9342c7be4b02ea06f1"
+      }
+    ],
+    "cifar100__clean__shuffled__202": [
+      {
+        "file": "cifar100__clean__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "b757b78d3b01dcd0f73d919d1cf8994a4a9b93347fd2f1d085024321c7053812",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed202.npz",
+        "original_raw_sha256": "a0afc27863d59abf52d2245638f59c7cd7fed9ec26017f9db63f598d2eac94dd",
+        "original_metadata_sha256": "151b2418deb99889a41365fd3896f4d866bed918e51a1d2012c64c7b3b9b0ece"
+      },
+      {
+        "file": "cifar100__clean__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "f4a4f9681d74c8d04000841951e84574445e745fadf8441f53b0607d736670ab",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed202.npz",
+        "original_raw_sha256": "e658713280635c8054582e0c2ff840b674232f9dac852e60f610aaf2f3902b70",
+        "original_metadata_sha256": "f0473458c63629ab9fbe1502cc7c7e0aadea6d65a929bc0777ea8a0b62b6c9a0"
+      }
+    ],
+    "cifar100__clean__shuffled__303": [
+      {
+        "file": "cifar100__clean__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "f4d79206997ff44c1367cdc9c3293298db1d6b59935a07a1638cac8a52936c0e",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed303.npz",
+        "original_raw_sha256": "e5ee6a5c4c80e2f96af6814b77c051c626c9c4a8648b0a1f3052d218c66dc5af",
+        "original_metadata_sha256": "6a28b0f1bb79f9b36cd098ef40a68f7ff178118f6f82230e20164d219fd39499"
+      },
+      {
+        "file": "cifar100__clean__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "2e20233ce6546fff9e5a7c134931ebeaafc13bfd8f454cef371b30a98f1625b8",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_iid_seed303.npz",
+        "original_raw_sha256": "32e12cb3f0590ce7ef1e59dab44d65b831c6c48c7eaa20329f2c6fc5bd7d2075",
+        "original_metadata_sha256": "444205586c936b9ba9745b64248df6a4abf0c52c5c6335cbc25aba9caaf87b40"
+      }
+    ],
+    "cifar100__clean__class_sorted__101": [
+      {
+        "file": "cifar100__clean__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "dd9fab900abbf70e0ff8e6308a332ddf664f0384012bc293d0675802d835e22d",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "d2a92500b63e5288236e7301c7a4b499a3b85f53a766a63db624152d237c7a07",
+        "original_metadata_sha256": "59b5a23dbeaf9813cc4f3eb38ba8440713945b8fb1913d7e2de5366109ce6fd4"
+      },
+      {
+        "file": "cifar100__clean__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "634a7d3197a8b6ca9874488773d9ed4c127c9f5335b702d7e91fa47f597dec14",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "c85f28ae52245de407f3a57df315bc5a18ee28789c1d6bd0fd7252fa8dca945c",
+        "original_metadata_sha256": "3a5621c62fdde87142dbadff61f7ace9070e42a33c7528c542dca1738abf3ab1"
+      }
+    ],
+    "cifar100__clean__class_sorted__202": [
+      {
+        "file": "cifar100__clean__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "2bc24bd988f6ec7f5a1ce2f398f1b96d250ac4c594066ebe55326acf972d5c70",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "6d3437e4a72d06a4b2cb409d133508c83943a1fb5487e9a11c8c30f11483b628",
+        "original_metadata_sha256": "80a9d7a99aa052876294fd746801b1bbce6581d5e552b45620fde9a76cacd34f"
+      },
+      {
+        "file": "cifar100__clean__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "c68b2448654df2e685adf77e3792eddd048dd0b515a093b42d776f175d95b63a",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "d41f83c07aab2dd9edc380c2c1a17f2fae47cdc13651db06742f6980e69acb63",
+        "original_metadata_sha256": "2dddb31a12d46827e544f7d7cab137e836f811ff1dba3f34c7e26578a70b4e2a"
+      }
+    ],
+    "cifar100__clean__class_sorted__303": [
+      {
+        "file": "cifar100__clean__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "4d44c12469d9e046636884101a8512a8ea6e3daf4587fe1d7496589b7c2e0f13",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "342be3a4ba0f6b582536c37dec2761af44f39501d1a44f3959fb5b9f03092a92",
+        "original_metadata_sha256": "36ea73fe4b5febaba9c7b7d803cc4ba6f87ff991bcf9766da83d3beae1ab6ea4"
+      },
+      {
+        "file": "cifar100__clean__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "7aca966195653ffb7e5339f35189c274ea58dc26d593333afc02c2018f0ddc6f",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_clean_s0_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "665c7684118b06c7e5cf8d169a8a7432968b2f1e1704aaff40063ece2f130bb3",
+        "original_metadata_sha256": "454196f0433fb1d641eca52d7b29cd5674478ce28f10ff7728351f1a871a2d8c"
+      }
+    ],
+    "cifar100__gaussian_noise__shuffled__101": [
+      {
+        "file": "cifar100__gaussian_noise__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "022db6f3217c8f45e7d729d33d4894b57e709c49d4c8d1bdf2583430f7adf9c9",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "a7fba9eeafa67d4dc12ad32b6f75d7539fb9fc4c7f8b877d641fbe97cf46619c",
+        "original_metadata_sha256": "d0677469036053c8b852102f973a26f1b4319b78f60b889d45ee1d04284bd405"
+      },
+      {
+        "file": "cifar100__gaussian_noise__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "66fd9f0e43aef7a8d11d5c76144e0ea8282f6822396ee53ac8176f8510f4a812",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "e5411f1ae290aad2e9f7ed379972d1fcb5ec4fb28bf96353f92445ee365470f5",
+        "original_metadata_sha256": "db49a5d485b18746cf6af332dd07dd2b6ad66ebaa806c81c5192f24565013491"
+      }
+    ],
+    "cifar100__gaussian_noise__shuffled__202": [
+      {
+        "file": "cifar100__gaussian_noise__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "c4b6e9668dc004f2f83f0e01747b67732285016727deef21bf413d4813c195c8",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "2b306a084c09d1cfa4b1c6cfedb5e6cd982c1a348eff8757a599003a6e20a563",
+        "original_metadata_sha256": "ff4c6a7a6e101e7e30a1bc85ecc0a9a9eb4dbed2fde3e1828e3538b395be050f"
+      },
+      {
+        "file": "cifar100__gaussian_noise__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3e8caffe02b4dd6a612a2c6c6a9a83b066b4a22cacf46ffb55927540ff9cae79",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "722fb852b7144f3363dc04505738f54d053360ba0e13cabe81a38ad26eaa1183",
+        "original_metadata_sha256": "8e78df26583162d58f7544df6bd6c6e7771c66df4155468e0187a22dac707241"
+      }
+    ],
+    "cifar100__gaussian_noise__shuffled__303": [
+      {
+        "file": "cifar100__gaussian_noise__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "892da31fb0033d494496ce79b135efe2d07eb977863dc0b6720b0ac7699765ec",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "0df76916aaa74f1e5f4d661ed9dcb5dd717627048b2b6cb6fb1a87bb3617217d",
+        "original_metadata_sha256": "a84e1d8c613ab2f9303e8bf2346538ee0b71d601c8c9efc32398cbe291c3b641"
+      },
+      {
+        "file": "cifar100__gaussian_noise__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "ecf77fc2cd9434d5d563380ec53987048a33ae3f8f7eb432404f84fbaed7a6cf",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "5c5561a0cb16551933d00f36d36147d81fac2f01d3d959f2ad524500de8db7c4",
+        "original_metadata_sha256": "e636f56258f15641420dcc741084d7193b01a18a769f9850f009ef1c4626ad5b"
+      }
+    ],
+    "cifar100__gaussian_noise__class_sorted__101": [
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "146c0f72b99cdbffc4c329e834b61b2a997d983288b6fd95ad8a9ed50406e7ee",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "b418b8adc89b3e1a56858795e935dc390bdb2fcc4581b09dfd546bd767df717f",
+        "original_metadata_sha256": "f02a542e22f106745fffb0e0e45c5f5765c8c864e4171205b2f177d04dc382ea"
+      },
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3824ca23fca5cebdf7a16e40414a50b95d33cd193ca49f15dfcd5979bf17d8ce",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "25dac71c02865a6e63fc7de5d34bed7485ca8f8d9c03d65ef8f11a612f6184cf",
+        "original_metadata_sha256": "b7d234eb36ce58ab6c4a81a213e04b635345b72da4a5ad53438b927dc629166f"
+      }
+    ],
+    "cifar100__gaussian_noise__class_sorted__202": [
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "f01430dd600b9fe92ca18b73551cf0c25066a71e1021bcadad6b35237d24d575",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "8bd71cfdf79c3ed7afd5b88e6abf986d1131732b3f02c147f16d25220e538d8d",
+        "original_metadata_sha256": "ec6e9e56b53976e7ea911c44f724a5f6e987282a9e2c716fad9d9d28b54cc986"
+      },
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3451381f148ddfe0ecaec1dd27f0e7412690ad2d3d06e990f4152571d8c29211",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "10f2688321b89caed5aa16fc121c50a09d2d918d92c43c6cc2feb883ad52cb84",
+        "original_metadata_sha256": "5b042494973b0666b4535d6a7b685bf28e957f77cc3f178b0144fce7ae07c002"
+      }
+    ],
+    "cifar100__gaussian_noise__class_sorted__303": [
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "a088c3ff948f6e2ce1360eb58036ef27ff40705bf794cb566e85d03ab9c1e9c2",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "f77c73f47466ce27a0a3f27c6ebc06f12d8a287e03a051387004ff394662aaf1",
+        "original_metadata_sha256": "b0d0e16fde53d84c61d88333e5e123ae9512a22affcd6afeedfd65acd17527b0"
+      },
+      {
+        "file": "cifar100__gaussian_noise__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "90f5922de8aea1242c76581c566196c862839d392d8913c4c7bffc886123563f",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_gaussian_noise_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "9d7701bc6a97f99aacdf2836bff0762fb93d8937fd00b63762d78b3880a056d7",
+        "original_metadata_sha256": "e68167e10bcd89c7dd6a893b0b99782957242bec882d1bb10f653f9adc43715c"
+      }
+    ],
+    "cifar100__defocus_blur__shuffled__101": [
+      {
+        "file": "cifar100__defocus_blur__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "f1b9ce05272a3c3b29b721539cc2e8f10b6125484eed95df2b2703506f1f07d0",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "39036f95dfea90318921ba240d1aec5b204806addb6c5a58c12e796f864f6ff2",
+        "original_metadata_sha256": "d50ca4794e6124815441bf6b52736a30c3c1910b3e4477dc56c6cb5c94bf5427"
+      },
+      {
+        "file": "cifar100__defocus_blur__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "acf29d3b06de64079f6e47818d1bf750bb5c0c0a7d1418e9617c3a45e54145e6",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "ffe6a089bc2c825605566b3d7a837788bde750ef562917616f5785296a6781a7",
+        "original_metadata_sha256": "1e197611f6994a35c9a2dfdaa885d1a99f895fe2b54506324ad0eddf2e60361a"
+      }
+    ],
+    "cifar100__defocus_blur__shuffled__202": [
+      {
+        "file": "cifar100__defocus_blur__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "cc108a26dadbc63ffcdf9d60a114b3df45696123d543087a7a0ae5e8a2e35d4a",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "69064185ddcf90cd3eeeae8ac3e01f8696a4a353ba2b9a9de950eb4f7841e8d0",
+        "original_metadata_sha256": "069dd5058442a5b2ceb0be95dcc6d823ccc4f83c43243cc1fb0f75435b7bcc96"
+      },
+      {
+        "file": "cifar100__defocus_blur__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "92f8c978f141e418acaf95be82ad5085f8edd99c7e4d3ad6b0e282fe9beb13df",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "ce00546537b0a7c6677ebe4933545e96a4b98dfce17d0dbf692c9965a4dceb6b",
+        "original_metadata_sha256": "a0c3e4717ffa25b1fdabf977886312da79889d3557f71aa91b23a63fa9c4dbf0"
+      }
+    ],
+    "cifar100__defocus_blur__shuffled__303": [
+      {
+        "file": "cifar100__defocus_blur__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "d5c6eb2cbfd4986045d094b12e6377d25952587f88620c0c7bf82bdd164fad4f",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "645b7f611387068b7cc757b4d78da585c06815736a20e010e96d5ca6622165d3",
+        "original_metadata_sha256": "a242c10f0999da046d502d89e0fba9db1c506b2ac5f5113d6cbc211aaa3ad65c"
+      },
+      {
+        "file": "cifar100__defocus_blur__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "8cf7ad16bfba96b5d9efdd932283a943a9ece9885c6d3ea89d50f9da23dc7d2b",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "849cd30e647abe77bc7000d3d967fedd6ba2bf7d1e8949c850811900e1faca3f",
+        "original_metadata_sha256": "3b74be66d36647daec6db08b7ef60fe0d07b84c5040d07f5649e4fd3312242d9"
+      }
+    ],
+    "cifar100__defocus_blur__class_sorted__101": [
+      {
+        "file": "cifar100__defocus_blur__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "eac2774d7eda7e04e70fc4798dac9bbf6266c576c88c44336bd546da7723160c",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "c62992a52a4da2871c81c3a45482e5026fe83fb6f18ed9bd90f71f82c7982fae",
+        "original_metadata_sha256": "594da1fccdaca1d213554f22ebdc09dee147963ff9c9bdb2b6444f41c6efd289"
+      },
+      {
+        "file": "cifar100__defocus_blur__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "e89f469d8cb09d9b91488e82d5c200cea3625bda4ce3e18b97492aed5bf97729",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "40072fb5241b205d2c1908ab573b8addae2305c1814cba937a0dc886c8eae469",
+        "original_metadata_sha256": "2c3c08c1d18d43aa5698b40bb7af918f0e08af75993b244da937e998ba3c5490"
+      }
+    ],
+    "cifar100__defocus_blur__class_sorted__202": [
+      {
+        "file": "cifar100__defocus_blur__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "f5e3e90648203e058b8e981312bcb1e75ee76548503ef55e23d87e9d0d769df4",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "c8f0fd0b97e81bbc129980ae8df78685fed4e1453569cbdf9ede81c8350e1b5b",
+        "original_metadata_sha256": "aa93f14af599c354c07ba1246de79999619af5c83c66e5f12e4e4179682bb0ec"
+      },
+      {
+        "file": "cifar100__defocus_blur__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "6e78f8d885f5446432180a3692993e264d20f0c7e12d024d0bdb45e02002c864",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "4717ab03c583eb894c63a601dff08f9b4cb855e1635892da082a15581cc1edea",
+        "original_metadata_sha256": "e8c6412bac7cb2ebd8efdd9377111422935af194a2172a9291801d61b44c3fcf"
+      }
+    ],
+    "cifar100__defocus_blur__class_sorted__303": [
+      {
+        "file": "cifar100__defocus_blur__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "77cc800a7ab0355d7bc874fe60f19a6a3ced4445ca276044101009133b6d5c72",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "6c5375ae48415cb41855d0a1be4c62376df9808e2eec0c2373fe32d3a628724a",
+        "original_metadata_sha256": "b07252b44eaf1902dc06c09c60f42194d14ff48ed57036289b43037fbac3e732"
+      },
+      {
+        "file": "cifar100__defocus_blur__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "b0515ed4ec4b4c3b3d5a9d49575935456f35d3779b908cfaad95f334fde8c245",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_defocus_blur_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "4721df79a494735aa802705994d4d032641cd36b1e5ecc85388d94991134a334",
+        "original_metadata_sha256": "bd815da6fe8c9abe0239e0987ab4b479787a35e1931b892de46635add9480a3c"
+      }
+    ],
+    "cifar100__fog__shuffled__101": [
+      {
+        "file": "cifar100__fog__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "844fb94922c20483299318176905e0151d9f6b99cb4623e39d0c76e2669b4312",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "fdf93848fcc35cf7c2245828c4f2f6bcac2e3f8288e56d1d3b9acfcd80ee92f4",
+        "original_metadata_sha256": "15978016607c3edd389b0d28aa9229f4e717b80ea1550272c0539e7ad0afd0a0"
+      },
+      {
+        "file": "cifar100__fog__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "d456ca39d782fb268e097444f70d2cf28e6a6ae042ce5a72b987c3773099e6bf",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "889b9ee63e35e15ca56ecb2985a4b858312d5470fe4b82887705068b3df01754",
+        "original_metadata_sha256": "b3dfc65830835e1f8ad23b356c31f66dcd2616dc36f3bf728f53e0df4e82c78c"
+      }
+    ],
+    "cifar100__fog__shuffled__202": [
+      {
+        "file": "cifar100__fog__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "d4d3544b1758b1cfa2c37b15ea0a640a5562ff8663a9fccc178832bb8890da5c",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "c416ac14c4d7a1ec8dbe67d1bebac44d0a54c6c840b6a4f42e96c857c01b0c43",
+        "original_metadata_sha256": "3d86d0b7b40caf5124a74b2b55d59571c4f7be5411b808915178ec69974528d3"
+      },
+      {
+        "file": "cifar100__fog__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "b4bc1948e5397b467790d62578654fd0cfb18f532564bd784a4855a684c90552",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "07003869c2a20aff565d902b146de92e216afb7ac0b6f9c95de1a16ebbafcbe5",
+        "original_metadata_sha256": "46f8ac66a229acc2d763c07b889bf568bc9b9c8f0d732f85ee116d709cd7bc0e"
+      }
+    ],
+    "cifar100__fog__shuffled__303": [
+      {
+        "file": "cifar100__fog__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "947b2bb21e6b02de356372ed531eb75771c65c407e0bb3a4d8b9ce73dd0d887f",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "bfe5343f20be2079a02fcf435a29f2e47ac16d63b501d24e50a9f7b17b12a90c",
+        "original_metadata_sha256": "c4c16d9c9e97e5ba83b5761b3d5e38d19749279df6590223586e495977eac5b0"
+      },
+      {
+        "file": "cifar100__fog__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "2639c530709f50d916e758668cd1de0a32a138fa14f55ee8140938470e6de04c",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "1b665acad1809ac28d96366b31b85f78258fe1eb748feb451cc04460386047b4",
+        "original_metadata_sha256": "c6fe362ac5df013eafc8831450f26f7225bf36ac97fd7815552b7d118eeca07c"
+      }
+    ],
+    "cifar100__fog__class_sorted__101": [
+      {
+        "file": "cifar100__fog__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "aa905e2ecd42300c112b31c273eb53e61b97081d946af1d225993c9153ac1c92",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "7f688acfbc8d94e7a816539fc4c818213e2ea3069fdd6b98cf013183a23abd74",
+        "original_metadata_sha256": "a017aed66bb571c34c57f3de0966e2c00595deec7419d349f4e2b3439cf53f13"
+      },
+      {
+        "file": "cifar100__fog__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "0de435eaf66c186969bbdd8f40a3cb173b5347333469568aaf3a1441761594a2",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "94ab5e5e19e77508bc879e399c3694f6413b97f7645f3f90b882b2f7df250ba9",
+        "original_metadata_sha256": "9f6e796a803f7eccce649741c06eb98c5efc4b27187ad513a1400649e6de9701"
+      }
+    ],
+    "cifar100__fog__class_sorted__202": [
+      {
+        "file": "cifar100__fog__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "187888d4b7bd1ce34562cf1e9832c7916947977a35d69f6624efdc17d0567035",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "6720ddd72383cb7f9c7dc0648500906b83dc08001eff77b0ab9305fd6b823c9d",
+        "original_metadata_sha256": "c718a50d300eda7e7fdbe32ff6feea2db626f4596e5387d2e9c73f2d9b761a19"
+      },
+      {
+        "file": "cifar100__fog__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3170f4ac02402848cbeaa2a88bfa20fa5a16696186715506b6f0306969a48db4",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "c73e3baccaf674a2bffb636a07e9673650a887d36a6e3061feb49d052acb8435",
+        "original_metadata_sha256": "f35a264237a7e1c57c82c8cda2b163285806e0187c19d76fdf713f34ce3d037d"
+      }
+    ],
+    "cifar100__fog__class_sorted__303": [
+      {
+        "file": "cifar100__fog__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "6f1c532ea56d42b13dfc4c5b4f41bcc0507f5509be3a02a35dc7bac344199e7a",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "85589f229e77d1aaac7cb236d5b80ec0b1eeaa3a52e1568e0bcea9c49311b162",
+        "original_metadata_sha256": "f6d7901413d74ca256013e7a28bbb450d7aa3548c6c711e9aba6d149ee217791"
+      },
+      {
+        "file": "cifar100__fog__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "104d32d2c0f7648d8d9a0bf8cabd6dda7587b03c61bffc59dbc9833ec9b526ff",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_fog_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "86b3e137db4e2fc1731902d13854316986472e04ef42a83229178ad395e1a04b",
+        "original_metadata_sha256": "66abe41fbb4a5a2bb40fa3656652d933b13525bef31aa573b1f594b5a7bd0cf3"
+      }
+    ],
+    "cifar100__jpeg_compression__shuffled__101": [
+      {
+        "file": "cifar100__jpeg_compression__shuffled__101__main_frozen_v1.npz",
+        "compact_sha256": "6e8836c253197fbcb90aeea9c20c8d9c51d524fd29c173a9b88cc0e41a342b0f",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "7326f1ea5eb511164312e0fcffe021f452af966b8fd6de235b99ad4446338e64",
+        "original_metadata_sha256": "06a0f52434b2a99d001dc8fd95f0febd476e23cce0cf87eb35e20e29e9b31835"
+      },
+      {
+        "file": "cifar100__jpeg_compression__shuffled__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "9d11480f1cc91e75221d5b61da3e99c0fe663c66cce07625490883116bc96dcf",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed101.npz",
+        "original_raw_sha256": "c89b6c31685d775e1f41cca1eba58362db59ff1f99bcbc98948f8d8b090dd8eb",
+        "original_metadata_sha256": "f01838562efe788f8b0bb50ea64838e5304fb5f21135e0c3b290288edc48fcce"
+      }
+    ],
+    "cifar100__jpeg_compression__shuffled__202": [
+      {
+        "file": "cifar100__jpeg_compression__shuffled__202__main_frozen_v1.npz",
+        "compact_sha256": "472530364b514a51999c29fbc55f9b1e24816981e34d3ca048a07755091c38b5",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "0aa9f19cf6fa1225cf9c70a6710e3633d989bba986b57a49aaed6678cec102c6",
+        "original_metadata_sha256": "3e3f2fdc0b110853b49d4432162c3db72d5ff1de7614c1a788e76d7bf1bd6851"
+      },
+      {
+        "file": "cifar100__jpeg_compression__shuffled__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "1e4d70c970dc0cddd121e6ec48174d4046098f59ecdaf9ffcdfba3d017f9f042",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed202.npz",
+        "original_raw_sha256": "7d3fab0414529462458b3d3339e31bfe51a91b2ea0f580506a7a607924e76dde",
+        "original_metadata_sha256": "e1d38a4fe4ae3216886f55bed0b150ff64c243cc09daf6a163119a2651643d39"
+      }
+    ],
+    "cifar100__jpeg_compression__shuffled__303": [
+      {
+        "file": "cifar100__jpeg_compression__shuffled__303__main_frozen_v1.npz",
+        "compact_sha256": "9d784f69a341974165e99b08ecd3aeaded29ce67a62a3b6a521510f5be7348b0",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "78e2396ff388b703bc6f8733e6355de23ee205ff07ad0a509336feacaa98e4fb",
+        "original_metadata_sha256": "0e294e8a8dd9eb710f057824c3e4911494d2dd73d112432a39b7de3abb57a56f"
+      },
+      {
+        "file": "cifar100__jpeg_compression__shuffled__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "3188ce9486fa23dc5f3b351dca3504b093373165e1d94e84f51a58a9ad40367e",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_iid_seed303.npz",
+        "original_raw_sha256": "56b7bf135d3e309419a7e4e9d4e3e4f91e4750d095cc6eb617e7011f41e60cf0",
+        "original_metadata_sha256": "d586200dee43b098866945993f5f3e136faf9d94222e64d3e07eb9757432a8cd"
+      }
+    ],
+    "cifar100__jpeg_compression__class_sorted__101": [
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__101__main_frozen_v1.npz",
+        "compact_sha256": "e340ea9d142da1c038aceceeb1a705ef030fc9cfdaaac6765de7fade0492c040",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "a876549509594fc4935d61b0431f07047ccef3524f0fccd023e21d2a0bd36b6d",
+        "original_metadata_sha256": "0090901fbfe0079b3a137ecbf155169f14c030ab8b6556b92acfed2e21999ea2"
+      },
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__101__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "fa6109456960f5fc59802f29e9f8231745ba3926c6c86614fb7cb00092da0426",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed101.npz",
+        "original_raw_sha256": "83cb5a1f27015e541b149f2d943e5985f9d7b3cc2d015dd0f753f93b4feb9bdf",
+        "original_metadata_sha256": "c203b691221e910e7fa3329ac82526c29cc68a2a5b8860220d1367171a183339"
+      }
+    ],
+    "cifar100__jpeg_compression__class_sorted__202": [
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__202__main_frozen_v1.npz",
+        "compact_sha256": "8f820300bfecdc887e2dfda9a3729d3626f662d12994c844cc23861c5754a48a",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "48dd0dd86b8d4c9a032ec57a179cd2074f76841fc058ebc1de84791beb16787a",
+        "original_metadata_sha256": "b64f49c60119b9007db677a9d0e0daedbf705c510b64c80a7f521672400c9ad4"
+      },
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__202__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "a41a2250c2465ec8cab7b91ccf0a8cc250a6d418c4c4f706d6adaaa1f9093622",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed202.npz",
+        "original_raw_sha256": "94d85b5080b3661bf9172d03b6335e6c35dc2d72ef8d317594935c681c9fd667",
+        "original_metadata_sha256": "161c2ada05e809afb7752aa83f57f2b1128e59d9298cbee4dcee304f84147e69"
+      }
+    ],
+    "cifar100__jpeg_compression__class_sorted__303": [
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__303__main_frozen_v1.npz",
+        "compact_sha256": "c3c14581b0fd4173bf379568c95139d82f4c17ff056de1a1ad91752a3cdb51de",
+        "methods": [
+          "source",
+          "hybrid_ttn"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\main_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "6ba1c01a8815372ec4bc0511a83c5f21b78ee616f5401666c2df4219306bf2f2",
+        "original_metadata_sha256": "d034214d54a42fd52669364c56763008c770e495af12107c6bc6be9b950f84be"
+      },
+      {
+        "file": "cifar100__jpeg_compression__class_sorted__303__extra_baselines_frozen_v1.npz",
+        "compact_sha256": "b7fafcf6943650aabd8f190b4112b5c4ddb164191dbaea5686090ea79723e896",
+        "methods": [
+          "balanced_bn",
+          "unmix_tns"
+        ],
+        "original_raw": "C:\\Users\\a\\Documents\\Codex\\2026-10-23\\ok\\outputs\\research\\results\\extra_baselines_frozen_v1\\cifar100_resnet20_jpeg_compression_s5_b64_class_sorted_seed303.npz",
+        "original_raw_sha256": "a1e0bb5ae6d02e0e6cf8b4e393ee84417aa6c8662eac1e386a494d6978fbf733",
+        "original_metadata_sha256": "6d1856424c8316f62548e9629a448fe66b033bebb00ea9d020897aa9b8c0e18b"
+      }
+    ]
+  },
+  "scope": "Exact native predictions, unchanged identities, raw-hash and metric replay before compact export"
+}

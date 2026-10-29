@@ -1,0 +1,47 @@
+{
+  "version": "final_output_calibration_v1",
+  "status": "working_version",
+  "selected_utc": "2026-10-24T19:36:11.982775+00:00",
+  "decision_date_local": "2026-10-24",
+  "timezone": "Asia/Tehran",
+  "authority": "explicit user instruction: keep this new modification",
+  "previous_version": "balanced_warmup_v1",
+  "base_pipeline": "balanced_warmup_v1",
+  "specification": "CURRENT_CCN.md",
+  "runner": "run_final_output_calibration.py",
+  "runner_mode": "source calibration and cached-logit target replay",
+  "implementation": "final_output_calibration.py",
+  "base_implementation": "balanced_warmup.py",
+  "frozen_config": "results/final_output_calibration_v1/config.json",
+  "config_sha256": "b81547218042b5507a12f530e171385c6b4ce2194bfee71016e6ac0a4f5d3d38",
+  "evidence": "results/final_output_calibration_v1/aggregate.json",
+  "warmup": "BalancedRobustBN2dV5 predict-before-update",
+  "internal_prior": "source-temperature-calibrated EM10, total pseudocount 1",
+  "warmup_temperatures": {
+    "cifar10_resnet20": 1.5973722999866835,
+    "cifar100_resnet20": 1.244961310251021
+  },
+  "alpha": 0.5,
+  "selector": false,
+  "final_output_temperatures": {
+    "cifar10_resnet20": 1.5062674156994653,
+    "cifar100_resnet20": 1.1438572495108583
+  },
+  "primary_readout": "ccn_calibrated_output_em",
+  "output_em": true,
+  "output_formula": "u=z/T_out; q=EM(softmax(u)); final prediction=argmax(u+log(q))",
+  "output_readouts": [
+    "primary: calibrated final logits followed by output EM",
+    "ablation: native CCN without output EM",
+    "ablation: output EM at final temperature 1"
+  ],
+  "new_runs_scheduled": false,
+  "remote_ccn_unscheduled": true,
+  "known_limitations": [
+    "Single ResNet20 checkpoint per dataset, severity5, seed101 development pilot; no full-matrix claim.",
+    "Against existing output EM: shuffled accuracy falls 0.69 pp on CIFAR10 and 0.65 pp on CIFAR100; sorted gains are 4.11 and 2.65 pp.",
+    "Against previous native default: shuffled accuracy falls from 75.36 to 73.98 on CIFAR10 and from 44.89 to 41.72 on CIFAR100.",
+    "Source-fit identities held out from previous CCN calibration, but likely seen during pretrained backbone training.",
+    "CIFAR10 sorted 83.79 exceeds TRIBE+outputEM 83.04 on the matched pilot; complete CIFAR100 matched TRIBE comparison was unavailable at adoption."
+  ]
+}

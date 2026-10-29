@@ -1,0 +1,17 @@
+# NOTE: CIFAR10 shared-checkpoint port
+
+Completed:675 corrupted+9 clean conditions, raw-audited. See `results/note_cifar10_v1/RESULTS.md` for the combined interpretation. The port drops clean accuracy before adaptation because it inserts IABN into an ordinary-BN-trained source. Keep it as a compatibility test, not a definitive NOTE paper comparator. A separate completed published-source ResNet18 pilot (`scripts/note_author_pilot.py`, `results/note_author_cifar10_v1`) covers15corruptions at severity5, one ordering seed, both orders, plusclean. It obtains80.13/78.40% corrupted and94.68/95.02% clean. Do not combine its different source/backbone/scope with this full ResNet20 matrix. Both finite queues are complete; do not restart automatically.
+
+Authorized 2026-10-27. Pinned author repository: https://github.com/TaesikGong/NOTE, commit a714a2a2a9406903ba787b0bc240a95dd0342de5.
+
+This suite adds a competitor without changing CCN or rerunning existing baselines. Scope:675 corrupted conditions (15 corruptions,5 severities,3 regimes,3 seeds) plus9 clean conditions. Reuse the existing9000 heldout CIFAR identities and saved native baseline CSV. All raw logits, predictions, indices and labels are preserved; labels never enter the adapter. Predictions precede adaptation; PBRS holds64 samples and updates occur every64 observations. No output EM.
+
+The original NOTE paper source-trains ResNet18 with IABN. Our shared ResNet20 checkpoint was source-trained with ordinary BN. This is explicitly a **common-checkpoint NOTE port**, not a reproduction of paper numbers or the full source recipe. Report clean behavior and this limitation alongside all comparisons.
+
+Official IABN, PBRS and HLoss are loaded unchanged. `validate.py` compiles the original NOTE class unchanged, replacing only dataset/checkpoint/logging plumbing, and checks source-input logits, argmaxes, memory, model/optimizer states, exact resets and stream splitting. Grouped eval inference is valid between updates because each image uses its own instance moments and fixed running statistics. SGD/Adam adaptation and sample insertion remain causal. Tail images are all scored; preserve the authors' no-incomplete-final-update rule. Inference uses deterministic PyTorch, TF32 disabled.
+
+Hyperparameters remain the official CIFAR10 defaults (k4,BN momentum.01,Adam1e-4,temperature1,memory64). Effective weight decay is.0005: upstream `tta.sh` passes0 but `main.py` only overwrites the default if the value is truthy. This code-path detail is documented, not silently tuned. Official HLoss averages over both samples and classes and includes1e-6 in its logarithm.
+
+Launch remotely: `.venv/bin/python -u -m note_cifar10_v1.queue`. The finite queue validates free A100 GPUs0/1/3, freezes code/source/references, evaluates clean first, then all severity5 shuffled/sorted conditions, then the rest. GPU2 and the local GPU are excluded. It rejects surviving workers and audits/reuses completions. `USER_HOLD.json` stops dispatch. Preserve FROZEN, PROTOCOL_LOCK, raw outputs and failures across restarts.
+
+Outputs: `results/note_cifar10_v1/{progress,aggregate,COMPLETE}.json`, `REPORT.md`, `per_condition.csv`, `conditions/*/{summary.json,predictions.npz}`. Logs: `logs/note_cifar10_v1`. Partial reports compare the same completed conditions for every method; do not compare a severity5 subset to all-severity published means. No manuscript claims until audited results are available.

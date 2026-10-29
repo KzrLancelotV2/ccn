@@ -1,0 +1,89 @@
+{
+  "version": "remote-setup-2026-10-24",
+  "status": "setup_not_frozen_new_evaluation",
+  "datasets": [
+    {
+      "name": "cifar10c",
+      "backbone": "cifar10_resnet20",
+      "classes": 10,
+      "source_calibration_per_class": 200
+    },
+    {
+      "name": "cifar100c",
+      "backbone": "cifar100_resnet20",
+      "classes": 100,
+      "source_calibration_per_class": 200
+    },
+    {
+      "name": "imagenetc",
+      "backbone": "resnet50_IMAGENET1K_V2",
+      "classes": 1000,
+      "corruptions": 15,
+      "severities": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_data": "required_absent",
+      "source_calibration_budget": null
+    },
+    {
+      "name": "speech_commands_v2",
+      "backbone": "PANNs_Cnn14",
+      "classes": 35,
+      "split": "official",
+      "source_checkpoint": "requires_task_finetuning"
+    },
+    {
+      "name": "urbansound8k",
+      "backbone": "PANNs_Cnn14",
+      "classes": 10,
+      "split": "official_10_fold",
+      "source_checkpoint": "requires_per_fold_finetuning"
+    }
+  ],
+  "methods": [
+    "source",
+    "batch_bn",
+    "ttn",
+    "hybrid_ttn",
+    "balanced_bn",
+    "unmix_tns",
+    "tent",
+    "eata",
+    "tribe",
+    "ccn"
+  ],
+  "audio_additional": [
+    "dhauds_entropy_temporal_consistency"
+  ],
+  "ccn": {
+    "alpha": 0.5,
+    "warmup": "uniform_hybrid",
+    "internal_prior": "EM_10_steps",
+    "pseudocount_total": 1,
+    "output": "refined_EM"
+  },
+  "attribution": [
+    "hybrid_em_none",
+    "ccn_em_none",
+    "hybrid_em_fixed",
+    "ccn_em_fixed"
+  ],
+  "regimes": {
+    "shuffled": "defined_in_existing_CIFAR",
+    "class_sorted": "defined_in_existing_CIFAR",
+    "moderate_imbalance": null
+  },
+  "launch_full_experiments": false,
+  "protocols_pending": [
+    "TTN source post-training",
+    "ImageNet source access/calibration",
+    "ImageNet baseline parameters",
+    "audio source training and validation",
+    "audio method ports and augmentations",
+    "moderate imbalance definition"
+  ]
+}

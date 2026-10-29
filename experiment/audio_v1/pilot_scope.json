@@ -1,0 +1,17 @@
+{
+  "version": "audio_pilot_v1",
+  "jobs": [["speech", 0], ["urban", 1]],
+  "conditions": [["clean", 1], ["WHN", 2], ["ENSC", 2], ["PSH", 2]],
+  "regimes": ["shuffled", "class_sorted"],
+  "stream_seeds": [101],
+  "methods": "all 11 methods in protocol.json",
+  "full_test_streams": true,
+  "expected_conditions_per_dataset": 88,
+  "expected_total": 176,
+  "source_training_and_calibration": "unchanged; reuse completed source checkpoints, calibration and TTN artifacts",
+  "selection": "Chosen before audio target results: synthetic noise, existing background noise, pitch change; avoids dependency on incomplete QUT downloads",
+  "priority": "Finish/report Speech Commands pilot, then train and evaluate UrbanSound8K fold1",
+  "after_completion": "stop; full sweep remains on hold until user resumes",
+  "reuse": "Original full-study condition paths and raw outputs; full runner skips verified completed conditions",
+  "limitations": "Development pilot: one stream seed, one Urban fold, three corruption types at one level; not a final paper benchmark"
+}

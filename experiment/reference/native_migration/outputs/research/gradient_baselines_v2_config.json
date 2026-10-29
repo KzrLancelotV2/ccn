@@ -1,0 +1,155 @@
+{
+  "name": "gradient_baselines_native_v2",
+  "frozen_utc": "2026-10-23T23:08:17.241488+00:00",
+  "module": "gradient_baselines_v2",
+  "factory": "make_predictor",
+  "methods": [
+    "tent_adam",
+    "tent_adam_em",
+    "tent_sgd",
+    "tent_sgd_em",
+    "eata",
+    "eata_em",
+    "tribe",
+    "tribe_em"
+  ],
+  "input_raw": true,
+  "stream_group_size": 3,
+  "original_config_sha256": "d4139d25aaef7ea13cc142a6c9f5b4aff14538f80ee2e325275b374d80a3173c",
+  "implementation_sha256": {
+    "outputs/research/core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+    "outputs/research/evaluate.py": "77a0ea8dbdddb52cf698f1a49102286a1595d64f6b6c8a25d4250d0103160c43",
+    "outputs/research/vendor/resnet.py": "678fdcd20676db051de54d0840c6e12dbb6a197361de4a597b23fcea4ee9443b",
+    "outputs/research/evaluate_followup.py": "31f8a6fffe6da376a5c492c0e3c2bcd2fd63c5efdc1c5166ff03a2b69334bd88",
+    "outputs/research/gradient_reference.py": "9970415c707038a1298191c4fe213252bb957aee10d12f5afa48bc5e65da443a",
+    "outputs/research/gradient_baselines.py": "db825cf9892b9ac318ecb5ece67c1841be04a93c5bd28c4c5021d4ee7affadfb",
+    "outputs/research/calibrate_eata.py": "a5b34a7c330711fdb6f3d5955f5f0d9510fdc51d9b391c7af6d4e61a05838895",
+    "outputs/research/extra_baselines.py": "a1bff6b22fee9bd642e54641c1df94198c01208e7647c3543b941864b32781d1",
+    "outputs/research/packed_extra_baselines.py": "febdd83362cd9780173192a5634ce3ae604249b22530e56e9e418ee2cb80eb08",
+    "work/third_party/tent/tent.py": "88b03a5344f38bed089ccfdd74c2f2bb8f0db38bac39ab05ffb8337a263433e2",
+    "work/third_party/EATA/eata.py": "ab8b9387d29620f5205df7ffabd7b7112259f2239018b3ec0dd5fff96af2f402",
+    "work/third_party/EATA/main.py": "9ebc18722f431a0d35862f02d74bff21fc9f4e214a4fa5d1ebfd24ca5582e826",
+    "work/third_party/tent/cfgs/tent.yaml": "c06bb3eb88569c38652e7b0e455a815bea3fa0502201fedce5435d5c54f71e58",
+    "work/third_party/TRIBE/core/utils/balanced_bn_pyv.py": "aa1edcfb974e2fce88e65fdb2d07b8c66f3ce0692b350e9d9ac45fbad28ced71",
+    "work/third_party/TRIBE/core/utils/bn_layers.py": "22360187da4804ae21d550edfbd2e643b1c54c6ca96fa63e47c6ffda4494c145",
+    "work/third_party/TRIBE/core/utils/utils.py": "5752f181d74796810a070e747dffdc7a42008713295434b422618bbc0440f6c6",
+    "work/third_party/TRIBE/core/utils/custom_transforms.py": "e5179bb828c1984092e9655a437e33e8480e236f0df714db82a8ee118717011f",
+    "work/third_party/TRIBE/core/adapter/base_adapter.py": "37eebcb96d12420e2ad8931c4d0e40fcc1f6a8359bcc1aaee7d3b57a0f95b791",
+    "work/third_party/TRIBE/core/adapter/TRIBE.py": "4369e19e2d28c8808539e3cdf2aacf5e658fbc51d12a04b7367355698158f588",
+    "work/third_party/TRIBE/configs/adapter/TRIBE.yaml": "a9ed8b2ef31310dc4d60aa1441e5900ec71f44ad51a9bc83e3fe3dae74f89109",
+    "work/third_party/unmixtns/tta_experiments/unmixtns.py": "f4d91225076d63690a795308a5f199ad8bf27d835d8e7ee1042eeb945c62836c",
+    "outputs/research/gradient_baselines_v2.py": "06049be5049a4c06a00f73b6eb0890ce6e66190e37c8ad24e6e6e4f1284db4b5",
+    "outputs/research/evaluate_native_gradient.py": "a5bf1f8dfd4d50cda10e7a12d2c272550e04cc4efa21ffdb4c903a647d2c43ac",
+    "outputs/research/test_native_eata_streams.py": "21ff4f184137598848c3a314aee3cfb18ee38c98117cfcbd06efdb97c06aae5c",
+    "outputs/research/test_native_tent_streams.py": "d95b5076542158c1c6c8b8917423b8232c2bfe654e99f2a318292fd83b5bbd49",
+    "outputs/research/test_native_tribe_streams.py": "16253f21c5d78522ec181143055af9b3e25af9cb09c72f249d1855249ffab773"
+  },
+  "validation_sha256": {
+    "outputs/research/results/native_eata_stream_checks.json": "22baf195d036dc6eb252ffb08db9bb62c1c5e3044203d82a35e0868436765e8b",
+    "outputs/research/results/native_tent_stream_checks.json": "6d090a979a263d232a203e415e4a4604daf7a7792d1a87026ba82a7fe2fba766",
+    "outputs/research/results/native_tribe_stream_checks.json": "fe1542c60c14a83635347bcc85bbaaa59cce1dd299d16955a8d677ed69029659",
+    "outputs/research/results/native_gradient_resource_check.json": "5606b69b385feec9949d285ede630cd6bdda1d54081c38b0cf6418f152a39073",
+    "outputs/research/results/eata_calibration.json": "3004d145264c28249a4ea7963e318d3e23a06ea1dffae19cc5ac7e7b95b3f8e6"
+  },
+  "calibration_sha256": {
+    "outputs/research/results/fisher_cifar100_resnet20.pt": "37d7bef923d64ebf235250487fc8391b45ed34682c4fd91db16fc164924d1712",
+    "outputs/research/results/fisher_cifar10_resnet20.pt": "b16751f0953b049d828724c67986e9e987f091e697dba16a0a10111b94285002",
+    "outputs/research/results/fisher_cifar10_resnet56.pt": "50edb9d558f51ae83d14f7fee163bcdd03fb7a9921e1b77199cfb99f912d5695"
+  },
+  "repositories": [
+    {
+      "url": "https://github.com/DequanWang/tent",
+      "commit": "e9e926a668d85244c66a6d5c006efbd2b82e83e8"
+    },
+    {
+      "url": "https://github.com/mr-eggplant/EATA",
+      "commit": "f739b3668cc7617e9b9f1979c1a358497a3472c3"
+    },
+    {
+      "url": "https://github.com/Gorilla-Lab-SCUT/TRIBE",
+      "commit": "3fbd52242d870553966d13ddadeec7a8316661c8"
+    }
+  ],
+  "scope": "All 1368 original main conditions, 9000 held-out identities per stream, same checkpoints/order, B=64 and tail40.",
+  "tent_adam": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "steps": 1,
+    "weight_decay": 0,
+    "source": "Authors cfgs/tent.yaml. Updates BN affine parameters; returns pre-update current-batch logits."
+  },
+  "tent_sgd": {
+    "optimizer": "SGD",
+    "lr": 0.005,
+    "momentum": 0.9,
+    "weight_decay": 0,
+    "nesterov": false,
+    "source": "EATA ICML2022 paper, sections 5/A.2: matched CIFAR optimizer control, specified before evaluation."
+  },
+  "eata": {
+    "optimizer": "SGD",
+    "lr": 0.005,
+    "momentum": 0.9,
+    "entropy_margin": ".4*ln(K)",
+    "diversity_margin": 0.4,
+    "fisher_alpha": 1.0,
+    "probability_ema_momentum": 0.1,
+    "fisher_images": 2000,
+    "fisher_batch_size": 64,
+    "fisher": "Authors mean squared batch pseudo-label gradients, no parameter updates. Stratified subset of the same clean training calibration pool as CCN; exact indices saved.",
+    "source": "CIFAR-10 settings from official ICML2022 paper sections 5/A.2, not ImageNet example defaults. CIFAR-100 transfers these settings without tuning, entropy scaled by class count.",
+    "empty_selection": "Skip optimizer/momentum updates and retain probability EMA as in native EATA."
+  },
+  "tribe": {
+    "scope": "Full published tri-network adaptation: shared teacher/student affine parameters, independent balanced moments, frozen source anchor, strong augmentation, supervised pseudo-label and anchor MSE losses.",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "steps": 1,
+    "eta": {
+      "cifar10": 0.01,
+      "cifar100": 0.05
+    },
+    "gamma": {
+      "cifar10": 0.0,
+      "cifar100": 0.1
+    },
+    "H0": {
+      "cifar10": 0.05,
+      "cifar100": 0.2
+    },
+    "lambda_anchor": 0.5,
+    "source": "Pinned official TRIBE adapter, custom_transforms and configs/adapter/TRIBE.yaml; dataset configuration LR .001.",
+    "augmentation": "Official tensor pipeline on raw [0,1] pixels. Checkpoint-specific normalization inside all three models; independent CPU RNG per stream, reset with stream seed.",
+    "gradient_semantics": "Official Python BalancedBN fallback; detach historical moments each call, retain gradient through current-step moment updates. Teacher/student parameters shared exactly as in released adapter.",
+    "empty_selection": "Preserve released native empty-mean behavior, including zero gradients and its Adam step."
+  },
+  "reset": "Reset all affine parameters, optimizer state, moments, probability history and augmentation RNG between streams; retain them through all batches within a stream.",
+  "em_controls": "Also evaluate the same ten-iteration smoothed EM output adjustment. These extra readouts do not feed back into adaptation.",
+  "comparison": "All native and EM readouts versus frozen CCN+EM, plus native readouts versus CCN without output adjustment. Report clean separately and iid/class_sorted separately. No tuning on held-out outcomes.",
+  "uncertainty": "Paired 10000-draw percentile bootstrap over 15 corruption types, retaining severities/order/seeds; conditional on saved predictions; no multiplicity correction.",
+  "limitations": [
+    "Follow-up designed after original results, not original preregistered method set.",
+    "Released/published settings transferred to custom pretrained checkpoints; no equal development hyperparameter sweep.",
+    "Different source and target information budgets: CCN uses 200 source images/class; EATA uses 2000 total; TENT/TRIBE use no source calibration images but retain target history.",
+    "Three order seeds do not constitute independent backbone training seeds.",
+    "Native independent-stream execution passes source-training exact-output/state checks; complete serial-stream replays remain required before final conclusions."
+  ],
+  "supersedes": {
+    "config": "gradient_baselines_config.json",
+    "sha256": "08cef3c988bf95406836d421811047a49a250b6d69e7a0c3ec6d5c8a4dc8a9e5",
+    "reason": "Optimized EATA/TRIBE failed whole-stream native equivalence; no v1 outcomes used for comparison or hyperparameter selection."
+  },
+  "execution": {
+    "algorithms": "Unmodified pinned authors adapters for all four methods; one independent adapter per stream.",
+    "concurrency": "Three independent CUDA streams and CPU workers; serialize native CPU augmentation RNG draws only.",
+    "determinism": "torch.use_deterministic_algorithms(True), CUBLAS_WORKSPACE_CONFIG=:4096:8; same for serial replays.",
+    "resource_policy": "One GPU evaluation or replay process at a time.",
+    "preflight": "Evaluate first 12 conditions, then require complete 9000-image native replays in both orders on C10/R20 before continuing.",
+    "replay_acceptance": "Unchanged: <=0.1% prediction disagreement and <=1e-4 mean absolute confidence difference for each readout."
+  }
+}

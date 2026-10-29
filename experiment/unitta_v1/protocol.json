@@ -1,0 +1,56 @@
+{
+  "study": "unitta_v1",
+  "method": "UniTTA (official UNITTA, BDN + COFA)",
+  "author_url": "https://github.com/LeapLabTHU/UniTTA",
+  "author_commit": "c41bce75f9e2c91872d19f7db58f66ff992edb95",
+  "publication": "2024 arXiv preprint; ICML 2025 PUT workshop poster, not main-track ICML",
+  "authorization": "User requested one more method from the previously discussed list, adapted and queued behind full LATTA/G-FRET campaigns, 2026-10-29.",
+  "dependency_fingerprint": "b41b0949535ac8ddcd72a095c078789c18feffc450114ba977a84a789a11cfbe",
+  "profiles": {
+    "cifar10_resnet20": {
+      "eta": 0.01,
+      "gamma": 0.0,
+      "layer": "network.layer2.0.bn1",
+      "classifier": "network.fc",
+      "prune": false,
+      "max_domains": 64
+    },
+    "cifar100_resnet20": {
+      "eta": 0.05,
+      "gamma": 0.1,
+      "layer": "network.layer2.0.bn1",
+      "classifier": "network.fc",
+      "prune": false,
+      "max_domains": 64
+    },
+    "tiny_resnet18": {
+      "eta": 0.5,
+      "gamma": 0.5,
+      "layer": "model.layer3.0.bn1",
+      "classifier": "model.fc",
+      "prune": true,
+      "max_domains": 32
+    },
+    "cifar10_vgg16_bn": {
+      "eta": 0.01,
+      "gamma": 0.0,
+      "layer": "network.features.15",
+      "classifier": "network.classifier.6",
+      "prune": false,
+      "max_domains": 64
+    }
+  },
+  "shared": {
+    "steps": 1,
+    "batch_size": 64,
+    "mode_domain_prediction": "single",
+    "filter": true,
+    "distance_metric": "w2"
+  },
+  "transfer": "CIFAR10/100 use author dataset settings. Tiny transfers ImageNet settings. ResNet20 domain layer is first BN of middle residual stage; Tiny uses author layer3.0.bn1; VGG uses first BN of third convolutional block (features.15). Preserve classifier hidden layers. These structural mappings are fixed before target inspection.",
+  "scope": "2200 accuracy jobs: 2148 main/clean, 16 intermediate correlation, 24 domain transitions, 12 prior transitions. Two isolated CIFAR timing cells. Same streams as saved CCN/NOTE and LATTA/G-FRET matrix.",
+  "reset": "Reconstruct complete author adapter per independent stream, resetting domain expansion, BDN and all three COFA previous features. Persist across batches and transition phases. Restore RNG for fresh-reset controls.",
+  "readout": "Unmodified official forward returns probabilities and predicted domain IDs. Save probabilities as scores, not raw logits. Preserve official secondary softmax and confidence filtering; no added output EM.",
+  "validation": "CPU device-placement shim only for author hardcoded CUDA count tensors. GPU uses unchanged author source. Source-only parity/arithmetic/fresh-state replay/finite mixed+homogeneous full+tail checks for every profile. Any invalid output or variance stops target dispatch; no silent skip, damping or tuning.",
+  "qualification": "Common-protocol transfer with shared source checkpoints, not reproduction of UniTTA published headline numbers or its Markov sampler. Original 2024 preprint/2025 workshop. CCN source calibration requirements differ. Native UniTTA BDN and COFA both included. All outcomes retained, including failures. No audio/full ImageNet/local GPU/source retraining."
+}

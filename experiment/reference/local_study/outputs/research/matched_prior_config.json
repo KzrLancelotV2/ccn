@@ -1,0 +1,81 @@
+{
+  "name": "matched_prior_frozen_v1",
+  "frozen_utc": "2026-10-23T22:33:43.688232+00:00",
+  "module": "matched_prior",
+  "factory": "make_predictor",
+  "methods": [
+    "hybrid_hard_none",
+    "hybrid_hard_fixed",
+    "hybrid_hard_refined",
+    "hybrid_em_none",
+    "hybrid_em_fixed",
+    "hybrid_em_refined",
+    "ccn_hard_none",
+    "ccn_hard_fixed",
+    "ccn_hard_refined",
+    "ccn_em_none",
+    "ccn_em_fixed",
+    "ccn_em_refined"
+  ],
+  "input_raw": false,
+  "stream_group_size": 6,
+  "original_config_sha256": "d4139d25aaef7ea13cc142a6c9f5b4aff14538f80ee2e325275b374d80a3173c",
+  "implementation_sha256": {
+    "outputs/research/core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+    "outputs/research/evaluate.py": "77a0ea8dbdddb52cf698f1a49102286a1595d64f6b6c8a25d4250d0103160c43",
+    "outputs/research/vendor/resnet.py": "678fdcd20676db051de54d0840c6e12dbb6a197361de4a597b23fcea4ee9443b",
+    "outputs/research/matched_prior.py": "77e58d77e00086c96ce7893bea8236d3ee4d89ce06431b2af1236e64a0362aa9",
+    "outputs/research/evaluate_followup.py": "31f8a6fffe6da376a5c492c0e3c2bcd2fd63c5efdc1c5166ff03a2b69334bd88"
+  },
+  "validation_sha256": {
+    "outputs/research/results/matched_prior_checks.json": "7df54cd4c12e252701cf73d4d47dbaa79daea1674e8f38ebcaa7cebc3fff1829"
+  },
+  "calibration_sha256": {
+    "outputs/research/results/prototypes_cifar100_resnet20.pt": "c0f1427f096f216c3f157ae06b092706b6c2ee0a675fa63c0c76d6f58f120d20",
+    "outputs/research/results/prototypes_cifar10_resnet20.pt": "e26bafa3abbf0c883c7006cc3b24c6738319c1ea015b6aa0da1157285d130610",
+    "outputs/research/results/prototypes_cifar10_resnet56.pt": "9b19d7a4cf93160107a3752f1a515fb39d4df323f83f776b7ae613dc1bbda996"
+  },
+  "scope": "All 1368 original main conditions; same held-out identities, order, checkpoints and B=64.",
+  "design": "Shared uniform-prior Hybrid-TTN warm-up. Cross Hybrid-TTN/CCN(alpha=.5) with hard-frequency/EM internal prior. Read out none/fixed-warmup-prior/refined-EM adjustment.",
+  "primary_contrast": [
+    "ccn_em_none",
+    "hybrid_em_none"
+  ],
+  "secondary_contrasts": [
+    [
+      "ccn_em_fixed",
+      "hybrid_em_fixed"
+    ],
+    [
+      "ccn_em_refined",
+      "hybrid_em_refined"
+    ],
+    [
+      "ccn_hard_none",
+      "hybrid_hard_none"
+    ],
+    [
+      "ccn_hard_refined",
+      "hybrid_hard_refined"
+    ],
+    [
+      "ccn_em_refined",
+      "ccn_em_none"
+    ],
+    [
+      "hybrid_em_refined",
+      "hybrid_em_none"
+    ],
+    [
+      "ccn_em_refined",
+      "ccn_hard_refined"
+    ],
+    [
+      "hybrid_em_refined",
+      "hybrid_hard_refined"
+    ]
+  ],
+  "uncertainty": "Paired 10000-draw percentile bootstrap over 15 corruption types; show all, iid and class_sorted separately; no multiplicity correction; conditional on observed predictions.",
+  "attribution": "Primary contrast changes only normalization given the identical actual estimated prior. Fixed-output contrast also holds the actual output prior fixed. Refined comparisons hold the output estimation procedure fixed, not its resulting prior.",
+  "disclosure": "Post-hoc follow-up after original evaluation. No CCN parameter changes. A null or negative primary contrast must be retained; full-pipeline performance does not itself establish a contribution from the normalization rule."
+}
