@@ -1,0 +1,9 @@
+{
+  "csv_sha256": "af794783de2ac9e99729b8e4a6f455911afd2dfe7179b94bd5564035efb3dbb7",
+  "source_completion_sha256": "5ed9d5411500c6bfc6c0d64af6d102a5839f71b26ed7d7c7855a6d38ead6c70f",
+  "audited_main_profiles": [
+    "cifar10_resnet20",
+    "cifar100_resnet20",
+    "tiny_resnet18"
+  ]
+}

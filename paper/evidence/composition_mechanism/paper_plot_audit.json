@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "plot_values.csv": "8be258291a7875c9dc3ecb50fa54b53d71f85aa6adbfdf3f8ee7b71c48bfb861",
+    "paired_contrasts.csv": "cc5f9d39e90023555362b59d1716a6fd8a4d246dfe441274d32f8261d9a2b14c",
+    "AUDIT.json": "595ace34db86a067896933d7f21c9fe02032133f82544aff5db7195f051ee40a",
+    "protocol.json": "4b41e25ec46213f640909273a909381f7957d62a92c1c8b34404d0bee857568c"
+  },
+  "scope": "Same values and intervals as the completed controlled diagnostic; paper-sized layout only.",
+  "new_inference": false,
+  "settings_per_metric": 30,
+  "figures": {
+    "clean_composition.pdf": "38c2b2e90518fbf28da83652561001a4660035c695ecae80cf41ec1b7e634d59",
+    "clean_composition.png": "5ef95e1307b62b86b2f636c1a3ca4e299d250d79a8f3956a99b40a99cec968a5",
+    "clean_composition.svg": "f9c5f145bb21980eba847388f55fab800710d72d475b4d997f46acee2c0937f3",
+    "compact_plot_values.csv": "26935ef5199352e859762d30333c10c261c7e8f8dbe177ede1dfcd8288353427",
+    "composition_compact.pdf": "bd95ec8adca8bcd377f91d2c4f4e2d509fa4445fab88f0ee3e5203840bcd6c87",
+    "composition_compact.png": "0f45ab063cacd6ef67c18bd9aaa3082b8941fd76035bfdb47660f6326abd615d",
+    "composition_compact.svg": "9bd399c0c07f3477a677800d38a9147dd4e4c0eec99069315ee0759693ab137e",
+    "corruption_attribution.pdf": "a4ec8144f400ffd21b1d6b1399f697c5e14df39fea456748c6f39be3dea63bcf",
+    "corruption_attribution.png": "55f29684221160b225d8a0a17020598b48ef087dbb178d9255bc9e9456c11948",
+    "corruption_attribution.svg": "799f43ef1702a79e4d3de10d827bac7a6a2e64400a58036f50548fdcb86744f9",
+    "provenance.json": "d4b56da078d218f3d0dee53162072d14e22e9550efdefabf8da817c3bb295fbf"
+  }
+}

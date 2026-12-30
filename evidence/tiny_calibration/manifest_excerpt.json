@@ -1,0 +1,10 @@
+{
+  "checkpoint_sha256": "8db227dd087eb619676f8a21cde0e589258bfa4d7175bed31d6b5c705832d05a",
+  "frozen_manifest_sha256": "d535534f0720aadb86c29e8697e27fa34439fa0243d6de8e790c0c8a29013be6",
+  "frozen_utc": "2026-10-25T15:36:46.983371+00:00",
+  "temperature": 0.66801926524421,
+  "source_artifacts": {
+    "temperature.json": "3c1ed72f0e68cf73874c9017e13a1170fb37575e7f84f439ae1d3e4fc73f9920",
+    "temperature.pt": "1573ae17a78411bf7fa2654a68761bcc3eec7dde6c9c1593458ac3a3da978266"
+  }
+}

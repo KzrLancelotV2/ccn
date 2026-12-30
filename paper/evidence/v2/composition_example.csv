@@ -1,0 +1,2 @@
+dataset,corruption,fold,direction,anchor,layer,channel,source,matched,clean,corrupted,source_sd,gain,rank,panel_size
+cifar100,elastic_transform,7019,1,77,bn1,1,-0.015155775,0.0124646336721893,0.0205681339807357,0.0206381968607089,0.3809901868702855,0.072496376980944,39600,79200

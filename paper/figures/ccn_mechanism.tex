@@ -1,0 +1,96 @@
+% Editable vector diagram, compiled as part of the existing manuscript.
+% Main method: ccn_native_paper_v1. No output EM / output temperature.
+% Source quantities are fixed; target moments are recomputed within each layer.
+\begingroup
+\definecolor{ccnInk}{HTML}{152B3C}
+\definecolor{ccnTeal}{HTML}{087E83}
+\definecolor{ccnPale}{HTML}{EAF5F4}
+\definecolor{ccnGray}{HTML}{F1F3F5}
+\definecolor{ccnEdge}{HTML}{A6B3BD}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  font=\fontsize{8}{9.5}\selectfont,
+  text=ccnInk,
+  box/.style={draw=ccnEdge,line width=.55pt,rounded corners=1.5pt,
+    fill=white,align=center,inner sep=4pt},
+  fixed/.style={box,fill=ccnGray},
+  proposed/.style={box,draw=ccnTeal,line width=.8pt,fill=ccnPale},
+  flow/.style={-{Stealth[length=1.8mm,width=1.25mm]},line width=.65pt,draw=ccnInk},
+  correction/.style={flow,draw=ccnTeal},
+  heading/.style={anchor=west,font=\fontsize{9.5}{11}\selectfont\bfseries},
+  label/.style={font=\fontsize{8}{9.5}\selectfont,fill=white,inner sep=1.5pt}
+]
+% A: prediction order. Images bypass the prior-estimation branch.
+\node[heading] at (0,2.50) {A\quad Batch-level inference};
+\node[fixed,text width=3.35cm] (temperature) at (8.05,1.40)
+  {\textbf{Source calibration}\\Disjoint calibration images\\Freeze $T$};
+\node[box,text width=1.9cm,minimum height=1.05cm] (batch) at (1.05,0)
+  {Unlabeled batch\\$\{x_i\}_{i=1}^{B}$};
+\node[box,text width=2.75cm,minimum height=1.05cm] (warmup) at (4.15,0)
+  {\textbf{Balanced BN}\\\textbf{preliminary predictor}\\Pre-update logits $u_i$};
+\node[box,text width=3.15cm,minimum height=1.05cm] (em) at (8.05,0)
+  {\textbf{Class proportions (EM)}\\$p_i=\operatorname{softmax}(u_i/T)$};
+\node[proposed,text width=2.65cm,minimum height=1.05cm] (network) at (11.95,0)
+  {\textbf{CCN network}\\See layer rule below};
+\node[box,text width=2.3cm,minimum height=1.05cm] (prediction) at (15.05,0)
+  {Final\\prediction\\{\fontsize{8}{9.5}\selectfont\mbox{$\widehat y_i=\arg\max_c z_{ic}$}}};
+\draw[flow] (batch) -- (warmup);
+\draw[flow] (warmup) -- (em);
+\draw[flow] (temperature) -- (em);
+\draw[flow] (em) -- node[label,above] {$\widehat\pi$} (network);
+\draw[flow] (network) -- node[label,above] {$z_i$} (prediction);
+\draw[flow] (batch.south) -- (1.05,-1.02) --
+  node[label,below,pos=.66] {same input images} (11.95,-1.02) -- (network.south);
+\node[align=left,anchor=west,text width=16cm,font=\fontsize{8}{9.5}\selectfont]
+  at (0,-1.70) {\textbf{After prediction:} a separate pass updates normalization memory using $\arg\max u_i$.\quad Three forwards; no backward pass.};
+
+% B: local moment rule. The prior is shared across layers, not re-estimated.
+\node[heading] at (0,-2.45) {B\quad Inside each CCN normalization layer};
+\begin{scope}[on background layer]
+\draw[draw=ccnEdge,line width=.5pt,rounded corners=2pt,fill=white]
+  (-.05,-2.85) rectangle (16.35,-9.50);
+\end{scope}
+\node[fixed,text width=2.45cm,minimum height=1.02cm] (moments) at (1.60,-4.10)
+  {Stored source class moments\\$\{m_c,q_c\}_{c=1}^{K}$};
+\node[proposed,text width=3.15cm,minimum height=1.25cm] (reference) at (5.60,-4.45)
+  {\textbf{Clean mixture}\\\textbf{reference}\\[2pt]
+   $m_{\widehat\pi}=\sum_c\widehat\pi_c m_c$\\[2pt]
+   $v_{\widehat\pi}=\sum_c\widehat\pi_c q_c-m_{\widehat\pi}^{2}$};
+\node[label] (prior) at (5.60,-3.03) {Estimated $\widehat\pi$ from A};
+\draw[correction] (prior) -- (reference);
+\draw[correction] (moments.east) -- (3.25,-4.10) |- (reference.west);
+\node[fixed,text width=3.25cm,minimum height=.72cm] (source) at (13.85,-3.55)
+  {Original source BN statistics\\$\mu^s,v^s$ (frozen)};
+
+\node[box,text width=2.45cm,minimum height=1.02cm] (feature) at (1.60,-6.50)
+  {Layer input $h$\\From prior layers};
+\node[box,text width=3.15cm,minimum height=1.02cm] (target) at (5.60,-6.50)
+  {\textbf{Batch moments}\\$\mu_t, v_t$\\Over batch and space};
+\node[proposed,text width=3.15cm,minimum height=1.65cm] (affine) at (9.75,-5.65)
+  {\textbf{Shift and scale}\\[3pt]
+   $\widehat a=\sqrt{v_t/v_{\widehat\pi}}$\\[3pt]
+   $\widehat b=\mu_t-\widehat a\,m_{\widehat\pi}$};
+\node[proposed,text width=3.45cm,minimum height=2.35cm] (transfer) at (13.85,-5.65)
+  {\textbf{Transfer to source BN}\\[3pt]
+   $\mu_{\rm corr}=\widehat a\,\mu^s+\widehat b$\\
+   $v_{\rm corr}=\widehat a^2 v^s$\\[5pt]
+   \textbf{Blend at $\alpha=0.5$}\\[2pt]
+   $\widetilde\mu=(1-\alpha)\mu^s+\alpha\mu_{\rm corr}$\\
+   $\widetilde v=(1-\alpha)v^s+\alpha v_{\rm corr}$};
+\draw[flow] (feature) -- (target);
+\draw[correction] (reference.east) -- (7.62,-4.45) -- (7.62,-5.20) -- (8.03,-5.20);
+\draw[correction] (target.east) -- (7.62,-6.50) -- (7.62,-6.10) -- (8.03,-6.10);
+\draw[correction] (affine) -- (transfer);
+\draw[correction] (source) -- (transfer);
+
+\node[proposed,text width=4.15cm,minimum height=1.18cm] (normalize) at (9.75,-8.65)
+  {\textbf{Normalize with frozen $\gamma,\beta$}\\[3pt]
+   $\displaystyle \gamma\,\frac{h-\widetilde\mu}{\sqrt{\widetilde v+\varepsilon_{\rm BN}}}+\beta$};
+\node[box,text width=2.75cm,minimum height=.90cm] (out) at (14.20,-8.65)
+  {Corrected output\\To the next layer};
+\draw[correction] (transfer.south) -- (13.85,-7.60) --
+  node[label,above,pos=.45] {$\widetilde\mu,\widetilde v$} (9.75,-7.60) -- (normalize.north);
+\draw[flow] (feature.south) -- (1.60,-8.65) -- node[label,above,pos=.50] {$h$} (normalize.west);
+\draw[correction] (normalize) -- (out);
+\end{tikzpicture}
+\endgroup

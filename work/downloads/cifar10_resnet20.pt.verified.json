@@ -1,0 +1,7 @@
+{
+  "url": "https://github.com/chenyaofo/pytorch-cifar-models/releases/download/resnet/cifar10_resnet20-4118986f.pt",
+  "algorithm": "sha256_prefix",
+  "digest": "4118986f0df73003d572b0e397f0ac7b3f60af1f31aff3d2da164536e36f6ec8",
+  "bytes": 1139055,
+  "verified_unix": 1792781406.6658802
+}

@@ -1,7 +1,7 @@
 """Download only selected missing vision datasets/models; never starts experiments."""
 import argparse,sys,json,importlib.util,pathlib,tarfile
 P=pathlib.Path(__file__).resolve().parent
-p=argparse.ArgumentParser();p.add_argument('--root',type=pathlib.Path,default=P/'experiment');p.add_argument('--datasets',nargs='+',choices=['cifar10','cifar100','tiny'],default=['cifar10']);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--root',type=pathlib.Path,default=P/'experiment');p.add_argument('--datasets',nargs='+',choices=['cifar10','cifar100'],default=['cifar10']);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
 r=a.root.resolve()
 snapshot=P/'server_source_and_results.tar.gz'
 if not (r/'scripts/prepare_assets.py').exists():
@@ -34,7 +34,7 @@ if 'tiny' in a.datasets and not a.dry_run:
  spec=importlib.util.spec_from_file_location('tiny_model',r/'scripts/prepare_tiny_model.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
  m.R=r;m.DEST=r/'checkpoints/ckpt-TinyImagenet200-ResNet18.pth';m.MANIFEST=r/'manifests/tiny_model.json';m.main()
 if not a.dry_run and (r/'portable_symlinks.json').exists():
- original='/liuyunfan/kasra/ccn-vision-audio'
+ original='/experiment'
  for rel,target in json.loads((r/'portable_symlinks.json').read_text()).items():
   link=r/rel
   dest=pathlib.Path(str(target).replace(original,str(r)))

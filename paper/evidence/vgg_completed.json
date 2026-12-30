@@ -1,0 +1,281 @@
+{
+  "complete": true,
+  "full_raw_audit": true,
+  "protocol": {
+    "authorization_date_client": "2026-10-26",
+    "candidate_gpus": [
+      0,
+      1,
+      3
+    ],
+    "method": "Frozen native CCN: Balanced BN warmup, source-calibrated internal EM10, total pseudocount1, alpha0.5, no output EM",
+    "backbone": {
+      "dataset": "cifar10",
+      "architecture": "vgg16_bn",
+      "checkpoint_url": "https://github.com/chenyaofo/pytorch-cifar-models/releases/download/vgg/cifar10_vgg16_bn-6ee7ea24.pt",
+      "checkpoint_sha256_prefix": "6ee7ea24",
+      "upstream_commit": "786c16252c0fc58ee9adac063f8337cc4a7a497a",
+      "corruptions": [
+        "gaussian_noise",
+        "shot_noise",
+        "impulse_noise",
+        "defocus_blur",
+        "glass_blur",
+        "motion_blur",
+        "zoom_blur",
+        "snow",
+        "frost",
+        "fog",
+        "brightness",
+        "contrast",
+        "elastic_transform",
+        "pixelate",
+        "jpeg_compression"
+      ],
+      "severity": 5,
+      "regimes": [
+        "shuffled",
+        "class_sorted"
+      ],
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "batch_size": 64,
+      "conditions": 90,
+      "new_readouts": [
+        "ccn",
+        "matched_prior_hybrid",
+        "source",
+        "balanced_bn",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "methods": [
+        "ccn",
+        "source",
+        "balanced_bn",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "saved_baselines": [],
+      "dispatch_bundles_per_stream": [
+        "ccn_bundle",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "moments": "200 source-training images/class, seed1701; eval-mode source moments. EATA Fisher uses a separately seed1701-shuffled order of the same source pool, correcting the identified class-concatenation issue in the historical MobileNet preparation.",
+      "warmup_dropout": "Always eval for frozen warmup; only Balanced BN modules enter update mode, matching standalone BalancedPre. Native gradient baseline dropout behavior follows the pinned implementation.",
+      "calibration": {
+        "seed": 241024,
+        "fit_per_class": 100,
+        "validation_per_class": 50,
+        "exclude_moment_ids": true,
+        "views": [
+          "clean",
+          "noise_0.05",
+          "blur_3"
+        ],
+        "regimes": [
+          "shuffled",
+          "class_sorted"
+        ],
+        "augmentation_pack_size": 512,
+        "temperature_bounds": [
+          0.25,
+          4.0
+        ],
+        "objective": "Fit source NLL only; validation diagnostics do not select temperature"
+      },
+      "limits": "One released checkpoint, source-only calibration, no target tuning or alpha selection. Chosen after inspecting MobileNet failure; exploratory architecture extension, not independent confirmation. Preserve and disclose historical MobileNet evidence. Stream seeds are not independent source-training seeds."
+    },
+    "excluded": [
+      "audio",
+      "full ImageNet",
+      "new alpha selection",
+      "all-baseline sweeps",
+      "local GPU experiments"
+    ],
+    "study": "vgg_backbone_v1",
+    "selection_reason": "Standard dense convolutional BN architecture without residual or depthwise blocks, from the same pinned model repository; selected before VGG corruption results.",
+    "prior_evidence": "MobileNet and all prior raw results remain intact. No new source training and no target-based backbone/hyperparameter search beyond this named additional architecture."
+  },
+  "fingerprint": "43a1f016cbf75b9740c77d5ac761b6927f400c2c6cbf79a01317f3885088475c",
+  "means": {
+    "shuffled": {
+      "ccn": {
+        "accuracy": 0.7974444444444445,
+        "balanced_accuracy": 0.7974444444444445
+      },
+      "matched_prior_hybrid": {
+        "accuracy": 0.7795185185185185,
+        "balanced_accuracy": 0.7795185185185185
+      },
+      "source": {
+        "accuracy": 0.5668000000000001,
+        "balanced_accuracy": 0.5668
+      },
+      "balanced_bn": {
+        "accuracy": 0.7815407407407408,
+        "balanced_accuracy": 0.7815407407407408
+      },
+      "tent": {
+        "accuracy": 0.7723135802469135,
+        "balanced_accuracy": 0.7723135802469135
+      },
+      "eata": {
+        "accuracy": 0.748851851851852,
+        "balanced_accuracy": 0.748851851851852
+      },
+      "tribe": {
+        "accuracy": 0.7891185185185184,
+        "balanced_accuracy": 0.7891185185185184
+      }
+    },
+    "class_sorted": {
+      "ccn": {
+        "accuracy": 0.7922197530864198,
+        "balanced_accuracy": 0.7922197530864198
+      },
+      "matched_prior_hybrid": {
+        "accuracy": 0.5687333333333333,
+        "balanced_accuracy": 0.5687333333333333
+      },
+      "source": {
+        "accuracy": 0.5668000000000001,
+        "balanced_accuracy": 0.5668
+      },
+      "balanced_bn": {
+        "accuracy": 0.6606641975308641,
+        "balanced_accuracy": 0.6606641975308641
+      },
+      "tent": {
+        "accuracy": 0.266079012345679,
+        "balanced_accuracy": 0.26607901234567904
+      },
+      "eata": {
+        "accuracy": 0.1934493827160494,
+        "balanced_accuracy": 0.1934493827160494
+      },
+      "tribe": {
+        "accuracy": 0.694274074074074,
+        "balanced_accuracy": 0.694274074074074
+      }
+    }
+  },
+  "paired_contrasts": {
+    "shuffled": {
+      "matched_prior_hybrid": {
+        "delta_pp": 1.792592592592592,
+        "ci95_pp": [
+          0.5923333333333337,
+          2.8150864197530847
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "source": {
+        "delta_pp": 23.064444444444444,
+        "ci95_pp": [
+          14.883734567901234,
+          31.981481481481477
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "balanced_bn": {
+        "delta_pp": 1.5903703703703693,
+        "ci95_pp": [
+          0.8891049382716047,
+          2.230870370370369
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "tent": {
+        "delta_pp": 2.513086419753086,
+        "ci95_pp": [
+          1.4604876543209873,
+          3.410135802469135
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "eata": {
+        "delta_pp": 4.859259259259258,
+        "ci95_pp": [
+          2.941185185185184,
+          6.568438271604938
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "tribe": {
+        "delta_pp": 0.8325925925925917,
+        "ci95_pp": [
+          -0.19830246913580377,
+          1.7116728395061713
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      }
+    },
+    "class_sorted": {
+      "matched_prior_hybrid": {
+        "delta_pp": 22.34864197530864,
+        "ci95_pp": [
+          19.82733950617284,
+          24.721006172839505
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "source": {
+        "delta_pp": 22.541975308641977,
+        "ci95_pp": [
+          14.287820987654321,
+          31.589234567901233
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "balanced_bn": {
+        "delta_pp": 13.155555555555555,
+        "ci95_pp": [
+          11.842469135802467,
+          14.3889012345679
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "tent": {
+        "delta_pp": 52.614074074074075,
+        "ci95_pp": [
+          49.16664197530864,
+          55.48459259259259
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "eata": {
+        "delta_pp": 59.877037037037034,
+        "ci95_pp": [
+          55.80657407407407,
+          63.3477037037037
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      },
+      "tribe": {
+        "delta_pp": 9.79456790123457,
+        "ci95_pp": [
+          5.84032098765432,
+          14.593956790123451
+        ],
+        "unit": "corruption families; order seeds averaged, one source checkpoint"
+      }
+    }
+  },
+  "counts": {
+    "streams": 90,
+    "dispatch_bundles": 360,
+    "method_streams": 540,
+    "matched_hybrid_controls": 90
+  },
+  "limitations": "One released checkpoint, source-only calibration, no target tuning or alpha selection. Chosen after inspecting MobileNet failure; exploratory architecture extension, not independent confirmation. Preserve and disclose historical MobileNet evidence. Stream seeds are not independent source-training seeds.",
+  "fisher_order_correction": "200 source-training images/class, seed1701; eval-mode source moments. EATA Fisher uses a separately seed1701-shuffled order of the same source pool, correcting the identified class-concatenation issue in the historical MobileNet preparation.",
+  "completed_utc": "2026-10-26T13:12:03.979772+00:00"
+}

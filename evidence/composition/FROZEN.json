@@ -1,0 +1,89 @@
+{
+  "protocol": {
+    "name": "composition_mechanism_20261111",
+    "datasets": [
+      "cifar10",
+      "cifar100"
+    ],
+    "architecture": "resnet20",
+    "batch_size": 64,
+    "alpha": 0.5,
+    "seeds": [
+      7411,
+      8522,
+      9633
+    ],
+    "anchor_selection_seed": 20261111,
+    "anchors_per_dataset": 10,
+    "composition_levels": [
+      "balanced",
+      "quarter",
+      "half",
+      "three_quarters",
+      "pure"
+    ],
+    "anchor_counts": [
+      null,
+      16,
+      32,
+      48,
+      64
+    ],
+    "severity": 5,
+    "corruptions": [
+      "gaussian_noise",
+      "shot_noise",
+      "impulse_noise",
+      "defocus_blur",
+      "glass_blur",
+      "motion_blur",
+      "zoom_blur",
+      "snow",
+      "frost",
+      "fog",
+      "brightness",
+      "contrast",
+      "elastic_transform",
+      "pixelate",
+      "jpeg_compression"
+    ],
+    "layers": [
+      "bn1",
+      "layer2.1.bn1",
+      "layer3.2.bn2"
+    ],
+    "history_images": 1280,
+    "history": "For each dataset/domain/seed, warmup receives a shared stratified shuffled prefix of 1280 held-out images. Prefix identities are disjoint from probe identities. Freeze this memory for all 50 probe batches; probes do not update memory. Reset between domains/seeds. This is a controlled single-batch diagnostic, not a benchmark stream.",
+    "sampling": "Use existing 9000-image evaluation cohort. Ten anchor classes per dataset selected before scoring, all CIFAR10 classes and a seeded sample for CIFAR100. Three identity seeds. After the prefix, randomly order each class pool. Probe batches have 64 unique identities. Balance residual counts over other classes; nested class pools reused across composition levels. Identical identities and prefixes under clean and each corruption.",
+    "extractor": "Fixed pretrained source-BN network, no upstream CCN corrections. Collect pre-BN per-image spatial first and second moments, pool into batch moments. Same feature coordinates for clean/corrupted and all methods.",
+    "branches": [
+      "source_bn",
+      "uniform_reference",
+      "ccn_estimated",
+      "ccn_true_prior"
+    ],
+    "branch_definitions": "Source_bn: compare target against original running moments. Uniform_reference: compare against uniform mixture of stored class moments, controlling re-estimation of source moments. CCN_estimated: current calibrated Balanced BN + EM10 smoothed prior. CCN_true_prior: empirical probe proportions, diagnostic labels only.",
+    "paired_reference": "Compare corrupted moments against the measured clean moments of exactly the same probe images. Its affine parameters are a paired-moment diagnostic, not proof of a pointwise or class-independent affine corruption.",
+    "metrics": "Clean false update: normalized Wasserstein-2 moment distance between alpha=0.5 effective BN moments and source moments. Corrupted error: normalized moment distance between fully transferred source moments and transfer inferred from paired clean moments; also alpha=0.5 version. Divide squared distances by sum(source variance), then sqrt. Also save RMS scale and offset errors, prior L1, clean-reference error. Fixed-corruption error (not raw variation across mixtures) is primary, since real corruptions may genuinely affect classes differently.",
+    "uncertainty": "Clean curves: 20000 paired bootstrap samples over 10 anchor-class means, averaging identity seeds. Corrupted curves: 20000 paired bootstrap samples over 15 corruption-family means, averaging anchor classes and seeds. Seed 20261111. Conditional on these source checkpoints; no model-training uncertainty.",
+    "negative_results": "Report all layers, compositions, families and branches. No method, alpha, temperature, layer, anchor or corruption selected after observing these results.",
+    "reuse": "Reuse checkpoints, source class-moment files, source temperatures, author Balanced BN and EM implementation, all existing clean/corrupted pixels. Earlier mechanism study saved only aggregate errors and one fixed 48/16 composition, so cannot supply this sweep. No source training, recalibration, benchmark reruns or new downloads."
+  },
+  "files": {
+    "composition_mechanism_20261111/run.py": "71fa1ae8c9aff9921d485ea6a1f3b2a5795ebd107cac12e80c34610ddc19766f",
+    "composition_mechanism_20261111/protocol.json": "4b41e25ec46213f640909273a909381f7957d62a92c1c8b34404d0bee857568c",
+    "reference/ccn_final_output_v1/outputs/research/core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+    "reference/ccn_final_output_v1/outputs/research/balanced_warmup.py": "66dfeee8c64808c3d0c232f499143687fef4e592b608309dfc3d836640fbb18e",
+    "scripts/run_ccn_adopted.py": "3976b6dd2734baf0a3a68ccc26f05ca4f96faaf968bec6699de0bb4aa0d86b0f",
+    "reference/ccn_final_output_v1/config.json": "6a5e4b59b5c35932c4e6afdeb6a11952878a920044693db65e774c58d51858da",
+    "reference/ccn_final_output_v1/package_manifest.json": "a0b7956fc76f2187ed6c8b17767ee5b34d4e596127b1d63ce1c6afb26505604e",
+    "reference/ccn_final_output_v1/work/third_party/TRIBE/core/utils/balanced_bn_pyv.py": "aa1edcfb974e2fce88e65fdb2d07b8c66f3ce0692b350e9d9ac45fbad28ced71",
+    "reference/ccn_final_output_v1/work/third_party/TRIBE/core/utils/bn_layers.py": "22360187da4804ae21d550edfbd2e643b1c54c6ca96fa63e47c6ffda4494c145",
+    "reference/ccn_final_output_v1/work/third_party/unmixtns/tta_experiments/unmixtns.py": "f4d91225076d63690a795308a5f199ad8bf27d835d8e7ee1042eeb945c62836c",
+    "reference/ccn_final_output_v1/work/downloads/cifar10_resnet20.pt": "4118986f0df73003d572b0e397f0ac7b3f60af1f31aff3d2da164536e36f6ec8",
+    "reference/ccn_final_output_v1/outputs/research/results/prototypes_cifar10_resnet20.pt": "e26bafa3abbf0c883c7006cc3b24c6738319c1ea015b6aa0da1157285d130610",
+    "reference/ccn_final_output_v1/work/downloads/cifar100_resnet20.pt": "23dac2f1bc53fd65b9fd0bd30a46f91ab39fa16505430cc7999662237598209d",
+    "reference/ccn_final_output_v1/outputs/research/results/prototypes_cifar100_resnet20.pt": "c0f1427f096f216c3f157ae06b092706b6c2ee0a675fa63c0c76d6f58f120d20"
+  },
+  "adopted_identity": "ff8d28a0e59147c1149d651130b7e313d75adc4ac7e51be8181b9f26b6865cf7"
+}

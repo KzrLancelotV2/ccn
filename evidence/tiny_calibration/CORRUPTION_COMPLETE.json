@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "scope": "corruptions_only",
+  "conditions": 6750,
+  "completed_utc": "2026-10-26T02:57:32.804820+00:00",
+  "fingerprint": "d535534f0720aadb86c29e8697e27fa34439fa0243d6de8e790c0c8a29013be6",
+  "aggregate_sha256": "e83c89933128267b3b853304bb7278314dfc49d5ea40a22402ae7fbb7e029aa8"
+}

@@ -1,0 +1,1877 @@
+{
+  "complete": false,
+  "fingerprint": "a331347ede6ed854aeb624b8714358dabd507abbfe27ee7ccc7a3eee8b23e5b8",
+  "audited_bundles": 256,
+  "accuracy_variant_rows": 1152,
+  "reused_variant_rows": 72,
+  "groups": [
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.25",
+      "accuracy": 71.16666666666667,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.75",
+      "accuracy": 68.9888888888889,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_1",
+      "accuracy": 67.87222222222222,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 70.18333333333334,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 55.81388888888888,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 50.95833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 49.39722222222222,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.25",
+      "accuracy": 73.91388888888889,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.75",
+      "accuracy": 75.64444444444445,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_1",
+      "accuracy": 75.39166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 75.73055555555555,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 72.26944444444445,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 50.95833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 70.39444444444443,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.25",
+      "accuracy": 47.525,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.75",
+      "accuracy": 52.71111111111111,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_1",
+      "accuracy": 53.130555555555546,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 51.41388888888889,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 26.708333333333336,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 25.474999999999998,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 36.12222222222222,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.25",
+      "accuracy": 41.54166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_0.75",
+      "accuracy": 43.022222222222226,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "alpha_1",
+      "accuracy": 43.05277777777778,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 43.138888888888886,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 37.44166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 25.474999999999998,
+      "streams": 4
+    },
+    {
+      "phase": "alpha",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 38.59166666666666,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 64.35833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 55.44444444444444,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 47.18055555555556,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 73.43055555555556,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 56.327777777777776,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 51.99722222222223,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 75.28888888888889,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 71.45833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 70.40277777777779,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 75.6222222222222,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 72.23611111111113,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 70.27222222222223,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 44.1,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 24.31666666666667,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 32.22222222222222,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 51.21111111111111,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 28.838888888888885,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 37.541666666666664,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 42.81111111111111,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 36.09166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 16,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 38.71388888888889,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 43.31111111111111,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 37.63333333333333,
+      "streams": 4
+    },
+    {
+      "phase": "batch",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 128,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 38.763888888888886,
+      "streams": 4
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "hybrid_warmup",
+      "accuracy": 91.91851851851852,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "mean_prior",
+      "accuracy": 79.43333333333334,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "no_calibration",
+      "accuracy": 87.38148148148147,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_ccn",
+      "accuracy": 89.71111111111111,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_hybrid",
+      "accuracy": 82.27407407407408,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_source",
+      "accuracy": 92.55555555555556,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_warmup",
+      "accuracy": 74.65555555555555,
+      "streams": 1
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "simple_mix",
+      "accuracy": 35.89259259259259,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "uniform_prior",
+      "accuracy": 36.7074074074074,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "hybrid_warmup",
+      "accuracy": 75.08839506172839,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "mean_prior",
+      "accuracy": 55.977037037037036,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "no_calibration",
+      "accuracy": 66.43308641975308,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 70.32987654320986,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 56.36543209876543,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 50.14814814814815,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 49.63555555555556,
+      "streams": 15
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "simple_mix",
+      "accuracy": 27.36271604938272,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "uniform_prior",
+      "accuracy": 27.922469135802462,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "hybrid_warmup",
+      "accuracy": 92.37407407407407,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "mean_prior",
+      "accuracy": 92.31851851851852,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "no_calibration",
+      "accuracy": 92.35185185185185,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_ccn",
+      "accuracy": 92.34074074074074,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_hybrid",
+      "accuracy": 91.06296296296296,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_source",
+      "accuracy": 92.55555555555556,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_warmup",
+      "accuracy": 88.72222222222223,
+      "streams": 1
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "simple_mix",
+      "accuracy": 90.47777777777777,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "uniform_prior",
+      "accuracy": 91.92222222222223,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "hybrid_warmup",
+      "accuracy": 74.84345679012347,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "mean_prior",
+      "accuracy": 75.71456790123456,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "no_calibration",
+      "accuracy": 75.46370370370371,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 75.36938271604939,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 72.23012345679012,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 50.14814814814815,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 70.26296296296297,
+      "streams": 15
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "simple_mix",
+      "accuracy": 73.63185185185185,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "uniform_prior",
+      "accuracy": 75.51827160493825,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "hybrid_warmup",
+      "accuracy": 61.43333333333333,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "mean_prior",
+      "accuracy": 51.71111111111111,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "no_calibration",
+      "accuracy": 68.23333333333332,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_ccn",
+      "accuracy": 70.0037037037037,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_hybrid",
+      "accuracy": 51.77407407407407,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_source",
+      "accuracy": 68.83333333333333,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_warmup",
+      "accuracy": 60.144444444444446,
+      "streams": 1
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "simple_mix",
+      "accuracy": 14.233333333333334,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "uniform_prior",
+      "accuracy": 14.618518518518517,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "hybrid_warmup",
+      "accuracy": 35.253580246913586,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "mean_prior",
+      "accuracy": 30.65827160493827,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "no_calibration",
+      "accuracy": 49.13876543209877,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 51.90814814814815,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 27.320740740740746,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 25.805925925925926,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 37.32518518518518,
+      "streams": 15
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "simple_mix",
+      "accuracy": 9.506172839506172,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "uniform_prior",
+      "accuracy": 9.739753086419755,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "hybrid_warmup",
+      "accuracy": 68.12222222222223,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "mean_prior",
+      "accuracy": 68.25925925925925,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "no_calibration",
+      "accuracy": 68.12222222222223,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_ccn",
+      "accuracy": 68.15555555555555,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_hybrid",
+      "accuracy": 63.84814814814814,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_source",
+      "accuracy": 68.83333333333333,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "reference_warmup",
+      "accuracy": 62.67777777777778,
+      "streams": 1
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "simple_mix",
+      "accuracy": 64.65555555555555,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "clean",
+      "variant": "uniform_prior",
+      "accuracy": 67.64444444444445,
+      "streams": 3
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "hybrid_warmup",
+      "accuracy": 43.30493827160494,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "mean_prior",
+      "accuracy": 45.05333333333333,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "no_calibration",
+      "accuracy": 44.90172839506173,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_ccn",
+      "accuracy": 44.818271604938275,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_hybrid",
+      "accuracy": 38.70074074074075,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_source",
+      "accuracy": 25.805925925925926,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "reference_warmup",
+      "accuracy": 40.028148148148155,
+      "streams": 15
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "simple_mix",
+      "accuracy": 43.25555555555555,
+      "streams": 45
+    },
+    {
+      "phase": "core",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "uniform_prior",
+      "accuracy": 44.728148148148136,
+      "streams": 45
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 79.99166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 62.21666666666666,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 67.71944444444445,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 76.81944444444444,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 69.9,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar10",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 69.6,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 45.05833333333334,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 35.230555555555554,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_0.1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 38.080555555555556,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 43.522222222222226,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 37.080555555555556,
+      "streams": 4
+    },
+    {
+      "phase": "correlation",
+      "dataset": "cifar100",
+      "regime": "dirichlet_1",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 38.41944444444444,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 70.18333333333334,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 55.81388888888888,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "source",
+      "accuracy": 50.95833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 49.39722222222222,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 75.73055555555555,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 72.26944444444445,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "source",
+      "accuracy": 50.95833333333333,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 70.39444444444443,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 51.41388888888889,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 26.708333333333336,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "source",
+      "accuracy": 25.474999999999998,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 36.12222222222222,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "ccn",
+      "accuracy": 43.138888888888886,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "matched_hybrid",
+      "accuracy": 37.44166666666667,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "source",
+      "accuracy": 25.474999999999998,
+      "streams": 4
+    },
+    {
+      "phase": "sensitivity_reference",
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batch_size": 64,
+      "domain": "corruptions",
+      "variant": "warmup_only",
+      "accuracy": 38.59166666666666,
+      "streams": 4
+    }
+  ],
+  "core_contrasts": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "no_calibration",
+      "difference_pp": 0.09432098765432015,
+      "interval95": [
+        0.05160493827160402,
+        0.14172839506172702
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "mean_prior",
+      "difference_pp": 0.3451851851851837,
+      "interval95": [
+        0.2288888888888878,
+        0.46914197530864055
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "uniform_prior",
+      "difference_pp": 0.14888888888888804,
+      "interval95": [
+        -0.08469753086419897,
+        0.3955617283950605
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "hybrid_warmup",
+      "difference_pp": -0.5259259259259275,
+      "interval95": [
+        -1.3388148148148165,
+        -0.010111111111112703
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "simple_mix",
+      "difference_pp": -1.7375308641975329,
+      "interval95": [
+        -2.3765987654321004,
+        -1.1508580246913604
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "no_calibration",
+      "difference_pp": -3.8967901234567903,
+      "interval95": [
+        -4.1318580246913585,
+        -3.6540679012345665
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "mean_prior",
+      "difference_pp": -14.35283950617284,
+      "interval95": [
+        -14.997074074074074,
+        -13.735790123456791
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "uniform_prior",
+      "difference_pp": -42.407407407407405,
+      "interval95": [
+        -46.39534567901234,
+        -38.188351851851856
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "hybrid_warmup",
+      "difference_pp": 4.7585185185185175,
+      "interval95": [
+        2.1634320987654307,
+        6.818067901234565
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "simple_mix",
+      "difference_pp": -42.96716049382716,
+      "interval95": [
+        -46.81832716049384,
+        -38.86608641975309
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "no_calibration",
+      "difference_pp": 0.08345679012345664,
+      "interval95": [
+        0.04864197530864156,
+        0.11925925925925891
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "mean_prior",
+      "difference_pp": 0.235061728395062,
+      "interval95": [
+        0.12172222222222197,
+        0.36197530864197563
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "uniform_prior",
+      "difference_pp": -0.09012345679012368,
+      "interval95": [
+        -0.3160617283950621,
+        0.1590246913580253
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "hybrid_warmup",
+      "difference_pp": -1.5133333333333339,
+      "interval95": [
+        -2.351604938271605,
+        -0.8614753086419762
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "simple_mix",
+      "difference_pp": -1.5627160493827164,
+      "interval95": [
+        -1.986432098765432,
+        -1.1757962962962967
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "no_calibration",
+      "difference_pp": -2.7693827160493822,
+      "interval95": [
+        -2.927907407407408,
+        -2.5992592592592585
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "mean_prior",
+      "difference_pp": -21.24987654320988,
+      "interval95": [
+        -22.156296296296293,
+        -20.368641975308645
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "uniform_prior",
+      "difference_pp": -42.16839506172839,
+      "interval95": [
+        -46.0114938271605,
+        -38.190314814814805
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "hybrid_warmup",
+      "difference_pp": -16.654567901234564,
+      "interval95": [
+        -18.529703703703706,
+        -14.85724074074074
+      ],
+      "corruptions": 15,
+      "streams": 45
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "simple_mix",
+      "difference_pp": -42.40197530864198,
+      "interval95": [
+        -46.20923456790124,
+        -38.46007407407407
+      ],
+      "corruptions": 15,
+      "streams": 45
+    }
+  ],
+  "timing": [],
+  "source_artifacts": [
+    {
+      "dataset": "cifar10",
+      "moment_file": "/experiment/reference/ccn_final_output_v1/outputs/research/results/prototypes_cifar10_resnet20.pt",
+      "moment_bytes": 82469,
+      "sha256": "e26bafa3abbf0c883c7006cc3b24c6738319c1ea015b6aa0da1157285d130610",
+      "historical_preparation_time": "Not measured here; reused, do not infer from inference timing"
+    },
+    {
+      "dataset": "cifar100",
+      "moment_file": "/experiment/reference/ccn_final_output_v1/outputs/research/results/prototypes_cifar100_resnet20.pt",
+      "moment_bytes": 700949,
+      "sha256": "c0f1427f096f216c3f157ae06b092706b6c2ee0a675fa63c0c76d6f58f120d20",
+      "historical_preparation_time": "Not measured here; reused, do not infer from inference timing"
+    }
+  ],
+  "reused_benchmark": {
+    "path": "/experiment/results/vision_v1/CIFAR_BASELINES_aggregate.json",
+    "sha256": "9c085bcbbc131580d08c9c8e27919b589dda0cd8f1e5e589d191f1dd311c8d88",
+    "note": "Previously completed audited benchmark; CCN readout is ablations/no_output_em, not historical primary."
+  },
+  "missing": [],
+  "missing_timing": [
+    {
+      "dataset": "cifar10",
+      "method": "ccn"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "source"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "batch_bn"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "ttn"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "hybrid_ttn"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "balanced_bn"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "unmix_tns"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "tent"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "eata"
+    },
+    {
+      "dataset": "cifar10",
+      "method": "tribe"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "ccn"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "source"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "batch_bn"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "ttn"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "hybrid_ttn"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "balanced_bn"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "unmix_tns"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "tent"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "eata"
+    },
+    {
+      "dataset": "cifar100",
+      "method": "tribe"
+    }
+  ],
+  "audited_utc": "2026-10-25T18:37:04.341858+00:00"
+}

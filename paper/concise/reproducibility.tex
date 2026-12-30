@@ -1,0 +1,59 @@
+\section{Reproducibility Details}
+\label{app:reproducibility}
+
+\subsection{Data, checkpoints and source preparation}
+For CIFAR, we use the released ResNet-20 and VGG16-BN checkpoints~\citep{chenCifarModels}. For Tiny ImageNet-C (Fixed)~\citep{laurent2023tiny}, we use the plain ResNet-18 classifier from the Neural-Backed Decision Trees release 0.0.1, with tree inference disabled. We evaluate clean Tiny ImageNet separately on its official validation set because we could not establish image-by-image correspondence with the corruption archive. The original classifier and our implementation both achieved 63.98\% clean validation accuracy (64.13\% in the release metadata).
+
+For each CIFAR dataset, a class-stratified split reserved 1,000 test images for initial development and 9,000 for evaluation. Later development used the evaluation results. The source data used to estimate class moments, fit the temperature and check calibration are disjoint across these three roles, although the backbone may have seen them during training. To fit the temperature, we minimize negative log-likelihood over $T\in[0.25,4]$ using clean, Gaussian-noise ($\sigma=0.05$) and $3\times3$ average-blur views, resetting the preliminary predictor before each shuffled or class-sorted stream. All fitted quantities are fixed before target evaluation. The correction includes every batch normalization (BN) layer, including those in projection shortcuts. The ancillary file \path{implementation_details.md} gives checkpoint identifiers, preprocessing, fitted temperatures and implementation settings.
+
+\subsection{Streams and aggregation}
+Shuffled and class-sorted streams contain the same image identities. For the class-sorted stream we independently shuffle the order of classes and the images within each class. To construct the moderately imbalanced stream, we randomly assign each of the $K$ classes a distinct rank $r_c\in\{0,\ldots,K-1\}$ and retain
+\begin{equation}
+ n_c=\left\lfloor n_0\,5^{-r_c/(K-1)}\right\rfloor
+\end{equation}
+images from class $c$, where $n_0$ is the smallest available class count. We then shuffle the retained images. This changes both class frequencies and stream length. On Tiny ImageNet-C the imbalanced stream contains 4,879 images, compared with 10,000 in each of the other two streams. All methods reset before each corruption, severity, ordering and seed combination and carry state across class boundaries. Target labels, corruption types and transition boundaries are unavailable to the predictor.
+
+For the main benchmark we average top-1 accuracy over five severities and three ordering seeds within each corruption type, then weight the 15 corruption types equally. A paired 95\% interval uses the 2.5th and 97.5th percentiles of bootstrap draws over the 15 corruption-type differences. The intervals condition on the source checkpoints and have no adjustment for multiple comparisons. The component ablations use only severity five (45 streams per cell).
+
+\subsection{Baseline implementations and source preparation}
+\label{app:ports}
+Source uses the checkpoint's running BN statistics. Batch BN uses the current batch's moments. We independently implemented TTN, Hybrid-TTN and DART. For TENT, EATA, TRIBE, Balanced BN, UnMix-TNS, NOTE, TENT+LATTA and UniTTA, the ancillary implementation notes identify the author code used. TENT, EATA, TRIBE and Balanced BN return predictions from before the current batch's update.
+
+TTN fits interpolation weights in 30 source-training epochs after estimating its weight prior on 1,024 source images. Standalone Hybrid-TTN estimates class proportions by counting preliminary hard predictions. The \emph{matched-prior Hybrid-TTN} control instead receives CCN's calibrated Balanced BN predictions and the same batch class proportions from expectation--maximization (EM). It shares CCN's preliminary-predictor memory updates and retains Hybrid-TTN's channel-selection and normalization rule.
+
+\paragraph{NOTE.}
+\label{app:note}
+We install the authors' instance-aware BN before source training and train each architecture once for 200 epochs. At test time NOTE uses the authors' prediction-balanced reservoir of 64 images and predicts before updating~\citep{gong2022note}.
+
+\paragraph{TENT+LATTA.}
+We use the authors' logit-adjusted TENT predictions before each parameter update~\citep{weerasinghe2026latta}, with fixed settings across checkpoints. Our evaluation scores the incoming stream. The authors adapt on a subset of classes and periodically evaluate all classes. In a separate four-corruption CIFAR-100-C check using their ResNeXt checkpoint and batch size 200, logit adjustment improved on TENT. This check covers four of the 15 published corruption types.
+
+\paragraph{UniTTA and DART.}
+\label{app:unitta-dart}
+UniTTA retains the authors' Balanced Domain Normalization (BDN), Correlated Feature Adaptation and confidence filter~\citep{du2024unitta}. We evaluate on the common streams above. For a BDN update that produces an invalid variance, we retry with group momentum capped at the reciprocal of the group count. If the variance is still invalid, the layer retains its previous statistics.
+
+For DART~\citep{jang2025dart}, the backbone weights are fixed, BN uses current-batch statistics and dropout is disabled. We train the prediction refiner on imbalanced source batches, with independently permuted source images for regularization. The sampler check was informed by CIFAR-10 evaluation results. The refiner uses no target training data. Both UniTTA and DART retain their own prediction rules and transfer the settings in the ancillary implementation notes to Tiny ImageNet-C and VGG16-BN without target tuning.
+
+\paragraph{EATA on Tiny ImageNet-C.}
+\label{app:eata-qualification}
+Estimating Fisher information with 2,000 shuffled source images rather than grouping the images by class changed accuracy by less than 0.08 percentage points. EATA's transferred hyperparameters remain unvalidated on Tiny ImageNet-C, and we exclude these cells from claims about outperforming other methods.
+
+\subsection{Paired feature alignment and timing}
+\label{app:diagnostics}
+For Gaussian noise, defocus blur, fog and JPEG compression at severity five, we sample six fixed batches from each shuffled and class-sorted CIFAR stream (ordering seed 101). Across the two datasets this gives 96 batches. At the first, middle and last BN layers we compare the same image identities in three conditions: clean with source BN, corrupted with source BN, and corrupted with CCN. Let $\mu_j^0,\sigma_j^0$ be the clean post-BN mean and standard deviation of channel $j$, and $\mu_j,\sigma_j$ the corresponding values on corrupted images. We measure alignment by
+\[
+D_{\rm align}=\sqrt{\frac{\sum_j[(\mu_j-\mu_j^0)^2+(\sigma_j-\sigma_j^0)^2]}{\max(\sum_j(\sigma_j^0)^2,10^{-12})}}.
+\]
+To measure class separation, we spatially average each image's features and divide the between-class sum of squared distances by the within-class sum. This ratio is defined only for batches containing multiple classes: all 24 shuffled batches per dataset, four of 24 class-sorted CIFAR-10 batches, and 20 of 24 class-sorted CIFAR-100 batches.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.84\textwidth]{figures/review_additions/feature_alignment_and_separation.pdf}
+\caption{\textbf{Moment alignment and class separation.} Across the three BN layers, the upper panels show distance to clean post-BN moments (lower is closer). The lower panels show between-class relative to within-class scatter (higher indicates greater separation). Counts above the lower panels give the number of multiclass batches out of the 24 measured per dataset and ordering.}
+\label{fig:features}\end{figure*}
+
+CCN reduces the distance to clean moments in 93 of 96 final-layer batches (Figure~\ref{fig:features}). On shuffled CIFAR-100-C, however, final-layer class separation is almost unchanged: 4.92 with CCN and 4.91 with source BN, compared with 6.54 on clean images.
+
+\paragraph{Inference timing.}
+We time repeated batches of 64 GPU-resident images under severity-five Gaussian noise, with ordering seed 101. Each trial begins with fresh state and ten warmup batches, then cycles through 8,960 images for 20 seconds, carrying state across batches. The final 40 images are omitted for timing only. We report median milliseconds per image and maximum allocated memory across three trials. Timings include input normalization, method updates, class prediction and GPU synchronization. Data loading, initialization and source preparation are excluded. Table~\ref{tab:cost} in the main paper uses an isolated A100. Table~\ref{tab:recent-cost} uses an isolated NVIDIA L40 with the same timing protocol. Comparisons of speed are meaningful within each GPU.
+
+\input{concise/recent_cost}

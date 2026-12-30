@@ -1,0 +1,1029 @@
+{
+  "complete": true,
+  "full_raw_audit": true,
+  "protocol": {
+    "study": "paper_followup_v1",
+    "authorization_date_client": "2026-10-26",
+    "dependency": "Audited completion of tiny_v1 corruption-only campaign, followed by release of its GPU workers",
+    "candidate_gpus": [
+      0,
+      1,
+      3
+    ],
+    "method": "Frozen native CCN: Balanced BN warmup, source-calibrated internal EM10, total pseudocount1, alpha0.5, no output EM",
+    "clean_tiny": {
+      "cohort": "Official labeled validation set, 10000 images; independent clean cohort, NOT paired with Tiny-C test images",
+      "regimes": [
+        "shuffled",
+        "class_sorted",
+        "moderate"
+      ],
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "batch_size": 64,
+      "methods": [
+        "ccn",
+        "source",
+        "batch_bn",
+        "hybrid_ttn",
+        "balanced_bn",
+        "unmix_tns",
+        "tent",
+        "eata",
+        "tribe",
+        "ttn"
+      ],
+      "reuse_source": "Existing audited released_checkpoint_parity predictions; validate image filenames, labels, checkpoint and decoder provenance",
+      "old_clean_results": "Remain quarantined; never overwrite or report as valid",
+      "conditions": 90
+    },
+    "mechanism": {
+      "datasets": [
+        "cifar10",
+        "cifar100"
+      ],
+      "architecture": "resnet20",
+      "prior_analysis": "Reuse all 180 severity-five core corruption streams; per-batch TV error, absent-class mass, CCN-minus-shared-prior-Hybrid accuracy, stratified by dataset and order. Descriptive association only.",
+      "feature_corruptions": [
+        "gaussian_noise",
+        "defocus_blur",
+        "fog",
+        "jpeg_compression"
+      ],
+      "regimes": [
+        "shuffled",
+        "class_sorted"
+      ],
+      "seed": 101,
+      "severity": 5,
+      "batch_indices": [
+        0,
+        1,
+        35,
+        70,
+        105,
+        139
+      ],
+      "layers": "First, middle and last BN in network order; all channels, fixed before feature results",
+      "branches": [
+        "clean_source",
+        "corrupted_source",
+        "ccn"
+      ],
+      "metrics": [
+        "standardized mean/std distance to identity-matched clean source features",
+        "between/within-class scatter of spatially pooled features when at least two classes are present",
+        "accuracy",
+        "prior TV"
+      ],
+      "parity": "Require exact CCN predictions against saved results; alpha-zero/source numerical parity",
+      "limitations": "Post-hoc CIFAR diagnostic; fixed subset; feature alignment and correlation do not prove causality"
+    },
+    "backbone": {
+      "dataset": "cifar10",
+      "architecture": "mobilenetv2_x1_0",
+      "checkpoint_url": "https://github.com/chenyaofo/pytorch-cifar-models/releases/download/mobilenetv2/cifar10_mobilenetv2_x1_0-fe6a5b48.pt",
+      "checkpoint_sha256_prefix": "fe6a5b48",
+      "upstream_commit": "786c16252c0fc58ee9adac063f8337cc4a7a497a",
+      "corruptions": [
+        "gaussian_noise",
+        "shot_noise",
+        "impulse_noise",
+        "defocus_blur",
+        "glass_blur",
+        "motion_blur",
+        "zoom_blur",
+        "snow",
+        "frost",
+        "fog",
+        "brightness",
+        "contrast",
+        "elastic_transform",
+        "pixelate",
+        "jpeg_compression"
+      ],
+      "severity": 5,
+      "regimes": [
+        "shuffled",
+        "class_sorted"
+      ],
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "batch_size": 64,
+      "conditions": 90,
+      "new_readouts": [
+        "ccn",
+        "matched_prior_hybrid",
+        "source",
+        "balanced_bn",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "methods": [
+        "ccn",
+        "source",
+        "balanced_bn",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "saved_baselines": [],
+      "dispatch_bundles_per_stream": [
+        "ccn_bundle",
+        "tent",
+        "eata",
+        "tribe"
+      ],
+      "moments": "200 source-training images/class, seed1701; source-only EATA Fisher on this 2000-image pool; no target fitting",
+      "warmup_dropout": "Always eval for frozen warmup; only Balanced BN modules enter update mode, matching standalone BalancedPre. Native gradient baseline dropout behavior follows the pinned implementation.",
+      "calibration": {
+        "seed": 241024,
+        "fit_per_class": 100,
+        "validation_per_class": 50,
+        "exclude_moment_ids": true,
+        "views": [
+          "clean",
+          "noise_0.05",
+          "blur_3"
+        ],
+        "regimes": [
+          "shuffled",
+          "class_sorted"
+        ],
+        "augmentation_pack_size": 512,
+        "temperature_bounds": [
+          0.25,
+          4.0
+        ],
+        "objective": "Fit source NLL only; validation diagnostics do not select temperature"
+      },
+      "limits": "One released source checkpoint, no target tuning, no baseline hyperparameter sweeps; severity-five confirmation, not all-severity main benchmark. Source preparation images may have been used in original supervised training. ResNet56 draft was superseded before any new GPU work."
+    },
+    "excluded": [
+      "audio",
+      "full ImageNet",
+      "new alpha selection",
+      "all-baseline sweeps",
+      "local GPU experiments"
+    ]
+  },
+  "fingerprint": "525cc90c0df78fc3c1665337c67449cf645535a089713b1a5b6e167430249704",
+  "mobilenet_means": {
+    "shuffled": {
+      "ccn": {
+        "accuracy": 0.7939975308641977,
+        "balanced_accuracy": 0.7939975308641977
+      },
+      "matched_prior_hybrid": {
+        "accuracy": 0.7499185185185185,
+        "balanced_accuracy": 0.7499185185185185
+      },
+      "source": {
+        "accuracy": 0.5212000000000001,
+        "balanced_accuracy": 0.5212
+      },
+      "balanced_bn": {
+        "accuracy": 0.7383950617283952,
+        "balanced_accuracy": 0.7383950617283952
+      },
+      "tent": {
+        "accuracy": 0.7571333333333333,
+        "balanced_accuracy": 0.7571333333333333
+      },
+      "eata": {
+        "accuracy": 0.7545580246913579,
+        "balanced_accuracy": 0.7545580246913581
+      },
+      "tribe": {
+        "accuracy": 0.7473308641975309,
+        "balanced_accuracy": 0.7473308641975309
+      }
+    },
+    "class_sorted": {
+      "ccn": {
+        "accuracy": 0.5557481481481482,
+        "balanced_accuracy": 0.5557481481481482
+      },
+      "matched_prior_hybrid": {
+        "accuracy": 0.6102172839506171,
+        "balanced_accuracy": 0.6102172839506173
+      },
+      "source": {
+        "accuracy": 0.5212000000000001,
+        "balanced_accuracy": 0.5212
+      },
+      "balanced_bn": {
+        "accuracy": 0.3882024691358025,
+        "balanced_accuracy": 0.3882024691358025
+      },
+      "tent": {
+        "accuracy": 0.14924938271604937,
+        "balanced_accuracy": 0.14924938271604937
+      },
+      "eata": {
+        "accuracy": 0.12939506172839507,
+        "balanced_accuracy": 0.12939506172839504
+      },
+      "tribe": {
+        "accuracy": 0.6835456790123456,
+        "balanced_accuracy": 0.6835456790123456
+      }
+    }
+  },
+  "mobilenet_paired_contrasts": {
+    "shuffled": {
+      "matched_prior_hybrid": {
+        "delta_pp": 4.407901234567901,
+        "ci95_pp": [
+          3.672567901234569,
+          5.158586419753086
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "source": {
+        "delta_pp": 27.279753086419753,
+        "ci95_pp": [
+          19.12031481481481,
+          35.8550987654321
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "balanced_bn": {
+        "delta_pp": 5.560246913580246,
+        "ci95_pp": [
+          4.412327160493829,
+          6.857098765432097
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "tent": {
+        "delta_pp": 3.6864197530864193,
+        "ci95_pp": [
+          3.075530864197528,
+          4.338537037037038
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "eata": {
+        "delta_pp": 3.943950617283949,
+        "ci95_pp": [
+          3.173827160493825,
+          4.894882716049381
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "tribe": {
+        "delta_pp": 4.666666666666666,
+        "ci95_pp": [
+          3.5770185185185186,
+          5.910166666666666
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      }
+    },
+    "class_sorted": {
+      "matched_prior_hybrid": {
+        "delta_pp": -5.446913580246913,
+        "ci95_pp": [
+          -6.215067901234567,
+          -4.656993827160491
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "source": {
+        "delta_pp": 3.454814814814815,
+        "ci95_pp": [
+          -4.752858024691358,
+          12.16575925925926
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "balanced_bn": {
+        "delta_pp": 16.75456790123457,
+        "ci95_pp": [
+          15.724444444444448,
+          17.66422222222223
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "tent": {
+        "delta_pp": 40.64987654320988,
+        "ci95_pp": [
+          35.71183950617285,
+          45.38414814814815
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "eata": {
+        "delta_pp": 42.63530864197531,
+        "ci95_pp": [
+          37.460981481481475,
+          47.638462962962954
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      },
+      "tribe": {
+        "delta_pp": -12.779753086419753,
+        "ci95_pp": [
+          -17.24700617283951,
+          -7.439370370370371
+        ],
+        "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+      }
+    }
+  },
+  "tiny_independent_clean_means": {
+    "shuffled": {
+      "ccn": {
+        "accuracy": 0.6352000000000001,
+        "balanced_accuracy": 0.6352000000000001
+      },
+      "source": {
+        "accuracy": 0.6398,
+        "balanced_accuracy": 0.6398
+      },
+      "batch_bn": {
+        "accuracy": 0.5960666666666667,
+        "balanced_accuracy": 0.5960666666666667
+      },
+      "hybrid_ttn": {
+        "accuracy": 0.6073000000000001,
+        "balanced_accuracy": 0.6073000000000001
+      },
+      "balanced_bn": {
+        "accuracy": 0.6155999999999999,
+        "balanced_accuracy": 0.6156
+      },
+      "unmix_tns": {
+        "accuracy": 0.5590666666666666,
+        "balanced_accuracy": 0.5590666666666667
+      },
+      "tent": {
+        "accuracy": 0.5853666666666667,
+        "balanced_accuracy": 0.5853666666666667
+      },
+      "eata": {
+        "accuracy": 0.1804,
+        "balanced_accuracy": 0.1804
+      },
+      "tribe": {
+        "accuracy": 0.5991666666666666,
+        "balanced_accuracy": 0.5991666666666666
+      },
+      "ttn": {
+        "accuracy": 0.6326999999999999,
+        "balanced_accuracy": 0.6327
+      }
+    },
+    "class_sorted": {
+      "ccn": {
+        "accuracy": 0.6748333333333334,
+        "balanced_accuracy": 0.6748333333333334
+      },
+      "source": {
+        "accuracy": 0.6398,
+        "balanced_accuracy": 0.6398
+      },
+      "batch_bn": {
+        "accuracy": 0.0796,
+        "balanced_accuracy": 0.07959999999999999
+      },
+      "hybrid_ttn": {
+        "accuracy": 0.5105,
+        "balanced_accuracy": 0.5105
+      },
+      "balanced_bn": {
+        "accuracy": 0.6093999999999999,
+        "balanced_accuracy": 0.6093999999999999
+      },
+      "unmix_tns": {
+        "accuracy": 0.5548000000000001,
+        "balanced_accuracy": 0.5548000000000001
+      },
+      "tent": {
+        "accuracy": 0.055299999999999995,
+        "balanced_accuracy": 0.055299999999999995
+      },
+      "eata": {
+        "accuracy": 0.010599999999999998,
+        "balanced_accuracy": 0.010599999999999998
+      },
+      "tribe": {
+        "accuracy": 0.5612333333333334,
+        "balanced_accuracy": 0.5612333333333334
+      },
+      "ttn": {
+        "accuracy": 0.2845,
+        "balanced_accuracy": 0.28450000000000003
+      }
+    },
+    "moderate": {
+      "ccn": {
+        "accuracy": 0.6333948213431714,
+        "balanced_accuracy": 0.6332817231823477
+      },
+      "source": {
+        "accuracy": 0.6396119423379107,
+        "balanced_accuracy": 0.639324241139018
+      },
+      "batch_bn": {
+        "accuracy": 0.5900116144018583,
+        "balanced_accuracy": 0.5924899578766448
+      },
+      "hybrid_ttn": {
+        "accuracy": 0.6062717770034843,
+        "balanced_accuracy": 0.6051279934953089
+      },
+      "balanced_bn": {
+        "accuracy": 0.6154266584682654,
+        "balanced_accuracy": 0.6178281768718846
+      },
+      "unmix_tns": {
+        "accuracy": 0.5362437657990026,
+        "balanced_accuracy": 0.5358346061377004
+      },
+      "tent": {
+        "accuracy": 0.5890551342488215,
+        "balanced_accuracy": 0.5861705193341665
+      },
+      "eata": {
+        "accuracy": 0.34200997472159594,
+        "balanced_accuracy": 0.3246117686495327
+      },
+      "tribe": {
+        "accuracy": 0.5994397759103641,
+        "balanced_accuracy": 0.594417448171178
+      },
+      "ttn": {
+        "accuracy": 0.6333265013322403,
+        "balanced_accuracy": 0.6340501533743472
+      }
+    }
+  },
+  "prior_analysis": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "batches": 6345,
+      "batch_spearman_tv_vs_gain": 0.017383535592053224,
+      "corruption_mean_spearman_tv_vs_gain": 0.28571428571428564,
+      "corruption_means": [
+        {
+          "corruption": "gaussian_noise",
+          "prior_tv": 0.1958716786979801,
+          "gain_pp": 4.274074074074074
+        },
+        {
+          "corruption": "shot_noise",
+          "prior_tv": 0.1890842190132373,
+          "gain_pp": 5.877777777777778
+        },
+        {
+          "corruption": "impulse_noise",
+          "prior_tv": 0.21593313285053053,
+          "gain_pp": 2.4962962962962965
+        },
+        {
+          "corruption": "defocus_blur",
+          "prior_tv": 0.10567710480590661,
+          "gain_pp": 2.5814814814814815
+        },
+        {
+          "corruption": "glass_blur",
+          "prior_tv": 0.19461825042549108,
+          "gain_pp": 0.4666666666666667
+        },
+        {
+          "corruption": "motion_blur",
+          "prior_tv": 0.10818392275191016,
+          "gain_pp": 1.525925925925926
+        },
+        {
+          "corruption": "zoom_blur",
+          "prior_tv": 0.10722426026714621,
+          "gain_pp": 2.9962962962962965
+        },
+        {
+          "corruption": "snow",
+          "prior_tv": 0.1364515409236429,
+          "gain_pp": 2.785185185185185
+        },
+        {
+          "corruption": "frost",
+          "prior_tv": 0.14005415800400078,
+          "gain_pp": 2.585185185185185
+        },
+        {
+          "corruption": "fog",
+          "prior_tv": 0.11193507208651,
+          "gain_pp": 3.8851851851851853
+        },
+        {
+          "corruption": "brightness",
+          "prior_tv": 0.08646014740097302,
+          "gain_pp": 0.8740740740740741
+        },
+        {
+          "corruption": "contrast",
+          "prior_tv": 0.1068079613133989,
+          "gain_pp": 0.8703703703703703
+        },
+        {
+          "corruption": "elastic_transform",
+          "prior_tv": 0.14059310389558474,
+          "gain_pp": 2.2962962962962963
+        },
+        {
+          "corruption": "pixelate",
+          "prior_tv": 0.14907129684169948,
+          "gain_pp": 10.885185185185184
+        },
+        {
+          "corruption": "jpeg_compression",
+          "prior_tv": 0.1582852074103775,
+          "gain_pp": 2.688888888888889
+        }
+      ]
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "batches": 6345,
+      "batch_spearman_tv_vs_gain": -0.3519537183434519,
+      "corruption_mean_spearman_tv_vs_gain": 0.20357142857142854,
+      "corruption_means": [
+        {
+          "corruption": "gaussian_noise",
+          "prior_tv": 0.5023362201252883,
+          "gain_pp": 14.62962962962963
+        },
+        {
+          "corruption": "shot_noise",
+          "prior_tv": 0.48521115448660457,
+          "gain_pp": 14.774074074074074
+        },
+        {
+          "corruption": "impulse_noise",
+          "prior_tv": 0.5620763185686535,
+          "gain_pp": 12.618518518518519
+        },
+        {
+          "corruption": "defocus_blur",
+          "prior_tv": 0.20401136051025243,
+          "gain_pp": 13.477777777777778
+        },
+        {
+          "corruption": "glass_blur",
+          "prior_tv": 0.5278089306971955,
+          "gain_pp": 11.555555555555555
+        },
+        {
+          "corruption": "motion_blur",
+          "prior_tv": 0.24610318303204798,
+          "gain_pp": 12.555555555555555
+        },
+        {
+          "corruption": "zoom_blur",
+          "prior_tv": 0.23012300465376703,
+          "gain_pp": 12.014814814814814
+        },
+        {
+          "corruption": "snow",
+          "prior_tv": 0.32111789128818996,
+          "gain_pp": 12.62962962962963
+        },
+        {
+          "corruption": "frost",
+          "prior_tv": 0.31896791467101626,
+          "gain_pp": 14.462962962962964
+        },
+        {
+          "corruption": "fog",
+          "prior_tv": 0.23315646931056486,
+          "gain_pp": 16.496296296296297
+        },
+        {
+          "corruption": "brightness",
+          "prior_tv": 0.14797630880583354,
+          "gain_pp": 9.048148148148147
+        },
+        {
+          "corruption": "contrast",
+          "prior_tv": 0.1802172611065002,
+          "gain_pp": 12.862962962962962
+        },
+        {
+          "corruption": "elastic_transform",
+          "prior_tv": 0.355951973915859,
+          "gain_pp": 14.814814814814815
+        },
+        {
+          "corruption": "pixelate",
+          "prior_tv": 0.32894660377640417,
+          "gain_pp": 23.074074074074073
+        },
+        {
+          "corruption": "jpeg_compression",
+          "prior_tv": 0.4126674218037407,
+          "gain_pp": 14.451851851851853
+        }
+      ]
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "batches": 6345,
+      "batch_spearman_tv_vs_gain": 0.010732234302748894,
+      "corruption_mean_spearman_tv_vs_gain": 0.4535714285714285,
+      "corruption_means": [
+        {
+          "corruption": "gaussian_noise",
+          "prior_tv": 0.6186779682350957,
+          "gain_pp": 6.544444444444444
+        },
+        {
+          "corruption": "shot_noise",
+          "prior_tv": 0.6221131862408387,
+          "gain_pp": 7.122222222222222
+        },
+        {
+          "corruption": "impulse_noise",
+          "prior_tv": 0.6451670131402314,
+          "gain_pp": 5.470370370370371
+        },
+        {
+          "corruption": "defocus_blur",
+          "prior_tv": 0.42516403374613554,
+          "gain_pp": 4.662962962962963
+        },
+        {
+          "corruption": "glass_blur",
+          "prior_tv": 0.5793685195046796,
+          "gain_pp": 6.455555555555556
+        },
+        {
+          "corruption": "motion_blur",
+          "prior_tv": 0.43809436075494157,
+          "gain_pp": 4.225925925925926
+        },
+        {
+          "corruption": "zoom_blur",
+          "prior_tv": 0.4249494600664583,
+          "gain_pp": 4.188888888888889
+        },
+        {
+          "corruption": "snow",
+          "prior_tv": 0.5060364300954863,
+          "gain_pp": 7.477777777777778
+        },
+        {
+          "corruption": "frost",
+          "prior_tv": 0.509832525860764,
+          "gain_pp": 6.325925925925926
+        },
+        {
+          "corruption": "fog",
+          "prior_tv": 0.48519258175381996,
+          "gain_pp": 7.32962962962963
+        },
+        {
+          "corruption": "brightness",
+          "prior_tv": 0.3781801275478253,
+          "gain_pp": 5.092592592592593
+        },
+        {
+          "corruption": "contrast",
+          "prior_tv": 0.45056356012735393,
+          "gain_pp": 5.907407407407407
+        },
+        {
+          "corruption": "elastic_transform",
+          "prior_tv": 0.49982240198547,
+          "gain_pp": 6.140740740740741
+        },
+        {
+          "corruption": "pixelate",
+          "prior_tv": 0.49757663005487823,
+          "gain_pp": 9.903703703703703
+        },
+        {
+          "corruption": "jpeg_compression",
+          "prior_tv": 0.547475468713678,
+          "gain_pp": 4.9148148148148145
+        }
+      ]
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "batches": 6345,
+      "batch_spearman_tv_vs_gain": -0.49724038336615994,
+      "corruption_mean_spearman_tv_vs_gain": -0.36785714285714277,
+      "corruption_means": [
+        {
+          "corruption": "gaussian_noise",
+          "prior_tv": 0.5256726954280942,
+          "gain_pp": 22.011111111111113
+        },
+        {
+          "corruption": "shot_noise",
+          "prior_tv": 0.5283790574345557,
+          "gain_pp": 21.57777777777778
+        },
+        {
+          "corruption": "impulse_noise",
+          "prior_tv": 0.5676875343381436,
+          "gain_pp": 21.114814814814814
+        },
+        {
+          "corruption": "defocus_blur",
+          "prior_tv": 0.21876047231423176,
+          "gain_pp": 24.822222222222223
+        },
+        {
+          "corruption": "glass_blur",
+          "prior_tv": 0.45267597137796,
+          "gain_pp": 24.79259259259259
+        },
+        {
+          "corruption": "motion_blur",
+          "prior_tv": 0.2395109264844192,
+          "gain_pp": 23.751851851851853
+        },
+        {
+          "corruption": "zoom_blur",
+          "prior_tv": 0.2153890285791217,
+          "gain_pp": 25.103703703703705
+        },
+        {
+          "corruption": "snow",
+          "prior_tv": 0.33074336575899116,
+          "gain_pp": 24.955555555555556
+        },
+        {
+          "corruption": "frost",
+          "prior_tv": 0.34783592973788335,
+          "gain_pp": 23.974074074074075
+        },
+        {
+          "corruption": "fog",
+          "prior_tv": 0.28842530421094315,
+          "gain_pp": 26.762962962962963
+        },
+        {
+          "corruption": "brightness",
+          "prior_tv": 0.17760787556573093,
+          "gain_pp": 22.396296296296295
+        },
+        {
+          "corruption": "contrast",
+          "prior_tv": 0.27194974767764235,
+          "gain_pp": 24.81851851851852
+        },
+        {
+          "corruption": "elastic_transform",
+          "prior_tv": 0.3125305887907269,
+          "gain_pp": 28.122222222222224
+        },
+        {
+          "corruption": "pixelate",
+          "prior_tv": 0.32235460689685014,
+          "gain_pp": 28.9
+        },
+        {
+          "corruption": "jpeg_compression",
+          "prior_tv": 0.39437622783492593,
+          "gain_pp": 25.70740740740741
+        }
+      ]
+    }
+  ],
+  "feature_means": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "layer": "bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.22197380542239484,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.1508487259814512,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.4619974846266115,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 0.4309823169923219,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 0.43220574165702114,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 0.8333333333333334
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "layer": "layer2.1.bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.2925174505138108,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.07038579792566653,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.5414899367326821,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 0.4500272599294111,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 0.4657421996781699,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "layer": "layer3.2.bn2",
+      "batches": 24,
+      "corrupted_source_distance": 0.3718973215508134,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.1594178757465987,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 3.4523740354326726,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 0.899175071987686,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 1.5323784246910817,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "layer": "bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.22614928331510167,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.1598305851819823,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.09883937791393411,
+      "clean_separation_valid_batches": 4,
+      "corrupted_source_separation": 0.0974281993482348,
+      "corrupted_source_separation_valid_batches": 4,
+      "ccn_separation": 0.09619214228275294,
+      "ccn_separation_valid_batches": 4,
+      "fraction_distance_improved": 0.7916666666666666
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "layer": "layer2.1.bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.30026167617411387,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.08355118136683289,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.13911741211142123,
+      "clean_separation_valid_batches": 4,
+      "corrupted_source_separation": 0.1076359537302487,
+      "corrupted_source_separation_valid_batches": 4,
+      "ccn_separation": 0.10818722598322625,
+      "ccn_separation_valid_batches": 4,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "layer": "layer3.2.bn2",
+      "batches": 24,
+      "corrupted_source_distance": 0.5414625387420583,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.355205882376118,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 1.433658528740874,
+      "clean_separation_valid_batches": 4,
+      "corrupted_source_separation": 0.3954816904352257,
+      "corrupted_source_separation_valid_batches": 4,
+      "ccn_separation": 0.7714236744448029,
+      "ccn_separation_valid_batches": 4,
+      "fraction_distance_improved": 0.875
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "layer": "bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.18882973027935934,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.13692988854428303,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 5.777412628499537,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 5.587270419606404,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 5.590493128679704,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 0.75
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "layer": "layer2.1.bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.2824071127862624,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.06988798773221866,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 5.184674614792619,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 4.744048308072688,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 4.835568466894723,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "layer": "layer3.2.bn2",
+      "batches": 24,
+      "corrupted_source_distance": 0.3407693865951675,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.1202850602859961,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 6.539418464495024,
+      "clean_separation_valid_batches": 24,
+      "corrupted_source_separation": 4.907053665416165,
+      "corrupted_source_separation_valid_batches": 24,
+      "ccn_separation": 4.921321226826344,
+      "ccn_separation_valid_batches": 24,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "layer": "bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.19733063739987142,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.14889581348109546,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.12999318924376718,
+      "clean_separation_valid_batches": 20,
+      "corrupted_source_separation": 0.12308146282472947,
+      "corrupted_source_separation_valid_batches": 20,
+      "ccn_separation": 0.12369713380796792,
+      "ccn_separation_valid_batches": 20,
+      "fraction_distance_improved": 0.75
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "layer": "layer2.1.bn1",
+      "batches": 24,
+      "corrupted_source_distance": 0.2910339911667043,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.07459717097586006,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.21438631284446638,
+      "clean_separation_valid_batches": 20,
+      "corrupted_source_separation": 0.15154358120465186,
+      "corrupted_source_separation_valid_batches": 20,
+      "ccn_separation": 0.1728982575748254,
+      "ccn_separation_valid_batches": 20,
+      "fraction_distance_improved": 1.0
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "layer": "layer3.2.bn2",
+      "batches": 24,
+      "corrupted_source_distance": 0.4341871201561566,
+      "corrupted_source_distance_valid_batches": 24,
+      "ccn_distance": 0.1825923026159604,
+      "ccn_distance_valid_batches": 24,
+      "clean_separation": 0.39038010283480395,
+      "clean_separation_valid_batches": 20,
+      "corrupted_source_separation": 0.17022331007960292,
+      "corrupted_source_separation_valid_batches": 20,
+      "ccn_separation": 0.21601840103631892,
+      "ccn_separation_valid_batches": 20,
+      "fraction_distance_improved": 1.0
+    }
+  ],
+  "counts": {
+    "mobilenet_streams": 90,
+    "mobilenet_dispatch_bundles": 360,
+    "mobilenet_method_streams": 540,
+    "matched_hybrid_controls": 90,
+    "tiny_clean_method_streams": 90,
+    "feature_batches": 96
+  },
+  "limits": [
+    "Independent Tiny official validation cohort; no clean-corruption identity pairing claim.",
+    "MobileNet CIFAR10 severity5 only, fixed checkpoint and three order seeds; not independent model training seeds.",
+    "Feature/prior analysis is post-hoc descriptive CIFAR evidence, not causal proof; single-class batches have no separation ratio.",
+    "No target tuning or alpha changes; source calibration images may have been used to train the released source model."
+  ],
+  "completed_utc": "2026-10-26T04:16:29.404515+00:00"
+}

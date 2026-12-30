@@ -1,0 +1,237 @@
+{
+  "matched_prior": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "gain": 2.4171851851851853,
+      "low": 1.7883950617283952,
+      "high": 3.1724049382716055
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "gain": 2.81698489044357,
+      "low": 2.1145484137394943,
+      "high": 3.613715201865617
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "gain": 12.227555555555556,
+      "low": 11.037796296296294,
+      "high": 13.43073333333333
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "gain": 5.643407407407407,
+      "low": 5.056619753086419,
+      "high": 6.257285185185185
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "gain": 5.351279544827932,
+      "low": 4.8549991227410585,
+      "high": 5.869526530816853
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "gain": 23.69353086419753,
+      "low": 22.715044444444445,
+      "high": 24.594041975308635
+    },
+    {
+      "dataset": "tiny",
+      "regime": "shuffled",
+      "gain": 4.661955555555556,
+      "low": 4.180131111111112,
+      "high": 5.106807777777778
+    },
+    {
+      "dataset": "tiny",
+      "regime": "moderate",
+      "gain": 4.244221265742069,
+      "low": 3.75477670743094,
+      "high": 4.695320079251213
+    },
+    {
+      "dataset": "tiny",
+      "regime": "class_sorted",
+      "gain": 17.755777777777777,
+      "low": 17.011803333333333,
+      "high": 18.45783444444444
+    }
+  ],
+  "component_replacements": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "no_calibration",
+      "gain": -0.09432098765432015,
+      "low": -0.14172839506172702,
+      "high": -0.05160493827160402
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "mean_prior",
+      "gain": -0.3451851851851837,
+      "low": -0.46914197530864055,
+      "high": -0.2288888888888878
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "uniform_prior",
+      "gain": -0.14888888888888804,
+      "low": -0.3955617283950605,
+      "high": 0.08469753086419897
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "hybrid_warmup",
+      "gain": 0.5259259259259275,
+      "low": 0.010111111111112703,
+      "high": 1.3388148148148165
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "variant": "simple_mix",
+      "gain": 1.7375308641975329,
+      "low": 1.1508580246913604,
+      "high": 2.3765987654321004
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "no_calibration",
+      "gain": 3.8967901234567903,
+      "low": 3.6540679012345665,
+      "high": 4.1318580246913585
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "mean_prior",
+      "gain": 14.35283950617284,
+      "low": 13.735790123456791,
+      "high": 14.997074074074074
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "uniform_prior",
+      "gain": 42.407407407407405,
+      "low": 38.188351851851856,
+      "high": 46.39534567901234
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "hybrid_warmup",
+      "gain": -4.7585185185185175,
+      "low": -6.818067901234565,
+      "high": -2.1634320987654307
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "variant": "simple_mix",
+      "gain": 42.96716049382716,
+      "low": 38.86608641975309,
+      "high": 46.81832716049384
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "no_calibration",
+      "gain": -0.08345679012345664,
+      "low": -0.11925925925925891,
+      "high": -0.04864197530864156
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "mean_prior",
+      "gain": -0.235061728395062,
+      "low": -0.36197530864197563,
+      "high": -0.12172222222222197
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "uniform_prior",
+      "gain": 0.09012345679012368,
+      "low": -0.1590246913580253,
+      "high": 0.3160617283950621
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "hybrid_warmup",
+      "gain": 1.5133333333333339,
+      "low": 0.8614753086419762,
+      "high": 2.351604938271605
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "variant": "simple_mix",
+      "gain": 1.5627160493827164,
+      "low": 1.1757962962962967,
+      "high": 1.986432098765432
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "no_calibration",
+      "gain": 2.7693827160493822,
+      "low": 2.5992592592592585,
+      "high": 2.927907407407408
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "mean_prior",
+      "gain": 21.24987654320988,
+      "low": 20.368641975308645,
+      "high": 22.156296296296293
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "uniform_prior",
+      "gain": 42.16839506172839,
+      "low": 38.190314814814805,
+      "high": 46.0114938271605
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "hybrid_warmup",
+      "gain": 16.654567901234564,
+      "low": 14.85724074074074,
+      "high": 18.529703703703706
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "variant": "simple_mix",
+      "gain": 42.40197530864198,
+      "low": 38.46007407407407,
+      "high": 46.20923456790124
+    }
+  ],
+  "uncertainty": "Saved paired 95% bootstrap intervals over 15 corruption families; conditional on fixed source checkpoints",
+  "matched_scope": "15 corruptions x5 severities x3 ordering seeds",
+  "component_scope": "15 corruptions x severity5 x3 ordering seeds",
+  "source_sha256": {
+    "comparison_audit.json": "0b75f9be478831574de57ca6363f74a8ffd78b32be3ca8fac79d947d6ed896eb",
+    "tiny_completed.json": "e83c89933128267b3b853304bb7278314dfc49d5ea40a22402ae7fbb7e029aa8",
+    "cifar_focused_accuracy.json": "9aedb7685633016f732ad02c0c9287dd3521c460af13476e7aa613c3eb741e71"
+  }
+}

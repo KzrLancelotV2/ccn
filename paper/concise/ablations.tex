@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Component ablations at severity five.} All 15 corruptions and three ordering seeds; accuracy (\%). S: shuffled; C: class-sorted. These means differ in scope from Table~\ref{tab:benchmark}.}
+\label{tab:ablations}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{CIFAR-10-C}&\multicolumn{2}{c}{CIFAR-100-C}\\
+Variant&S&C&S&C\\\midrule
+CCN & 75.37 & 70.33 & 44.82 & 51.91 \\
+Matched-prior Hybrid-TTN & 72.23 & 56.37 & 38.70 & 27.32 \\
+No temperature calibration & 75.46 & 66.43 & 44.90 & 49.14 \\
+Probability-average prior & 75.71 & 55.98 & 45.05 & 30.66 \\
+Uniform prior & 75.52 & 27.92 & 44.73 & 9.74 \\
+Hybrid-TTN preliminary predictor & 74.84 & 75.09 & 43.30 & 35.25 \\
+Source/batch mix, $0.5$ & 73.63 & 27.36 & 43.26 & 9.51 \\\bottomrule\end{tabular}\end{table}

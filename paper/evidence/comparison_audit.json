@@ -1,0 +1,149 @@
+{
+  "matched_baseline_streams": 12312,
+  "attribution": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "comparison": "native_correction",
+      "delta": 2.4171851851851853,
+      "ci95": [
+        1.7883950617283952,
+        3.1724049382716055
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "comparison": "fixed_prior_correction",
+      "delta": 2.086123456790124,
+      "ci95": [
+        1.5227987654320998,
+        2.76750987654321
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "comparison": "native_correction",
+      "delta": 2.81698489044357,
+      "ci95": [
+        2.1145484137394943,
+        3.613715201865617
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "comparison": "fixed_prior_correction",
+      "delta": 2.1497352183841034,
+      "ci95": [
+        1.5568090171500755,
+        2.81389496186173
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "comparison": "native_correction",
+      "delta": 12.227555555555556,
+      "ci95": [
+        11.037796296296294,
+        13.43073333333333
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "comparison": "fixed_prior_correction",
+      "delta": 3.979901234567902,
+      "ci95": [
+        3.251303703703704,
+        4.728250617283951
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "comparison": "native_correction",
+      "delta": 5.643407407407407,
+      "ci95": [
+        5.056619753086419,
+        6.257285185185185
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "comparison": "fixed_prior_correction",
+      "delta": 3.5091851851851854,
+      "ci95": [
+        3.2534308641975302,
+        3.7758049382716052
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "comparison": "native_correction",
+      "delta": 5.351279544827932,
+      "ci95": [
+        4.8549991227410585,
+        5.869526530816853
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "comparison": "fixed_prior_correction",
+      "delta": 3.1642479384414863,
+      "ci95": [
+        2.9191142191142188,
+        3.397749204200817
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "comparison": "native_correction",
+      "delta": 23.69353086419753,
+      "ci95": [
+        22.715044444444445,
+        24.594041975308635
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "comparison": "fixed_prior_correction",
+      "delta": 9.555654320987657,
+      "ci95": [
+        7.845700000000001,
+        11.321924691358024
+      ],
+      "corruptions_won": 15,
+      "total": 15
+    }
+  ]
+}

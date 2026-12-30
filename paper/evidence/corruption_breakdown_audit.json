@@ -1,0 +1,830 @@
+{
+  "no_new_inference": true,
+  "conditions_per_cell": 15,
+  "comparisons": 780,
+  "source_sha256": {
+    "paper_manuscript_v2\\evidence\\cifar_native_per_condition.csv": "2d9489362a319a5c8abeb3586abe8fb531aec0edace07d97eb856bf830740a48",
+    "paper_manuscript_v2\\evidence\\note_paper_v1\\per_condition.csv": "219f544cd00b173473b9aa357eb19771f6aae52a4c12e4f0fcc96d1b3467b0f6",
+    "paper_manuscript_v2\\evidence\\recent_baselines_v1\\per_condition.csv": "eb63a78a9f2672d0b2d52bad432a97211277b22f5598d4582836a66977e69946",
+    "paper_manuscript_v2\\evidence\\unitta_v1\\per_condition.csv": "0a6a092f4716c2e8fd2462b7b4c344b924666b9e6335fb00cb626e06566cfb8d",
+    "paper_manuscript_v2\\evidence\\dart_repaired_v2\\per_condition.csv": "af794783de2ac9e99729b8e4a6f455911afd2dfe7179b94bd5564035efb3dbb7"
+  },
+  "all_stream_hashes_match": true,
+  "main_table_checks": [
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "source",
+      "mean": 68.21007407407407,
+      "published": 68.21
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "source",
+      "mean": 68.21007407407407,
+      "published": 68.21
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "source",
+      "mean": 40.104000000000006,
+      "published": 40.1
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "source",
+      "mean": 40.104000000000006,
+      "published": 40.1
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "batch_bn",
+      "mean": 76.53664197530864,
+      "published": 76.54
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "batch_bn",
+      "mean": 17.047950617283952,
+      "published": 17.05
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "batch_bn",
+      "mean": 46.91674074074074,
+      "published": 46.92
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "batch_bn",
+      "mean": 6.219358024691359,
+      "published": 6.22
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "ttn",
+      "mean": 81.18330864197529,
+      "published": 81.18
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "ttn",
+      "mean": 61.63916049382717,
+      "published": 61.64
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "ttn",
+      "mean": 51.8963950617284,
+      "published": 51.9
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "ttn",
+      "mean": 27.477777777777774,
+      "published": 27.48
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "hybrid_ttn",
+      "mean": 79.99520987654321,
+      "published": 80.0
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "hybrid_ttn",
+      "mean": 65.98735802469136,
+      "published": 65.99
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "hybrid_ttn",
+      "mean": 47.55846913580247,
+      "published": 47.56
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "hybrid_ttn",
+      "mean": 32.67012345679013,
+      "published": 32.67
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "balanced_bn",
+      "mean": 77.42577777777778,
+      "published": 77.43
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "balanced_bn",
+      "mean": 58.21688888888888,
+      "published": 58.22
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "balanced_bn",
+      "mean": 48.18158024691358,
+      "published": 48.18
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "balanced_bn",
+      "mean": 45.58,
+      "published": 45.58
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "unmix_tns",
+      "mean": 71.6042962962963,
+      "published": 71.6
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "unmix_tns",
+      "mean": 66.01728395061728,
+      "published": 66.02
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "unmix_tns",
+      "mean": 37.48,
+      "published": 37.48
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "unmix_tns",
+      "mean": 37.422074074074075,
+      "published": 37.42
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "tent",
+      "mean": 79.44562962962962,
+      "published": 79.45
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "tent",
+      "mean": 16.67827160493827,
+      "published": 16.68
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "tent",
+      "mean": 50.132790123456786,
+      "published": 50.13
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "tent",
+      "mean": 5.933530864197531,
+      "published": 5.93
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "eata",
+      "mean": 80.70760493827161,
+      "published": 80.71
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "eata",
+      "mean": 13.721135802469137,
+      "published": 13.72
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "eata",
+      "mean": 46.3282962962963,
+      "published": 46.33
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "eata",
+      "mean": 2.192197530864197,
+      "published": 2.19
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "tribe",
+      "mean": 78.34953086419752,
+      "published": 78.35
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "tribe",
+      "mean": 75.58883950617285,
+      "published": 75.59
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "tribe",
+      "mean": 48.995111111111115,
+      "published": 49.0
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "tribe",
+      "mean": 46.03441975308642,
+      "published": 46.03
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "note",
+      "mean": 81.10725925925925,
+      "published": 81.11
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "note",
+      "mean": 80.83866666666667,
+      "published": 80.84
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "note",
+      "mean": 50.68222222222223,
+      "published": 50.68
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "note",
+      "mean": 50.378765432098774,
+      "published": 50.38
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "latta",
+      "mean": 79.43432098765432,
+      "published": 79.43
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "latta",
+      "mean": 17.442567901234572,
+      "published": 17.44
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "latta",
+      "mean": 49.72562962962963,
+      "published": 49.73
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "latta",
+      "mean": 6.694271604938272,
+      "published": 6.69
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "unitta",
+      "mean": 68.87022222222221,
+      "published": 68.87
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "unitta",
+      "mean": 74.15432098765432,
+      "published": 74.15
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "unitta",
+      "mean": 42.84814814814815,
+      "published": 42.85
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "unitta",
+      "mean": 57.836740740740744,
+      "published": 57.84
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "dart",
+      "mean": 75.24044444444445,
+      "published": 75.24
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "dart",
+      "mean": 54.455999999999996,
+      "published": 54.46
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "dart",
+      "mean": 47.678172839506175,
+      "published": 47.68
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "dart",
+      "mean": 7.566913580246913,
+      "published": 7.57
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "method": "ccn_current_native",
+      "mean": 82.31086419753086,
+      "published": 82.31
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "method": "ccn_current_native",
+      "mean": 78.08345679012346,
+      "published": 78.08
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "method": "ccn_current_native",
+      "mean": 53.33535802469136,
+      "published": 53.34
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "method": "ccn_current_native",
+      "mean": 59.17535802469136,
+      "published": 59.18
+    }
+  ],
+  "summary": [
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "source",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 14.100790123456786
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "batch_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 5.7742222222222255
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "ttn",
+      "wins": 13,
+      "losses": 2,
+      "mean_delta_pp": 1.1275555555555519
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "hybrid_ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 2.3156543209876506
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "balanced_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 4.885086419753089
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "unmix_tns",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 10.706567901234566
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "tent",
+      "wins": 14,
+      "losses": 1,
+      "mean_delta_pp": 2.8652345679012323
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "eata",
+      "wins": 12,
+      "losses": 3,
+      "mean_delta_pp": 1.603259259259257
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "tribe",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 3.961333333333333
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "note",
+      "wins": 11,
+      "losses": 4,
+      "mean_delta_pp": 1.2036049382716072
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "latta",
+      "wins": 14,
+      "losses": 1,
+      "mean_delta_pp": 2.8765432098765453
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "unitta",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 13.440641975308646
+    },
+    {
+      "dataset": "cifar10",
+      "order": "shuffled",
+      "baseline": "dart",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 7.070419753086417
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "source",
+      "wins": 13,
+      "losses": 2,
+      "mean_delta_pp": 9.873382716049385
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "batch_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 61.03550617283951
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 16.444296296296297
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "hybrid_ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 12.096098765432096
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "balanced_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 19.866567901234568
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "unmix_tns",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 12.066172839506173
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "tent",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 61.405185185185175
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "eata",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 64.36232098765431
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "tribe",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 2.4946172839506127
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "note",
+      "wins": 1,
+      "losses": 14,
+      "mean_delta_pp": -2.7552098765432134
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "latta",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 60.64088888888889
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "unitta",
+      "wins": 14,
+      "losses": 1,
+      "mean_delta_pp": 3.9291358024691383
+    },
+    {
+      "dataset": "cifar10",
+      "order": "class_sorted",
+      "baseline": "dart",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 23.627456790123457
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "source",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 13.231358024691358
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "batch_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 6.418617283950619
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "ttn",
+      "wins": 13,
+      "losses": 2,
+      "mean_delta_pp": 1.4389629629629639
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "hybrid_ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 5.776888888888891
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "balanced_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 5.153777777777777
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "unmix_tns",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 15.855358024691357
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "tent",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 3.2025679012345662
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "eata",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 7.007061728395061
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "tribe",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 4.340246913580246
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "note",
+      "wins": 12,
+      "losses": 3,
+      "mean_delta_pp": 2.6531358024691363
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "latta",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 3.6097283950617274
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "unitta",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 10.487209876543208
+    },
+    {
+      "dataset": "cifar100",
+      "order": "shuffled",
+      "baseline": "dart",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 5.657185185185187
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "source",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 19.07135802469136
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "batch_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 52.95600000000001
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 31.697580246913578
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "hybrid_ttn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 26.50523456790124
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "balanced_bn",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 13.59535802469136
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "unmix_tns",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 21.753283950617288
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "tent",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 53.24182716049383
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "eata",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 56.983160493827164
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "tribe",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 13.140938271604938
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "note",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 8.796592592592592
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "latta",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 52.48108641975308
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "unitta",
+      "wins": 8,
+      "losses": 7,
+      "mean_delta_pp": 1.3386172839506212
+    },
+    {
+      "dataset": "cifar100",
+      "order": "class_sorted",
+      "baseline": "dart",
+      "wins": 15,
+      "losses": 0,
+      "mean_delta_pp": 51.60844444444444
+    }
+  ],
+  "color_limits": [
+    -20,
+    20
+  ],
+  "uncapped_values": "evidence/corruption_breakdown.csv"
+}

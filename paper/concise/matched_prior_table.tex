@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{CCN minus matched-prior Hybrid-TTN} in percentage points, with paired 95\% intervals. Both rules receive the same preliminary predictions and estimated batch class proportions. Each difference averages all five severities.}
+\label{tab:matched}
+\begin{tabular}{llrr}\toprule
+Dataset&Stream&Gain&95\% interval\\\midrule
+CIFAR-10-C&Shuffled&2.42&[1.79, 3.17]\\
+&Moderate imbalance&2.82&[2.11, 3.61]\\
+&Class-sorted&12.23&[11.04, 13.43]\\
+CIFAR-100-C&Shuffled&5.64&[5.06, 6.26]\\
+&Moderate imbalance&5.35&[4.85, 5.87]\\
+&Class-sorted&23.69&[22.72, 24.59]\\
+Tiny ImageNet-C&Shuffled&4.66&[4.18, 5.11]\\
+&Moderate imbalance&4.24&[3.75, 4.70]\\
+&Class-sorted&17.76&[17.01, 18.46]\\\bottomrule
+\end{tabular}\end{table}

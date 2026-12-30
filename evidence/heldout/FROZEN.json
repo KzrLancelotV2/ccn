@@ -1,0 +1,14 @@
+{
+  "work\\ccn_revision_v2\\protocol.json": "76a4ee513bee6f7c4e7833123772876450efc3576d32e19e1237f9ac446695be",
+  "work\\ccn_revision_v2\\mechanism.py": "16d17632aecb1561c816e9edb797a4d044bbffc37777f881521fb7abf283f37a",
+  "outputs\\research\\core.py": "341b394f412f8751a2fb7c710d7ec237d65c53bedcd963c9543eecc9010f7460",
+  "outputs\\research\\balanced_warmup.py": "66dfeee8c64808c3d0c232f499143687fef4e592b608309dfc3d836640fbb18e",
+  "work\\adopted_ccn_package\\config.json": "6a5e4b59b5c35932c4e6afdeb6a11952878a920044693db65e774c58d51858da",
+  "work\\third_party\\TRIBE\\core\\utils\\balanced_bn_pyv.py": "aa1edcfb974e2fce88e65fdb2d07b8c66f3ce0692b350e9d9ac45fbad28ced71",
+  "work\\third_party\\TRIBE\\core\\utils\\bn_layers.py": "22360187da4804ae21d550edfbd2e643b1c54c6ca96fa63e47c6ffda4494c145",
+  "work\\third_party\\unmixtns\\tta_experiments\\unmixtns.py": "f4d91225076d63690a795308a5f199ad8bf27d835d8e7ee1042eeb945c62836c",
+  "outputs\\research\\results\\prototypes_cifar10_resnet20.pt": "e26bafa3abbf0c883c7006cc3b24c6738319c1ea015b6aa0da1157285d130610",
+  "work\\downloads\\cifar10_resnet20.pt": "4118986f0df73003d572b0e397f0ac7b3f60af1f31aff3d2da164536e36f6ec8",
+  "outputs\\research\\results\\prototypes_cifar100_resnet20.pt": "c0f1427f096f216c3f157ae06b092706b6c2ee0a675fa63c0c76d6f58f120d20",
+  "work\\downloads\\cifar100_resnet20.pt": "23dac2f1bc53fd65b9fd0bd30a46f91ab39fa16505430cc7999662237598209d"
+}

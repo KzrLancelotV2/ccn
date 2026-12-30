@@ -1,0 +1,67 @@
+\section{Class-Composition-Corrected Normalization}
+\label{sec:method}
+
+\paragraph{Setting.}
+A pretrained $K$-class classifier receives unlabeled batches $\mathcal B_t$ of size $B_t$. Labeled source data are available before deployment to estimate class moments and fit a calibration temperature; only these summaries are retained for inference. Network weights and BN affine parameters remain fixed. We recompute the correction from each current batch, while a preliminary predictor maintains normalization memory within the stream. Source preparation collects moments and fits one scalar temperature; it does not retrain the classifier. During adaptation, only normalization statistics and preliminary-predictor memory change. No target labels, parameter gradients or optimizer state are required.
+
+\subsection{Source summaries for a fixed classifier}
+For each BN input channel, source preparation stores
+\begin{equation}
+ m_c=\mathbb E_s[H\mid Y=c],\qquad
+ q_c=\mathbb E_s[H^2\mid Y=c].
+ \label{eq:class-moments}
+\end{equation}
+We estimate these quantities by averaging spatial moments within each image, then images within each class. Layer and channel indices are suppressed throughout. The checkpoint's running moments $\mu^s,v^s$ are retained separately; they need not equal the calibration estimates.
+
+\subsection{A composition-referenced correction}
+Given an estimate $\widehat\pi_t$ of the current batch's class proportions (batch prior), the correction uses only stored and observed moments. We describe the estimator separately below.
+The stored moments define the clean feature moments expected for the estimated proportions:
+\begin{equation}
+ m_{\widehat\pi}=\sum_c\widehat\pi_c m_c,\qquad
+ v_{\widehat\pi}=\sum_c\widehat\pi_c q_c-m_{\widehat\pi}^2.
+ \label{eq:mixture}
+\end{equation}
+Using second raw moments includes both within-class variation and variation between class means. Let $\mu_t,v_t$ be the current activation mean and population variance over batch and spatial dimensions. Comparing them with the reference gives
+\begin{equation}
+ \widehat a=\sqrt{\frac{\max(v_t,\varepsilon_m)}{\max(v_{\widehat\pi},\varepsilon_m)}},\qquad
+ \widehat b=\mu_t-\widehat a m_{\widehat\pi},
+ \label{eq:transform}
+\end{equation}
+where $\varepsilon_m=10^{-8}$. We transfer this estimated scale and shift to the \emph{original source BN statistics}:
+\begin{align}
+ \mu_{\rm corr}&=\widehat a\mu^s+\widehat b
+ =\mu_t+\widehat a(\mu^s-m_{\widehat\pi}),\\
+ v_{\rm corr}&=\widehat a^2v^s.
+ \label{eq:correction}
+\end{align}
+Direct batch normalization uses $\mu_t,v_t$, which reflect both corruption and class composition. \ccn\ instead estimates the change relative to a clean reference with the same estimated composition, then expresses the original source normalization in the changed feature coordinates.
+
+\paragraph{Local interpretation.}
+Suppose a channel obeys $H_c^t=aH_c^s+b$ with a common $a>0,b$ across classes. With exact moments, the true class proportions $\pi$, positive $v_\pi$ and no numerical floors, $\mu_t=am_\pi+b$ and $v_t=a^2v_\pi$, so Eq.~\eqref{eq:transform} recovers $a,b$. If only class proportions change, it returns $a=1,b=0$ and preserves the source statistics. This is a local population identity: errors in estimated proportions, class-dependent corruption and upstream corrections violate its assumptions. It does not guarantee end-to-end accuracy or exact feature recovery.
+
+\paragraph{Blending normalization statistics.}
+We shrink the corrected normalization statistics toward the source statistics with a fixed $\alpha=0.5$:
+\begin{align}
+ \widetilde\mu&=(1-\alpha)\mu^s+\alpha\mu_{\rm corr},\\
+ \widetilde v&=(1-\alpha)v^s+\alpha v_{\rm corr},
+ \label{eq:blend}\\
+ h'&=\gamma\frac{h-\widetilde\mu}{\sqrt{\max(\widetilde v,0)+\varepsilon_{\rm BN}}}+\beta.
+ \label{eq:normalize}
+\end{align}
+The BN affine parameters and epsilon are inherited from the checkpoint. This is interpolation of normalization statistics, not the variance of a probabilistic mixture. The half-weight is an empirical choice shared across layers, channels and datasets; we make no optimality claim. Even under the local model, exact normalization recovery would require full correction and zero BN epsilon.
+
+
+\subsection{Estimating batch class proportions}
+A Balanced BN predictor~\citep{su2024tribe} produces preliminary logits $u_i$ before updating its memory. We calibrate its probabilities with a fixed source-fitted temperature $T>0$~\citep{guo2017calibration}, then estimate the batch class proportions using label-shift EM~\citep{saerens2002priors,alexandari2020labelshift}. Specifically, let $p_{ic}=\operatorname{softmax}(u_i/T)_c$ and $L_{ic}=p_{ic}/\rho_c$, where $\rho_c>0$ is the source class proportion (source prior). Starting from $\pi_c^{(0)}=1/K$, we iterate
+\begin{align}
+ r_{ic}^{(k)}&=\frac{L_{ic}\pi_c^{(k)}}{\sum_d L_{id}\pi_d^{(k)}},\\
+ \pi_c^{(k+1)}&=\frac{\sum_i r_{ic}^{(k)}+1/K}{B_t+1}.
+ \label{eq:em}
+\end{align}
+All evaluated source priors are uniform ($\rho_c=1/K$), so $1/\rho_c$ cancels in the responsibility normalization. Ten iterations yield $\widehat\pi_t$. The added mass totals one uniform pseudo-observation. Each batch starts a new estimate; estimated class proportions are not temporally averaged. Balanced BN, temperature calibration and EM provide the mixture estimate used in the correction. Matched-prior comparisons hold this established estimator fixed while changing the normalization rule.
+
+
+\subsection{Inference without weight updates}
+Each batch follows three forward passes: (1) the Balanced BN preliminary predictor produces logits used to estimate $\widehat\pi_t$; (2) CCN applies the layerwise correction and returns the argmax of the corrected logits; (3) the preliminary predictor updates its normalization memory using its own preliminary hard predictions. No prediction head is trained and no test-time loss is differentiated.
+
+Corrected activations feed later layers, which measure their own current moments during the second pass. Memory starts from replicated source running moments and resets only at stream boundaries. Both branches retain the pretrained classifier weights; statistical memory, rather than an optimizer, carries information across batches. Storing class moments requires $2K\sum_\ell C_\ell$ scalars; forming references costs $O(K\sum_\ell C_\ell)$, in addition to the forwards and $O(10B_tK)$ EM computation. We measure the full three-pass implementation, not only the closed-form correction.

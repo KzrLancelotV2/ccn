@@ -1,0 +1,10 @@
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{TENT+LATTA, UniTTA and DART cost on an isolated NVIDIA L40. Same batch-64 workload and trial duration as Table~\ref{tab:cost}; hardware differs, so these are not direct speed comparisons with its A100 measurements.}
+\label{tab:recent-cost}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{CIFAR-10-C}&\multicolumn{2}{c}{CIFAR-100-C}\\
+Method&ms/image&MiB&ms/image&MiB\\\midrule
+TENT+LATTA & 0.266 & 272.0 & 0.211 & 272.1 \\
+UniTTA & 1.911 & 169.3 & 1.905 & 172.5 \\
+DART & 0.053 & 156.8 & 0.052 & 195.3 \\
+\bottomrule\end{tabular}\end{table}

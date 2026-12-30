@@ -1,0 +1,26 @@
+\section{Controlled Composition Diagnostic}
+\label{app:composition-diagnostic}
+\begin{figure*}[!t]\centering
+\includegraphics[width=.90\textwidth]{figures/composition_mechanism/clean_composition.pdf}
+\caption{\textbf{Changing class composition on clean images.} Normalized change in BN mean and standard deviation after the fixed $\alpha=0.5$ blend; zero leaves source statistics unchanged (lower is better). Each point averages ten anchor classes and three image-sampling seeds at batch size 64. Shading gives 95\% bootstrap intervals over anchor-class means. Each row shares a vertical scale. CIFAR-100's most balanced batch contains 64 distinct classes. Composition-independent references induce increasing changes as a class dominates; CCN largely avoids this effect. True proportions use diagnostic labels only.}
+\label{fig:clean-composition}\end{figure*}
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.90\textwidth]{figures/composition_mechanism/corruption_attribution.pdf}
+\caption{\textbf{Estimating corruption across class compositions.} Transferred-moment error: the discrepancy in fully transferred source moments, before blending, relative to the transformation inferred from paired clean/corrupted moments of the same images. The error combines mean and standard-deviation discrepancies, normalized by source variance (lower is better). Each point averages 15 corruption types at severity five, ten anchor classes and three image-sampling seeds. Shading gives 95\% corruption-type bootstrap intervals. CCN limits the growth in error with class concentration, but uniform referencing is better on balanced CIFAR-10 batches. This tests aggregate moments in fixed feature coordinates, not an exact affine law for individual activations.}
+\label{fig:corruption-attribution}\end{figure*}
+
+Each 64-image batch contains 16, 32, 48 or 64 images of one class (the anchor), with the remainder distributed evenly across other classes as far as possible. In the most balanced condition the largest class contributes 7/64 images on CIFAR-10 or 1/64 on CIFAR-100. We use all ten CIFAR-10 anchors and ten preselected CIFAR-100 anchors (seed 20261111). Three sampling seeds (7411, 8522, 9633) yield 4,800 batches across datasets and conditions. Images are distinct within a batch and may recur between batches.
+
+\paragraph{Feature extractor and predictor history.}
+For each dataset, condition and seed, the preliminary predictor processes 1,280 shuffled, class-stratified images disjoint from all 50 subsequent probe batches. We freeze its memory for those probes and reset between conditions. Clean and corrupted probes use the same identities. A fixed source network measures pre-BN moments at \texttt{bn1}, \texttt{layer2.1.bn1} and \texttt{layer3.2.bn2}; only the reference changes. Figure~\ref{fig:features} instead measures post-BN features after correction.
+
+\paragraph{Quantities plotted.}
+Eq.~\eqref{eq:transform} uses one of four references: original source BN moments, a uniform class mixture, or a mixture with estimated or true batch class proportions. True proportions use labels only for diagnosis. For channel moments $M=(m,v)$ and $M'=(m',v')$ and original source BN variances $v^s_j$, define
+\begin{equation}
+D_{\rm comp}(M,M')=\sqrt{\frac{\sum_j[(m_j-m'_j)^2+(\sqrt{v_j}-\sqrt{v'_j})^2]}{\sum_j v^s_j}}.
+\end{equation}
+On clean images, $D_{\rm comp}$ measures the change from source moments after blending. On corrupted images, it compares transferred moments before blending against those obtained with the paired clean images as the reference.
+
+\paragraph{Uncertainty and balanced batches.}
+We use 20,000 bootstrap draws (seed 20261111). Clean intervals resample ten anchor-class means across seeds. Corrupted intervals resample 15 corruption-type means across anchors and seeds. Of 30 paired corruption-panel intervals comparing CCN with the uniform reference, 23 favor CCN, three favor uniform (all on balanced CIFAR-10), and four include zero. On balanced CIFAR-100 at the final layer, mean error is 0.088 with uniform and 0.094 with CCN; the interval includes zero. The ancillary files provide the sampling protocol, plotted values and paired contrasts.

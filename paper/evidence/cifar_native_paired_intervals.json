@@ -1,0 +1,600 @@
+{
+  "contrasts": [
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "source",
+      "delta_pp": 14.100790123456788,
+      "ci95_pp": [
+        9.605771604938269,
+        18.964566666666666
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "batch_bn",
+      "delta_pp": 5.774222222222221,
+      "ci95_pp": [
+        5.174414814814814,
+        6.3773345679012365
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "ttn",
+      "delta_pp": 1.1275555555555556,
+      "ci95_pp": [
+        0.5307135802469135,
+        1.8535333333333324
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 2.3156543209876546,
+      "ci95_pp": [
+        1.7914456790123452,
+        2.9521000000000006
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "balanced_bn",
+      "delta_pp": 4.885086419753086,
+      "ci95_pp": [
+        4.265079012345679,
+        5.596528395061728
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "unmix_tns",
+      "delta_pp": 10.706567901234568,
+      "ci95_pp": [
+        9.12301234567901,
+        12.3130012345679
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "tent",
+      "delta_pp": 2.865234567901234,
+      "ci95_pp": [
+        2.143454320987654,
+        3.522323456790123
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "eata",
+      "delta_pp": 1.6032592592592592,
+      "ci95_pp": [
+        0.8661716049382708,
+        2.2829012345679
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "shuffled",
+      "baseline": "tribe",
+      "delta_pp": 3.9613333333333336,
+      "ci95_pp": [
+        3.359032098765432,
+        4.615512345679012
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "source",
+      "delta_pp": 9.873382716049381,
+      "ci95_pp": [
+        5.75484814814815,
+        14.157082716049382
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "batch_bn",
+      "delta_pp": 61.03550617283951,
+      "ci95_pp": [
+        56.977471604938266,
+        64.88043333333334
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "ttn",
+      "delta_pp": 16.444296296296297,
+      "ci95_pp": [
+        15.672340740740742,
+        17.37803086419753
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 12.096098765432098,
+      "ci95_pp": [
+        11.11206913580247,
+        13.07577037037037
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "balanced_bn",
+      "delta_pp": 19.86656790123457,
+      "ci95_pp": [
+        18.901419753086422,
+        20.713039506172837
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "unmix_tns",
+      "delta_pp": 12.066172839506173,
+      "ci95_pp": [
+        11.007576543209879,
+        13.048849382716048
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "tent",
+      "delta_pp": 61.405185185185175,
+      "ci95_pp": [
+        57.282649382716045,
+        65.32206543209878
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "eata",
+      "delta_pp": 64.36232098765431,
+      "ci95_pp": [
+        60.05604074074075,
+        68.46114074074073
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "class_sorted",
+      "baseline": "tribe",
+      "delta_pp": 2.494617283950617,
+      "ci95_pp": [
+        1.9244271604938263,
+        3.1000074074074075
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "source",
+      "delta_pp": 13.836175484623231,
+      "ci95_pp": [
+        9.17805470533936,
+        18.98499732789195
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "batch_bn",
+      "delta_pp": 9.281445853374144,
+      "ci95_pp": [
+        8.711451197590245,
+        9.840283243453335
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "ttn",
+      "delta_pp": 1.756983918767915,
+      "ci95_pp": [
+        1.113430986736627,
+        2.535692075985036
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 2.633435359277073,
+      "ci95_pp": [
+        2.0182577855511825,
+        3.3389787688869452
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "balanced_bn",
+      "delta_pp": 5.659913520866736,
+      "ci95_pp": [
+        4.931727639313998,
+        6.508482728465239
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "unmix_tns",
+      "delta_pp": 14.437351212165376,
+      "ci95_pp": [
+        12.785368993829858,
+        16.037803041344798
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "tent",
+      "delta_pp": 6.03507749113346,
+      "ci95_pp": [
+        5.51377107321576,
+        6.541223339649225
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "eata",
+      "delta_pp": 6.535490453286694,
+      "ci95_pp": [
+        5.945972404411409,
+        7.0775154253510175
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar10",
+      "regime": "moderate",
+      "baseline": "tribe",
+      "delta_pp": 4.2558421998736815,
+      "ci95_pp": [
+        3.6026405285915555,
+        5.026589904289947
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "source",
+      "delta_pp": 13.231358024691357,
+      "ci95_pp": [
+        9.92399012345679,
+        16.544965432098763
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "batch_bn",
+      "delta_pp": 6.418617283950618,
+      "ci95_pp": [
+        5.995450617283952,
+        6.802474074074075
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "ttn",
+      "delta_pp": 1.4389629629629632,
+      "ci95_pp": [
+        0.7869962962962967,
+        2.146583950617284
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 5.776888888888889,
+      "ci95_pp": [
+        5.181759259259259,
+        6.418672839506173
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "balanced_bn",
+      "delta_pp": 5.153777777777778,
+      "ci95_pp": [
+        4.84226913580247,
+        5.461828395061728
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "unmix_tns",
+      "delta_pp": 15.855358024691357,
+      "ci95_pp": [
+        15.183597530864196,
+        16.558886419753083
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "tent",
+      "delta_pp": 3.2025679012345676,
+      "ci95_pp": [
+        2.367106172839507,
+        4.019861728395061
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "eata",
+      "delta_pp": 7.007061728395062,
+      "ci95_pp": [
+        6.068451851851851,
+        8.215525925925926
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "shuffled",
+      "baseline": "tribe",
+      "delta_pp": 4.340246913580247,
+      "ci95_pp": [
+        4.052983950617284,
+        4.651164197530864
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "source",
+      "delta_pp": 19.071358024691357,
+      "ci95_pp": [
+        15.277425925925927,
+        22.915130864197522
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "batch_bn",
+      "delta_pp": 52.95600000000001,
+      "ci95_pp": [
+        49.609403703703705,
+        56.23224814814815
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "ttn",
+      "delta_pp": 31.697580246913578,
+      "ci95_pp": [
+        30.87782098765432,
+        32.4813049382716
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 26.505234567901237,
+      "ci95_pp": [
+        25.476986419753082,
+        27.441135802469137
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "balanced_bn",
+      "delta_pp": 13.595358024691357,
+      "ci95_pp": [
+        12.697864197530864,
+        14.425244444444445
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "unmix_tns",
+      "delta_pp": 21.753283950617284,
+      "ci95_pp": [
+        20.54535802469136,
+        22.845955555555555
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "tent",
+      "delta_pp": 53.24182716049383,
+      "ci95_pp": [
+        49.870141975308634,
+        56.55123703703703
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "eata",
+      "delta_pp": 56.983160493827164,
+      "ci95_pp": [
+        53.31751728395063,
+        60.57808641975309
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "class_sorted",
+      "baseline": "tribe",
+      "delta_pp": 13.14093827160494,
+      "ci95_pp": [
+        12.189633333333335,
+        14.019808641975311
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "source",
+      "delta_pp": 13.31137679524776,
+      "ci95_pp": [
+        10.028673835125447,
+        16.56296964684061
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "batch_bn",
+      "delta_pp": 6.634884828433215,
+      "ci95_pp": [
+        6.134391056971703,
+        7.101185552798456
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "ttn",
+      "delta_pp": 1.2913251622929045,
+      "ci95_pp": [
+        0.7488131939744849,
+        1.8817555204651981
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "hybrid_ttn",
+      "delta_pp": 5.537960247637667,
+      "ci95_pp": [
+        5.018605408927988,
+        6.1005163295485865
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "balanced_bn",
+      "delta_pp": 4.703611800385994,
+      "ci95_pp": [
+        4.366042559590947,
+        5.112564854500338
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "unmix_tns",
+      "delta_pp": 19.9750357169712,
+      "ci95_pp": [
+        19.07702333508785,
+        20.950256911547232
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "tent",
+      "delta_pp": 4.477930671479059,
+      "ci95_pp": [
+        3.738200867233125,
+        5.173231070005262
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "eata",
+      "delta_pp": 4.750733137829912,
+      "ci95_pp": [
+        3.7054114344436933,
+        5.686748377070959
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    },
+    {
+      "dataset": "cifar100",
+      "regime": "moderate",
+      "baseline": "tribe",
+      "delta_pp": 4.068476326540843,
+      "ci95_pp": [
+        3.6561119883700535,
+        4.572078101110359
+      ],
+      "unit": "corruption families; one fixed checkpoint, order seeds averaged"
+    }
+  ],
+  "scope": "15 corruptions x5 severities x3 order seeds; fixed R20 checkpoint",
+  "source_csv_sha256": "2d9489362a319a5c8abeb3586abe8fb531aec0edace07d97eb856bf830740a48"
+}

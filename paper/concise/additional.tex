@@ -1,0 +1,176 @@
+\section{Complete Benchmark Comparison}
+\label{app:full-benchmark}
+Table~\ref{tab:benchmark-full} includes EATA alongside the twelve baselines in the main table. Appendix~\ref{app:ports} gives the implementation and source-preparation details.
+\input{concise/benchmark_full}
+
+\section{Detailed Attribution and Component Results}
+\label{app:attribution}
+Table~\ref{tab:matched} gives the paired differences underlying main-paper Figure~\ref{fig:matched-prior}. Table~\ref{tab:ablations} gives absolute accuracies when one component changes at a time. The first comparison uses all five severities and the second uses severity five.
+\input{concise/matched_prior_table}
+\input{concise/ablations}
+
+\section{Additional Controlled Evaluations}
+\label{app:additional}
+\subsection{A second architecture family}
+We repeated the CIFAR-10-C comparison with VGG16-BN on the same 9,000 images, using all 15 corruptions at severity five, three ordering seeds and batch size 64. Exploratory results informed the choice of backbone. On shuffled streams, CCN led TRIBE by 0.83 percentage points (paired 95\% interval $[-0.20,1.71]$). On class-sorted streams it led NOTE by 2.72 points. Against matched-prior Hybrid-TTN, the corresponding gains were 1.79 $[0.59,2.82]$ and 22.35 $[19.83,24.72]$ points (Table~\ref{tab:vgg-compact}).
+
+\begin{table}[!htbp]\centering\small\setlength{\tabcolsep}{7pt}
+\caption{VGG16-BN, CIFAR-10-C severity five, accuracy (\%).}
+\label{tab:vgg-compact}
+\begin{tabular}{lrr}\toprule Method&Shuffled&Class-sorted\\\midrule
+Source&56.68&56.68\\
+Balanced BN&78.15&66.07\\
+TENT&77.23&26.61\\
+EATA&74.89&19.34\\
+TRIBE&78.91&69.43\\
+NOTE&76.43&76.50\\
+TENT+LATTA & 77.69 & 27.27 \\
+UniTTA & 71.51 & 69.43 \\
+DART & 78.23 & 58.11 \\
+CCN&79.74&79.22\\
+Matched-prior Hybrid-TTN&77.95&56.87\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Sensitivity protocols}
+\label{app:sensitivity}
+We use four severity-five corruptions (Gaussian noise, defocus blur, fog and JPEG compression) and ordering seed 101 throughout this subsection and the source-moment budget test. Changing batch size preserves all 9,000 images and their order, including the final partial batch. To generate intermediate class correlation, we draw local class probabilities from $\operatorname{Dirichlet}(\delta\mathbf{1}_K)$ every 256 images, with per-class concentration $\delta$ and $K$ classes. As each class runs out of images, we redistribute its probability among the remaining classes. Every stream retains the original global class counts. In Tables~\ref{tab:batch-compact} and~\ref{tab:correlation-compact}, Preliminary denotes the Balanced BN prediction before the memory update.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Batch-size panel, accuracy (\%). S and C denote shuffled and class-sorted streams.}
+\label{tab:batch-compact}
+\begin{tabular}{llrrrr}\toprule
+&&\multicolumn{2}{c}{CIFAR-10-C}&\multicolumn{2}{c}{CIFAR-100-C}\\
+Batch&Predictor&S&C&S&C\\\midrule
+16&CCN&75.29&64.36&42.81&44.10\\
+&Preliminary&70.40&47.18&38.71&32.22\\
+&\shortstack[l]{Matched-prior\\Hybrid-TTN}&71.46&55.44&36.09&24.32\\
+64&CCN&75.73&70.18&43.14&51.41\\
+&Preliminary&70.39&49.40&38.59&36.12\\
+&\shortstack[l]{Matched-prior\\Hybrid-TTN}&72.27&55.81&37.44&26.71\\
+128&CCN&75.62&73.43&43.31&51.21\\
+&Preliminary&70.27&52.00&38.76&37.54\\
+&\shortstack[l]{Matched-prior\\Hybrid-TTN}&72.24&56.33&37.63&28.84\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{6pt}
+\caption{Intermediate correlation, accuracy (\%). Lower Dirichlet concentration $\delta$ encourages concentrated local mixtures.}
+\label{tab:correlation-compact}
+\begin{tabular}{llrr}\toprule $\delta$&Predictor&CIFAR-10-C&CIFAR-100-C\\\midrule
+1&CCN&76.82&43.52\\
+&Preliminary&69.60&38.42\\
+&\shortstack[l]{Matched-prior\\Hybrid-TTN}&69.90&37.08\\
+&TENT+LATTA & 62.92 & 39.91 \\
+&UniTTA & 63.05 & 33.30 \\
+&DART & 68.71 & 37.53 \\
+&NOTE&73.53&39.72\\
+0.1&CCN&79.99&45.06\\
+&Preliminary&67.72&38.08\\
+&\shortstack[l]{Matched-prior\\Hybrid-TTN}&62.22&35.23\\
+&TENT+LATTA & 35.34 & 30.23 \\
+&UniTTA & 67.57 & 34.50 \\
+&DART & 67.36 & 29.47 \\
+&NOTE&72.46&39.47\\\bottomrule
+\end{tabular}\end{table}
+
+
+\paragraph{Sensitivity to correction weight.}
+Of the four weights tested ($0.25,0.5,0.75,1$), $\alpha=0.5$ gave the highest shuffled mean on both datasets. The class-sorted streams favored different weights. On CIFAR-10-C, accuracy peaked at 71.17\% with $\alpha=0.25$, compared with 70.18\% at $0.5$. On CIFAR-100-C, it peaked at 53.13\% with $\alpha=1$, compared with 51.41\% at $0.5$.
+
+\subsection{Source-moment sample budget}
+Table~\ref{tab:budget-compact} varies only the source images used to estimate class moments. Each reduced pool averages three nested-subset seeds (7301, 7302 and 7303). The 200-image condition uses the original pool. Reducing the budget to 20 images per class changes mean accuracy by at most 0.46 percentage points across these four settings.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\caption{Moment-pool budget, accuracy (\%). Same four-corruption panel; batch size 64. S and C denote shuffled and class-sorted streams.}
+\label{tab:budget-compact}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{CIFAR-10-C}&\multicolumn{2}{c}{CIFAR-100-C}\\
+Images/class&S&C&S&C\\\midrule
+20&75.62&70.08&43.12&50.95\\
+50&75.62&70.28&43.14&51.13\\
+100&75.68&70.21&43.13&51.34\\
+200&75.73&70.18&43.14&51.41\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Bounded State-Transition Diagnostics}
+\label{app:transitions}
+\subsection{Changing corruption and returning to clean}
+Each sequence starts with clean images, passes through Gaussian noise, defocus blur, fog and JPEG compression (all severity five), then returns to clean. We also reverse the four corruptions. Two datasets, two class orderings, three seeds and two corruption orders give 24 sequences per method. Each segment reuses the same 9,000 image identities. Domains change at batch boundaries. Stateful methods carry their model, optimizer and memory across segments. For the recovery comparison, we reset a second copy of the method at each boundary and evaluate it on the same images and device.
+
+Table~\ref{tab:transition-compact} averages accuracy over corrupted segments. TRIBE leads CCN on class-sorted CIFAR-10-C, and TENT+LATTA leads CCN on shuffled CIFAR-100-C. On returning to clean images, CCN reached its recovery criterion in all 24 sequences. For three consecutive, nonoverlapping ten-batch windows, its accuracy was no more than one percentage point below that of the corresponding reset run. This measures recovery relative to a reset on the same images, over those windows.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{No-reset corruption transitions, accuracy (\%). Each cell averages 24 segments. S and C denote shuffled and class-sorted streams.}
+\label{tab:transition-compact}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{CIFAR-10-C}&\multicolumn{2}{c}{CIFAR-100-C}\\
+Method&S&C&S&C\\\midrule
+Source&50.96&50.96&25.48&25.48\\
+Batch BN&69.96&16.34&38.12&5.42\\
+TTN&74.64&54.61&42.56&21.77\\
+Hybrid-TTN&72.58&56.12&37.34&24.02\\
+Balanced BN&69.76&53.91&37.50&35.98\\
+UnMix-TNS&62.64&60.44&30.20&30.40\\
+TENT&74.57&13.68&42.90&2.95\\
+EATA&73.17&10.49&10.35&1.18\\
+TRIBE&70.85&77.37&39.27&36.84\\
+NOTE&72.42&69.84&38.09&36.49\\
+TENT+LATTA & 74.23 & 14.31 & 44.51 & 4.43 \\
+UniTTA & 58.34 & 67.76 & 29.06 & 40.71 \\
+DART & 66.79 & 49.93 & 39.13 & 6.43 \\
+CCN&75.46&73.81&42.92&50.94\\
+Matched-prior Hybrid-TTN&72.35&55.73&37.30&26.56\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Changing class proportions under fixed corruption}
+Under a fixed corruption, we randomly partition the classes into two groups. In three successive phases, 80\%, 20\% and 80\% of images come from the first group. Each phase contains 2,240 distinct, shuffled images, with no image repeated across phases. We use Gaussian noise and fog at severity five and three seeds. Because the initial and return phases contain different images, we measure the effect of retaining state by comparing continuous and reset runs on identical images within each later phase.
+
+Retaining state improves CCN accuracy over a reset by 1.79 and 2.04 percentage points in the middle and return phases on CIFAR-10-C, and by 1.02 and 1.19 on CIFAR-100-C. NOTE gains more from retained state (2.18 and 4.50 points on CIFAR-10-C, 3.55 and 5.77 on CIFAR-100-C), although CCN has higher accuracy in each phase (Table~\ref{tab:prior-compact}). Both tests use the static benchmark settings.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{2.8pt}
+\caption{Accuracy during changes in class proportions under fixed corruption (\%). The first class group accounts for 80\%, 20\% and 80\% of the initial, middle and return phases, respectively. Each cell averages two corruptions and three seeds.}
+\label{tab:prior-compact}
+\begin{tabular}{lrrrrrr}\toprule
+&\multicolumn{3}{c}{CIFAR-10-C}&\multicolumn{3}{c}{CIFAR-100-C}\\
+Method&Initial&Middle&Return&Initial&Middle&Return\\\midrule
+Source&42.90&42.59&41.90&19.78&17.98&19.29\\
+Balanced BN&64.67&67.11&67.56&33.97&34.14&34.76\\
+TENT&64.93&65.80&67.98&34.69&37.40&39.00\\
+TRIBE&66.61&69.14&70.54&33.18&34.83&36.03\\
+NOTE&67.25&67.31&72.14&30.42&31.96&35.95\\
+TENT+LATTA & 65.44 & 66.19 & 68.47 & 34.36 & 36.89 & 38.63 \\
+UniTTA & 59.60 & 60.46 & 62.47 & 30.80 & 29.37 & 30.04 \\
+DART & 64.93 & 64.55 & 65.14 & 34.17 & 35.77 & 34.61 \\
+\shortstack[l]{Matched-prior\\Hybrid-TTN}&69.10&68.83&69.69&32.60&32.00&33.27\\
+CCN&73.18&74.16&74.87&37.92&39.71&39.93\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Corruption breakdown and component replacements}
+\paragraph{Breakdown by corruption type.}
+Figure~\ref{fig:corruption-breakdown} compares CCN with all thirteen baselines separately for each CIFAR corruption. On shuffled inputs, CCN exceeds TTN on 13 of 15 types in each dataset, and NOTE on 11/15 and 12/15 types for CIFAR-10/100. The sorted CIFAR-10 deficit is broad: NOTE exceeds CCN on 14/15 types. On sorted CIFAR-100, CCN exceeds UniTTA on 8/15 types and NOTE on all 15. These counts describe corruption-type means, not per-type significance tests.
+
+
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figures/corruption_breakdown.pdf}
+\caption{\textbf{Performance by corruption type.} CCN-minus-baseline accuracy differences on CIFAR-10-C and CIFAR-100-C, with ResNet-20. Each cell averages all five severities and three ordering seeds for one corruption. Blue favors CCN; red favors the baseline. Rows correspond to the thirteen baselines and columns to the fifteen corruption types. Colors saturate at $\pm20$ percentage points; uncapped differences and absolute accuracies are provided in the ancillary file \texttt{corruption\_breakdown.csv}.}
+\label{fig:corruption-breakdown}\end{figure*}
+\begin{figure*}[t]\centering
+\includegraphics[width=.90\textwidth]{figures/contribution/component_replacement_gain.pdf}
+\caption{\textbf{What the component controls establish.} CCN-minus-variant accuracy on CIFAR-10-C and CIFAR-100-C, with paired 95\% corruption-type intervals. All five component replacements and both evaluated orders are shown; each mean uses 15 corruptions at severity five and three ordering seeds. Positive values favor CCN; negative values indicate that a replacement improves accuracy. The Hybrid-TTN preliminary predictor uses its own fitted temperature. Each difference measures a separate replacement in the full pipeline.}
+\label{fig:component-replacements}\end{figure*}
+
+\section{Held-Out-Class Transformation Transfer}
+\begin{figure*}[t]\centering
+\includegraphics[width=.90\textwidth]{figures/v2/heldout_affine}
+\caption{\textbf{Predicting corrupted moments of disjoint classes.} Lower values indicate smaller errors. Feature-mean and standard-deviation errors are scaled by the original source BN channel standard deviation. Small points show corruption types; large points and bars give the mean and 95\% corruption-type interval. All channels are included. The true-proportion diagnostic uses labels only to obtain the fit batch's class proportions.}\label{fig:heldout}\end{figure*}
+Figure~\ref{fig:heldout} separates held-out-class prediction errors by corruption type, layer and moment. Held-out classes contribute no corrupted images to the fitted transformation. Their clean moments remain available. For predicted moments $(\widehat\mu_j,\widehat\sigma_j)$ and measured corrupted moments $(\mu_j^t,\sigma_j^t)$ of a held-out class, the errors are
+\begin{equation}
+\begin{aligned}
+E_\mu&=\frac{1}{J}\sum_{j=1}^{J}\frac{|\widehat\mu_j-\mu_j^t|}{d_j},\\
+E_\sigma&=\frac{1}{J}\sum_{j=1}^{J}\frac{|\widehat\sigma_j-\sigma_j^t|}{d_j},
+\qquad d_j=\sqrt{\max(v_j^s,10^{-8})}.
+\end{aligned}
+\end{equation}
+Here $J$ is the number of channels and $v_j^s$ the original source BN variance. We average over held-out classes, fit batches, class partitions and both directions within each corruption, then equally over the 15 corruption types. Intervals resample these corruption-type means. This diagnostic evaluates a transformation on classes excluded from the fit. The following diagnostic instead varies the class proportions of the batch used to estimate the transformation.
+
+\input{concise/composition_diagnostic_details}

@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{\textbf{Normalization and adaptation comparisons (\%).} Each cell averages 15 corruptions, five severities and three ordering seeds. S: shuffled; M: moderate global imbalance; C: class-sorted. The comparison includes normalization controls and optimization-based and stream-adaptation methods. Best means are bold; this is not a significance designation.}
+\label{tab:benchmark}
+\begin{tabular}{lrrrrrrrrr}\toprule
+&\multicolumn{3}{c}{CIFAR-10-C / ResNet-20}&\multicolumn{3}{c}{CIFAR-100-C / ResNet-20}&\multicolumn{3}{c}{Tiny ImageNet-C / ResNet-18}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Method&S&M&C&S&M&C&S&M&C\\\midrule
+\multicolumn{10}{l}{\textit{Source and normalization controls}}\\
+Source & 68.21 & 68.97 & 68.21 & 40.10 & 40.54 & 40.10 & 22.25 & 21.74 & 22.25 \\
+Batch BN & 76.54 & 73.52 & 17.05 & 46.92 & 47.21 & 6.22 & 38.69 & 38.20 & 5.81 \\
+TTN & 81.18 & 81.05 & 61.64 & 51.90 & 52.56 & 27.48 & 40.66 & \textbf{40.31} & 17.34 \\
+Hybrid-TTN & 80.00 & 80.17 & 65.99 & 47.56 & 48.31 & 32.67 & 36.04 & 35.79 & 28.80 \\
+Balanced BN & 77.43 & 77.14 & 58.22 & 48.18 & 49.15 & 45.58 & 38.39 & 37.34 & 38.19 \\
+UnMix-TNS & 71.60 & 68.37 & 66.02 & 37.48 & 33.87 & 37.42 & 32.10 & 27.97 & 31.93 \\
+\midrule\multicolumn{10}{l}{\textit{Adaptation references}}\\
+TENT & 79.45 & 76.77 & 16.68 & 50.13 & 49.37 & 5.93 & 38.82 & 39.97 & 3.94 \\
+TENT+LATTA & 79.43 & 77.13 & 17.44 & 49.73 & 49.06 & 6.69 & 39.50 & 39.67 & 4.80 \\
+TRIBE & 78.35 & 78.55 & 75.59 & 49.00 & 49.78 & 46.03 & 33.87 & 33.89 & 30.82 \\
+NOTE & 81.11 & 80.65 & \textbf{80.84} & 50.68 & 49.81 & 50.38 & 37.55 & 35.12 & 36.02 \\
+UniTTA & 68.87 & 69.94 & 74.15 & 42.85 & 44.59 & 57.84 & 31.28 & 30.86 & 39.40 \\
+DART & 75.24 & 75.48 & 54.46 & 47.68 & 47.81 & 7.57 & 37.73 & 37.37 & 8.11 \\
+\midrule\ccn & \textbf{82.31} & \textbf{82.80} & 78.08 & \textbf{53.34} & \textbf{53.85} & \textbf{59.18} & \textbf{40.70} & 40.12 & \textbf{48.36} \\
+\bottomrule\end{tabular}
+\end{table*}

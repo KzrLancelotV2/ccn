@@ -1,0 +1,83 @@
+\section{Experiments}
+\label{sec:experiments}
+\subsection{Protocol and comparisons}
+We evaluate CIFAR-10-C and CIFAR-100-C~\citep{hendrycks2019corruptions} with ResNet-20, and Tiny ImageNet-C~\citep{laurent2023tiny} with ResNet-18~\citep{he2016resnet} at its native $64\times64$ resolution. Source checkpoints and method-specific preparation are detailed in Appendix~\ref{app:reproducibility}. Each main result averages 15 corruption types, five severities and three stream seeds (101, 202, 303). Batch size is 64, including partial final batches. Source training is not replicated across seeds; the three seeds quantify ordering variation only.
+
+Within each dataset, shuffled and class-sorted streams contain the same images (9,000 per corruption and severity for each CIFAR benchmark and 10,000 for Tiny ImageNet-C). Class sorting permutes class blocks and the images within each block, preserving global class counts. For moderate imbalance we select a class-imbalanced subset and shuffle it. Each method resets at the start of a stream and carries its state across class boundaries. Labels are used only to construct and score the streams.
+
+Moderately imbalanced Tiny ImageNet-C streams contain 4,879 images. Clean Tiny ImageNet accuracy is measured separately on the official validation set.
+
+\paragraph{Why these comparisons?}
+The main table emphasizes the alternatives needed to assess a statistical correction: Source and Batch BN establish the two normalization endpoints; TTN, Hybrid-TTN, Balanced BN and UnMix-TNS provide close normalization controls; TENT and TENT+LATTA test entropy minimization with and without logit adjustment; NOTE, TRIBE and UniTTA provide strong stream-adaptation references; and DART tests source-trained prediction refinement under label shift. Gradient-free inference is shared with several normalization baselines, so the decisive comparison is the correction rule, not the absence of gradients alone. The appendix additionally reports EATA, completing the thirteen-baseline comparison.
+
+\paragraph{Source information and baselines.}
+CCN stores moments from 200 source images per class and fits one temperature on a disjoint 100/class, with another 50/class used for diagnostics. Fitting uses clean, Gaussian-noise and blurred source views under shuffled/sorted order. These sets can overlap the backbone's original training data, but not each other's calibration roles. Appendix~\ref{app:reproducibility} gives the exact recipe.
+
+We compare Source, Batch BN, TTN, Hybrid-TTN, Balanced BN, UnMix-TNS, TENT, TENT+LATTA~\citep{weerasinghe2026latta}, EATA, TRIBE, NOTE, UniTTA~\citep{du2024unitta} and DART~\citep{jang2025dart}. TTN, Hybrid-TTN and DART are independent implementations; the other adapters use pinned author modules. UniTTA includes a documented numerical recovery guard (Appendix~\ref{app:unitta-dart}). NOTE uses a separately trained IABN checkpoint; source preparation and prediction/update conventions differ by method. Tiny EATA's transferred hyperparameters are not validated for this dataset; its scores are reported but excluded from superiority claims. These experiments compare specified implementations rather than reproduce published headline values.
+
+\paragraph{Metrics and uncertainty.}
+We report top-1 accuracy, averaging streams equally over corruption, severity and ordering seed. Clean data are separate. Paired 95\% intervals resample the 15 corruption-type means; they condition on the selected checkpoints and are not adjusted for all development comparisons. Differences use unrounded scores, so subtracting displayed means can differ by 0.01 points. The smaller ablation and sensitivity scopes are identified separately below.
+
+
+
+\label{sec:analysis}
+\subsection{Holding preliminary predictions and class proportions fixed}
+Our first control supplies CCN and Hybrid-TTN with exactly the same preliminary predictions and estimated batch class proportions. We call this control \emph{matched-prior Hybrid-TTN}: it retains Hybrid-TTN's channel-selection and normalization rule, but substitutes CCN's prior-estimation pipeline. Only the normalization rule differs in this comparison. The standalone Hybrid-TTN baseline retains its own prior-estimation procedure. Figure~\ref{fig:matched-prior} reports the resulting accuracy gains and paired intervals across all nine settings; exact values are reported in Appendix Table~\ref{tab:matched}.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figures/contribution/matched_prior_gain.pdf}
+\caption{\textbf{Isolating the proposed normalization rule.} CCN-minus-matched-prior Hybrid-TTN accuracy, with identical preliminary predictions and estimated class proportions. All nine settings average 15 corruptions, five severities and three ordering seeds. Bars show paired 95\% corruption-type intervals, conditional on fixed checkpoints. Positive favors CCN; exact values are in Appendix Table~\ref{tab:matched}.}
+\label{fig:matched-prior}\end{figure*}
+
+
+
+All nine intervals exclude zero. On CIFAR, every corruption-type mean also favors CCN in each regime, although individual batches or severities need not. This supports the normalization rule conditional on the shared estimator. It does not assign an additive fraction of the whole pipeline's gain to each interacting component.
+
+
+
+\input{concise/benchmark}
+\subsection{Accuracy across datasets and stream regimes}
+\label{sec:results}
+CCN has the highest mean accuracy in seven of nine settings (Tables~\ref{tab:benchmark} and~\ref{tab:benchmark-full}); this is a ranking of means, not seven statistically significant wins. On shuffled CIFAR-10-C and CIFAR-100-C, it exceeds TTN by 1.13 and 1.44 percentage points. On class-sorted CIFAR-10-C, NOTE reaches 80.84\% and CCN reaches 78.08\%, a difference of $-2.76$ points for CCN with a paired 95\% interval of $[-3.79,-1.73]$. On class-sorted CIFAR-100-C, CCN leads UniTTA by 1.34 points, with an interval of $[-0.64,3.40]$.
+
+On Tiny ImageNet-C, CCN achieves 40.70\%, 40.12\%, and 48.36\% accuracy on shuffled, moderately imbalanced, and class-sorted streams. The shuffled and moderately imbalanced differences from TTN are $+0.04$ and $-0.18$ points, with intervals of $[-0.44,0.56]$ and $[-0.69,0.33]$. On class-sorted streams, CCN exceeds UniTTA by 8.96 points with an interval of $[8.17,9.72]$.
+
+The strongest competing baselines on the three class-sorted datasets are NOTE, UniTTA, UniTTA, respectively. The appendix reports the severity-five VGG evaluation and the source preparation used for each transferred baseline.
+
+The per-corruption breakdown is in Appendix Figure~\ref{fig:corruption-breakdown}.
+
+\input{concise/composition_diagnostic}
+
+\subsection{Component controls}
+Appendix Figure~\ref{fig:component-replacements} shows CCN-minus-variant differences for all five component replacements, using all 15 corruptions at severity five and three ordering seeds. Absolute accuracies, including the matched-prior Hybrid-TTN control, are reported in Appendix Table~\ref{tab:ablations}. Replacing the class-dependent reference by a uniform prior reduces sorted accuracy from 70.33\% to 27.92\% on CIFAR-10 and from 51.91\% to 9.74\% on CIFAR-100. Simple source/batch interpolation at the same weight is similarly weak. The improvement therefore requires more than shrinkage toward source statistics.
+
+Established estimator components matter, but involve tradeoffs. Probability averaging instead of iterative EM lowers sorted accuracy by 14.35/21.25 points while slightly improving shuffled means. Removing source temperature calibration lowers sorted accuracy by 3.90/2.77 points but again slightly improves shuffled means. Replacing Balanced BN with a calibrated Hybrid-TTN preliminary predictor improves sorted CIFAR-10 by 4.76 points, while reducing sorted CIFAR-100 by 16.65. This comparison also changes the predictor's fitted temperature and is a system-level comparison, not an isolated balancing ablation. These results show tradeoffs among the estimator components.
+
+
+
+\subsection{Sensitivity to composition and estimation scale}
+Appendix~\ref{app:sensitivity} and Tables~\ref{tab:batch-compact}--\ref{tab:budget-compact} report the four-corruption sensitivity panel. The preferred correction weight differs by dataset/order; $\alpha=0.5$ remains an empirical compromise. Smaller batches particularly hurt sorted accuracy, but CCN retains gains over preliminary-predictor-only and matched-prior Hybrid-TTN controls. Intermediate correlation and reduced source-moment budgets provide additional checks without establishing universal robustness.
+
+\subsection{Does the estimated transformation transfer across classes?}
+For each severity-five corruption, we split the classes in half using three seeded partitions and evaluate both directions. Corrupted images of held-out classes are excluded from fitting; their stored clean source moments remain available to the estimated-proportion reference. The classifier is trained on all classes. Each fit batch contains 48 images from one class and 16 from another. We estimate scale and shift from these corrupted activations against source class moments. We use that transformation to predict corrupted moments from the measured clean moments of each held-out class. The targets use the same held-out image identities under corruption. A fixed source-BN feature extractor provides all measurements. This tests the inferred transformation before the half-weight blend used for prediction.
+On CIFAR-10-C, late-layer feature-mean error is 0.355 source standard deviations before transfer, 0.267 using estimated class proportions, and 0.327 using true fit-batch proportions. On CIFAR-100-C, late-layer feature-mean error is 0.319 source standard deviations before transfer, 0.215 using estimated class proportions, and 0.244 using true fit-batch proportions. 
+Appendix Figure~\ref{fig:heldout} shows all layers and both moment errors.
+
+The estimated transformation lowers average prediction error in 11 of twelve dataset--layer--metric comparisons; nine paired 95\% intervals exclude zero in favor of transfer. These counts condition on fixed checkpoints. The exception is late-layer feature standard-deviation error on CIFAR-10-C: it rises from 0.136 to 0.146, with a paired interval spanning zero. With true proportions, it rises to 0.156. Knowing the fit-batch labels therefore does not resolve the late-layer standard-deviation mismatch.
+
+\paragraph{Paired feature alignment.}
+
+CCN improves moment alignment in 264 of 288 measured batch--layer records, but does not restore clean class separation. Appendix Figure~\ref{fig:features} and Appendix~\ref{app:diagnostics} report the full diagnostic, including weak shuffled CIFAR-100 separation and unequal valid-batch counts. These measurements do not establish a causal explanation for accuracy.
+
+\subsection{Cost of statistical adaptation}
+CCN requires no classifier retraining or test-time gradient steps. Its costs are source-moment preparation, temperature fitting, statistical memory and forward computation. Clean accuracy tests whether updating these statistics introduces regressions. On shuffled CIFAR-10/100, CCN reaches 92.34/68.16\%, versus Source at 92.56/68.83\%. On sorted CIFAR-10 it falls to 89.71\%, about 2.84 points below Source; on sorted CIFAR-100 it instead rises to 70.00\%. Independent Tiny clean validation gives 63.52\% shuffled versus Source's 63.98\%. We do not choose a different prediction rule after observing test accuracy or order.
+
+\input{concise/cost}
+The full implementation uses three forwards but no backward pass or optimizer state. Table~\ref{tab:cost} quantifies this tradeoff: CCN takes 0.859/0.868 ms per image; TRIBE takes about 3.6 times as long, while NOTE, TENT and the simpler normalizers are faster. Its peak allocated memory is 166--168 MiB, versus about 370 MiB for NOTE and 568--570 MiB for TRIBE. Measurements include method-specific updates on GPU-resident inputs and are specific to one workload; they do not measure total deployment latency or source preparation. TENT+LATTA, UniTTA and DART timings use an L40 and are reported separately in Table~\ref{tab:recent-cost}; they cannot establish a speed advantage relative to these A100 measurements.
+
+
+\section{Discussion and Conclusion}
+\label{sec:conclusion}
+CCN corrects normalization through a clean class-mixture reference, retaining the pretrained classifier without retraining or test-time gradients. Matched-prior controls isolate the correction's contribution; controlled composition changes support its local mechanism, and the benchmark tests competitiveness across three datasets. Source preparation, statistical memory and three forward passes are its costs.
+
+The affine interpretation is approximate: biased estimates of class proportions, class-dependent changes and upstream corrections can violate it, as the late-layer standard-deviation diagnostic illustrates. The half-weight is empirical, small batches are harder and clean regressions remain. Source labels distinguish CCN's information budget from source-free methods. CIFAR-guided development, exploratory backbone selection, one source checkpoint per dataset/backbone combination and transferred baseline settings limit generalization; the transition tests cover bounded sequences. Within this scope, the results support composition-referenced normalization as an effective statistical adaptation rule for a fixed classifier.

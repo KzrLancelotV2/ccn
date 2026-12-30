@@ -1,0 +1,76 @@
+{
+  "study": "ccn_final_output_v1",
+  "working_version": "final_output_calibration_v1",
+  "primary_readout": "calibrated_output_em",
+  "models": [
+    {
+      "dataset": "cifar10",
+      "architecture": "resnet20"
+    },
+    {
+      "dataset": "cifar100",
+      "architecture": "resnet20"
+    }
+  ],
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "severities": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "regimes": [
+    "shuffled",
+    "moderate",
+    "class_sorted"
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "batch_size": 64,
+  "warmup_temperatures": {
+    "cifar10_resnet20": 1.5973722999866835,
+    "cifar100_resnet20": 1.244961310251021
+  },
+  "output_temperatures": {
+    "cifar10_resnet20": 1.5062674156994653,
+    "cifar100_resnet20": 1.1438572495108583
+  },
+  "hybrid_warmup_temperatures": {
+    "cifar10_resnet20": 1.6988685409112365,
+    "cifar100_resnet20": 1.506402400112672
+  },
+  "alpha": 0.5,
+  "em_iterations": 10,
+  "total_pseudocount": 1,
+  "ablation_phase_after_primary_complete": true,
+  "ablations": [
+    "no_output_em",
+    "no_output_calibration",
+    "no_internal_calibration",
+    "hybrid_warmup",
+    "hybrid_normalization_shared_prior"
+  ],
+  "ablation_policy": "Single component removals/swaps; remaining settings fixed. Hybrid warmup uses its previously source-fitted temperature. Final output temperatures stay fixed to the adopted version, without variant-specific retuning. Hybrid normalization uses the same internal prior and shared output prior for attribution, with its own refined EM reported as an additional readout.",
+  "moderate": "Exact frozen vision_v1 moderate5:1 ordering; inherited same identity pool and seed. Variable length handled by true tail size.",
+  "limitations": "Post-hoc method selection; existing primary pilot reused, not independent replication. No local GPU jobs, full ImageNet, Tiny GPU or audio training is included."
+}
